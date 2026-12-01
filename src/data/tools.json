@@ -1,0 +1,1949 @@
+[
+  {
+    "id": "fourget",
+    "name": "4get",
+    "category": "Self-hosted search & metasearch",
+    "official_url": "https://4get.ca/",
+    "description": "A self-hosted proxy/metasearch engine (the project's git page describes it as a proxy search engine that does not track you).",
+    "license": "AGPL-3.0-only",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://git.lolcat.ca/lolcat/4get",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "github.com/lolamtisch/4get returned 404. The official source is the git.lolcat.ca repository, which states the license as AGPLv3-only; license.txt is the GNU AGPL v3 text.",
+    "source_urls": [
+      "https://4get.ca/",
+      "https://git.lolcat.ca/lolcat/4get",
+      "https://git.lolcat.ca/lolcat/4get/raw/branch/master/license.txt"
+    ],
+    "field_sources": {
+      "license": [
+        "https://git.lolcat.ca/lolcat/4get",
+        "https://git.lolcat.ca/lolcat/4get/raw/branch/master/license.txt"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "anythingllm",
+    "name": "AnythingLLM",
+    "category": "RAG & document Q&A",
+    "official_url": "https://anythingllm.com/",
+    "description": "A private, all-in-one AI workspace for documents and agents, which you can self-host or have hosted by the vendor.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/Mintplex-Labs/anything-llm",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "anythingllm.com/affiliate and /affiliates returned 404.",
+    "source_urls": [
+      "https://anythingllm.com/",
+      "https://anythingllm.com/pricing",
+      "https://github.com/Mintplex-Labs/anything-llm",
+      "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/Mintplex-Labs/anything-llm/master/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://anythingllm.com/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "nutch",
+    "name": "Apache Nutch",
+    "category": "Web crawlers",
+    "official_url": "https://nutch.apache.org/",
+    "description": "Apache's open-source, highly extensible web crawler, often used as the fetching layer in a search stack.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/apache/nutch",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://nutch.apache.org/",
+      "https://github.com/apache/nutch",
+      "https://raw.githubusercontent.com/apache/nutch/master/LICENSE.txt"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/apache/nutch/master/LICENSE.txt"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "solr",
+    "name": "Apache Solr",
+    "category": "Search engines & indexes",
+    "official_url": "https://solr.apache.org/",
+    "description": "The Apache Lucene-based open-source search platform for indexing and querying large collections of documents.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/apache/solr",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://solr.apache.org/",
+      "https://github.com/apache/solr",
+      "https://raw.githubusercontent.com/apache/solr/main/LICENSE.txt"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/apache/solr/main/LICENSE.txt"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "archivebox",
+    "name": "ArchiveBox",
+    "category": "Web crawlers",
+    "official_url": "https://archivebox.io/",
+    "description": "A self-hosted, open-source internet archiving tool for saving web pages, media and other content you browse or crawl.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/ArchiveBox/ArchiveBox",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://archivebox.io/",
+      "https://github.com/ArchiveBox/ArchiveBox",
+      "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/dev/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/dev/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "browsertrix-crawler",
+    "name": "Browsertrix Crawler",
+    "category": "Web crawlers",
+    "official_url": "https://github.com/webrecorder/browsertrix-crawler",
+    "description": "Webrecorder's browser-based crawling tool for high-fidelity web archiving, which you can run yourself (including in Browsertrix).",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/webrecorder/browsertrix-crawler",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/webrecorder/browsertrix-crawler",
+      "https://webrecorder.net/",
+      "https://raw.githubusercontent.com/webrecorder/browsertrix-crawler/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/webrecorder/browsertrix-crawler/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "cherry-studio",
+    "name": "Cherry Studio",
+    "category": "Open-source chat UIs",
+    "official_url": "https://www.cherry-ai.com/",
+    "description": "A desktop client for working with many LLM providers in one open-source app.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/CherryHQ/cherry-studio",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://www.cherry-ai.com/",
+      "https://github.com/CherryHQ/cherry-studio",
+      "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "chroma",
+    "name": "Chroma",
+    "category": "Vector & semantic search",
+    "official_url": "https://www.trychroma.com/",
+    "description": "Open-source search infrastructure for AI (vector, full-text and metadata), with a usage-based Chroma Cloud.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/chroma-core/chroma",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://www.trychroma.com/",
+      "https://www.trychroma.com/pricing",
+      "https://github.com/chroma-core/chroma",
+      "https://raw.githubusercontent.com/chroma-core/chroma/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/chroma-core/chroma/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://www.trychroma.com/pricing"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "crawlee",
+    "name": "Crawlee",
+    "category": "Web crawlers",
+    "official_url": "https://crawlee.dev/",
+    "description": "Apify's open-source web scraping and crawling library for Node.js and Python, which you can run yourself.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/apify/crawlee",
+    "affiliate_program": "public_program",
+    "affiliate_url": "https://apify.com/partners/affiliate",
+    "affiliate_terms": "The public program is Apify's affiliate program (the company behind Crawlee), for recommending Apify, not a Crawlee-specific program. Stated terms include 20% commission for the first three months, then 30%, with per-customer caps; payouts via Wise, PayPal or bank transfer; $100 minimum payout and at least three referred customers. The page does not state a fee to join. Applications are reviewed (the FAQ says usually within 3 business days).",
+    "affiliate_fee": "none_stated",
+    "source_urls": [
+      "https://crawlee.dev/",
+      "https://github.com/apify/crawlee",
+      "https://raw.githubusercontent.com/apify/crawlee/master/LICENSE.md",
+      "https://apify.com/partners/affiliate"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/apify/crawlee/master/LICENSE.md"
+      ],
+      "affiliate_program": [
+        "https://apify.com/partners/affiliate"
+      ],
+      "paid_hosted": [
+        "https://apify.com/partners/affiliate"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "category": "RAG & document Q&A",
+    "official_url": "https://dify.ai/",
+    "description": "An open-source platform for building and running AI agents and RAG pipelines, available as Dify Cloud or as a self-hosted deployment.",
+    "license": "Modified Apache-2.0 with additional conditions (multi-tenant use and logo/copyright restrictions, as stated in LICENSE)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/langgenius/dify",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://dify.ai/partners",
+    "affiliate_terms": "Dify Partner Program covers Reseller, Service and Marketplace tracks. The FAQ states: 'Is there extra fee charged to become a partner? No. Joining the partner program is free.' It is not described as a public content-affiliate / commission-link program.",
+    "affiliate_fee": "none_stated",
+    "source_urls": [
+      "https://dify.ai/",
+      "https://dify.ai/pricing",
+      "https://dify.ai/partners",
+      "https://github.com/langgenius/dify",
+      "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://dify.ai/pricing"
+      ],
+      "affiliate_program": [
+        "https://dify.ai/partners"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "docsgpt",
+    "name": "DocsGPT",
+    "category": "RAG & document Q&A",
+    "official_url": "https://docs.docsgpt.cloud/",
+    "description": "Open-source, self-hosted AI agents grounded in your docs, with an optional DocsGPT Cloud at app.docsgpt.cloud.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/arc53/DocsGPT",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "www.docsgpt.com is not this project (it redirected to Doximity). Official sources used: GitHub README, docs.docsgpt.cloud, and the README's link to DocsGPT Cloud (app.docsgpt.cloud). Whether Cloud is paid was not confirmed on a pricing page.",
+    "source_urls": [
+      "https://docs.docsgpt.cloud/",
+      "https://github.com/arc53/DocsGPT",
+      "https://raw.githubusercontent.com/arc53/DocsGPT/main/README.md",
+      "https://raw.githubusercontent.com/arc53/DocsGPT/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/arc53/DocsGPT/main/LICENSE"
+      ],
+      "description": [
+        "https://raw.githubusercontent.com/arc53/DocsGPT/main/README.md"
+      ],
+      "paid_hosted": [
+        "https://raw.githubusercontent.com/arc53/DocsGPT/main/README.md"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "exo",
+    "name": "Exo",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/exo-explore/exo",
+    "description": "Run frontier AI locally by connecting your devices into a cluster, with automatic discovery and an OpenAI/Ollama-compatible API.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/exo-explore/exo",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "exo.computer and docs.exo.computer did not respond (connection failed) on 2026-11-30. Facts are from the GitHub repo and README.",
+    "source_urls": [
+      "https://github.com/exo-explore/exo",
+      "https://raw.githubusercontent.com/exo-explore/exo/HEAD/README.md",
+      "https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/exo-explore/exo/main/LICENSE"
+      ],
+      "description": [
+        "https://raw.githubusercontent.com/exo-explore/exo/HEAD/README.md"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "fess",
+    "name": "Fess",
+    "category": "Search engines & indexes",
+    "official_url": "https://fess.codelibs.org/",
+    "description": "An open-source enterprise search server (by CodeLibs) that can crawl and index websites, files and other sources you point it at.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/codelibs/fess",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://fess.codelibs.org/",
+      "https://github.com/codelibs/fess",
+      "https://raw.githubusercontent.com/codelibs/fess/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/codelibs/fess/master/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "category": "Web crawlers",
+    "official_url": "https://www.firecrawl.dev/",
+    "description": "A web crawling and scraping API for turning sites into LLM-ready data, with an open-source repo you can self-host and a paid hosted cloud.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/firecrawl/firecrawl",
+    "affiliate_program": "public_program",
+    "affiliate_url": "https://www.firecrawl.dev/affiliates",
+    "affiliate_terms": "Public affiliate program: 25% of each referred subscription for 12 months, then 15% ongoing. The page says 'No content requirements, no approvals \u2014 just share your link and get paid,' and also that most applications are approved within 24\u201348 hours via partners.dub.co/firecrawl. Explicitly lists tool directories as a fit. No program fee is stated.",
+    "affiliate_fee": "none_stated",
+    "source_urls": [
+      "https://www.firecrawl.dev/",
+      "https://www.firecrawl.dev/pricing",
+      "https://www.firecrawl.dev/affiliates",
+      "https://github.com/firecrawl/firecrawl",
+      "https://raw.githubusercontent.com/firecrawl/firecrawl/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/firecrawl/firecrawl/main/LICENSE"
+      ],
+      "affiliate_program": [
+        "https://www.firecrawl.dev/affiliates"
+      ],
+      "paid_hosted": [
+        "https://www.firecrawl.dev/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "flowise",
+    "name": "Flowise",
+    "category": "RAG & document Q&A",
+    "official_url": "https://flowiseai.com/",
+    "description": "An open-source, visual platform for building AI agents and LLM workflows, with cloud and on-premises deployment options.",
+    "license": "Apache-2.0, with the packages/server/src/enterprise directory under a Commercial License (as stated in LICENSE.md)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/FlowiseAI/Flowise",
+    "affiliate_program": "public_program",
+    "affiliate_url": "https://flowiseai.com/affiliates",
+    "affiliate_terms": "Public affiliate program: 20% commission for 12 months, 60-day attribution. The homepage describes a Free plan and paid scale ('Start building for free, then scale with your users and teams'; 'First Month Free'). The /pricing URL returned a sign-in wall, so exact paid-plan prices were not readable. No program fee is stated on the affiliate page.",
+    "affiliate_fee": "none_stated",
+    "source_urls": [
+      "https://flowiseai.com/",
+      "https://flowiseai.com/affiliates",
+      "https://docs.flowiseai.com/",
+      "https://github.com/FlowiseAI/Flowise",
+      "https://raw.githubusercontent.com/FlowiseAI/Flowise/main/LICENSE.md"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/FlowiseAI/Flowise/main/LICENSE.md"
+      ],
+      "affiliate_program": [
+        "https://flowiseai.com/affiliates"
+      ],
+      "paid_hosted": [
+        "https://flowiseai.com/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "gpt4all",
+    "name": "GPT4All",
+    "category": "Local LLM runtimes",
+    "official_url": "https://www.nomic.ai/gpt4all",
+    "description": "A local AI chatbot that runs open-source language models on your device, with local document chat and no requirement to send data to the cloud.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/nomic-ai/gpt4all",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://www.nomic.ai/partners",
+    "affiliate_terms": "Nomic has a 'Become a partner' page. It does not describe a public commission/affiliate program. nomic.ai/pricing describes Nomic Individual/Business plans ($20/mo and up) that appear to be for Nomic's broader platform, not clearly a GPT4All hosted product.",
+    "source_urls": [
+      "https://www.nomic.ai/gpt4all",
+      "https://github.com/nomic-ai/gpt4all",
+      "https://raw.githubusercontent.com/nomic-ai/gpt4all/main/LICENSE.txt",
+      "https://www.nomic.ai/pricing",
+      "https://www.nomic.ai/partners"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/nomic-ai/gpt4all/main/LICENSE.txt"
+      ],
+      "description": [
+        "https://www.nomic.ai/gpt4all"
+      ],
+      "paid_hosted": [
+        "https://www.nomic.ai/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "gpustack",
+    "name": "GPUStack",
+    "category": "Local LLM runtimes",
+    "official_url": "https://www.gpustack.ai/",
+    "description": "A platform to deploy, govern and scale LLMs and GPU compute on hardware you run \u2014 described as on-premise, cloud, or hybrid.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/gpustack/gpustack",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "www.gpustack.ai/pricing returned 404. The homepage mentions on-premise, cloud, or hybrid deployment; that is not by itself a GPUStack-hosted paid cloud product.",
+    "source_urls": [
+      "https://www.gpustack.ai/",
+      "https://github.com/gpustack/gpustack",
+      "https://raw.githubusercontent.com/gpustack/gpustack/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/gpustack/gpustack/main/LICENSE"
+      ],
+      "description": [
+        "https://www.gpustack.ai/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "haystack",
+    "name": "Haystack",
+    "category": "RAG & document Q&A",
+    "official_url": "https://haystack.deepset.ai/",
+    "description": "deepset's open-source Python framework for building production RAG, search and LLM applications, with a commercial Haystack Enterprise Platform.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/deepset-ai/haystack",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://www.deepset.ai/partners",
+    "affiliate_terms": "deepset.ai/partners is a 'Become a partner' page, not a documented public commission affiliate program. Pricing is for the Haystack Enterprise Platform, including 'Cloud or custom deployment.'",
+    "source_urls": [
+      "https://haystack.deepset.ai/",
+      "https://www.deepset.ai/pricing",
+      "https://www.deepset.ai/partners",
+      "https://github.com/deepset-ai/haystack",
+      "https://raw.githubusercontent.com/deepset-ai/haystack/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/deepset-ai/haystack/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://www.deepset.ai/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "heritrix",
+    "name": "Heritrix",
+    "category": "Web crawlers",
+    "official_url": "https://github.com/internetarchive/heritrix3",
+    "description": "The Internet Archive's open-source, large-scale web crawler, used for archiving the web.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/internetarchive/heritrix3",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/internetarchive/heritrix3",
+      "https://raw.githubusercontent.com/internetarchive/heritrix3/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/internetarchive/heritrix3/master/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "hf-chat-ui",
+    "name": "Hugging Face chat-ui",
+    "category": "Open-source chat UIs",
+    "official_url": "https://github.com/huggingface/chat-ui",
+    "description": "The open-source SvelteKit chat interface used to run HuggingChat, which you can also deploy yourself.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/huggingface/chat-ui",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/huggingface/chat-ui",
+      "https://huggingface.co/chat",
+      "https://raw.githubusercontent.com/huggingface/chat-ui/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/huggingface/chat-ui/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "jan",
+    "name": "Jan",
+    "category": "Local LLM runtimes",
+    "official_url": "https://jan.ai/",
+    "description": "An open-source ChatGPT-style desktop app: run local open models or plug in online models, described as your personal intelligence.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/menloresearch/jan",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "jan.ai/pricing and www.jan.ai/pricing both returned 404 on 2026-11-30.",
+    "source_urls": [
+      "https://jan.ai/",
+      "https://docs.jan.ai/",
+      "https://github.com/menloresearch/jan",
+      "https://raw.githubusercontent.com/menloresearch/jan/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/menloresearch/jan/main/LICENSE"
+      ],
+      "description": [
+        "https://jan.ai/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "khoj",
+    "name": "Khoj",
+    "category": "RAG & document Q&A",
+    "official_url": "https://khoj.dev/",
+    "description": "An open-source, self-hostable personal AI that can search and chat over your own notes and documents.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/khoj-ai/khoj",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "khoj.dev/pricing returned 404. app.khoj.dev states: 'Thank you for being part of the Khoj Cloud journey. We made the difficult decision to shut down the hosted service.' So paid_hosted is recorded as no (hosted service shut down, as stated on that page).",
+    "source_urls": [
+      "https://khoj.dev/",
+      "https://docs.khoj.dev/",
+      "https://github.com/khoj-ai/khoj",
+      "https://raw.githubusercontent.com/khoj-ai/khoj/master/LICENSE",
+      "https://app.khoj.dev/"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/khoj-ai/khoj/master/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://app.khoj.dev/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "koboldcpp",
+    "name": "KoboldCpp",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/LostRuins/koboldcpp",
+    "description": "Run GGUF AI models locally with a KoboldAI UI, described as one file and zero install.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/LostRuins/koboldcpp",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/LostRuins/koboldcpp",
+      "https://raw.githubusercontent.com/LostRuins/koboldcpp/concedo/LICENSE.md"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/LostRuins/koboldcpp/concedo/LICENSE.md"
+      ],
+      "description": [
+        "https://github.com/LostRuins/koboldcpp"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "kotaemon",
+    "name": "kotaemon",
+    "category": "RAG & document Q&A",
+    "official_url": "https://cinnamon.github.io/kotaemon/",
+    "description": "An open-source, clean and customizable RAG UI for chatting with your documents (from Cinnamon).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/Cinnamon/kotaemon",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://cinnamon.github.io/kotaemon/",
+      "https://github.com/Cinnamon/kotaemon",
+      "https://raw.githubusercontent.com/Cinnamon/kotaemon/main/LICENSE.txt"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/Cinnamon/kotaemon/main/LICENSE.txt"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "lancedb",
+    "name": "LanceDB",
+    "category": "Vector & semantic search",
+    "official_url": "https://lancedb.com/",
+    "description": "An open-source multimodal lakehouse / retrieval library you can run yourself, plus LanceDB Enterprise (including a LanceDB-managed deployment).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/lancedb/lancedb",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://lancedb.com/",
+      "https://docs.lancedb.com/",
+      "https://lancedb.com/pricing",
+      "https://github.com/lancedb/lancedb",
+      "https://raw.githubusercontent.com/lancedb/lancedb/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/lancedb/lancedb/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://docs.lancedb.com/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "langflow",
+    "name": "Langflow",
+    "category": "RAG & document Q&A",
+    "official_url": "https://www.langflow.org/",
+    "description": "An open-source, Python-based visual framework for building AI applications; the homepage offers a free cloud account as well as self-deployment.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/langflow-ai/langflow",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "www.langflow.org/pricing returned 404. The homepage states you can 'Deploy yourself or sign up for a free cloud account' and 'Use a free, enterprise-grade cloud to deploy your app.' Paid cloud tiers were not listed on a pricing page we could open.",
+    "source_urls": [
+      "https://www.langflow.org/",
+      "https://docs.langflow.org/",
+      "https://github.com/langflow-ai/langflow",
+      "https://raw.githubusercontent.com/langflow-ai/langflow/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/langflow-ai/langflow/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://www.langflow.org/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "librechat",
+    "name": "LibreChat",
+    "category": "Open-source chat UIs",
+    "official_url": "https://www.librechat.ai/",
+    "description": "An open-source ChatGPT-style UI you can self-host and connect to many model providers and agents.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/danny-avila/LibreChat",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "www.librechat.ai/pricing returned 404.",
+    "source_urls": [
+      "https://www.librechat.ai/",
+      "https://github.com/danny-avila/LibreChat",
+      "https://raw.githubusercontent.com/danny-avila/LibreChat/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/danny-avila/LibreChat/main/LICENSE"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "librey",
+    "name": "LibreY",
+    "category": "Self-hosted search & metasearch",
+    "official_url": "https://github.com/Ahwxorg/LibreY",
+    "description": "A framework-free, JavaScript-free, privacy-respecting metasearch engine (a fork of LibreX).",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/Ahwxorg/LibreY",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/Ahwxorg/LibreY",
+      "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/README.md",
+      "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/LICENSE"
+      ],
+      "description": [
+        "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/README.md"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "llama-cpp",
+    "name": "llama.cpp",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++, built to run on a wide range of hardware, locally or on your own servers.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/ggml-org/llama.cpp",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/ggml-org/llama.cpp",
+      "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md",
+      "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE"
+      ],
+      "description": [
+        "https://github.com/ggml-org/llama.cpp"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "llamafile",
+    "name": "llamafile",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/mozilla-ai/llamafile",
+    "description": "Distribute and run LLMs with a single file (Mozilla Builders / mozilla-ai project).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/mozilla-ai/llamafile",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/mozilla-ai/llamafile",
+      "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/README.md",
+      "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/LICENSE"
+      ],
+      "description": [
+        "https://github.com/mozilla-ai/llamafile"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "llmware",
+    "name": "LLMWare",
+    "category": "RAG & document Q&A",
+    "official_url": "https://llmware.ai/",
+    "description": "A toolkit for running AI agent workflows on your device or private infrastructure, described as having no cloud dependency and no token costs.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/llmware-ai/llmware",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "llmware.ai/pricing returned 404.",
+    "source_urls": [
+      "https://llmware.ai/",
+      "https://github.com/llmware-ai/llmware",
+      "https://raw.githubusercontent.com/llmware-ai/llmware/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/llmware-ai/llmware/main/LICENSE"
+      ],
+      "description": [
+        "https://llmware.ai/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "lobe-chat",
+    "name": "LobeChat",
+    "category": "Open-source chat UIs",
+    "official_url": "https://github.com/lobehub/lobe-chat",
+    "description": "An open-source, modern chat UI and framework for working with many AI providers (LobeHub).",
+    "license": "LobeHub Community License (based on Apache-2.0, with additional conditions on derivative commercial distribution)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/lobehub/lobe-chat",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "lobehub.com, lobehub.com/pricing and lobehub.com/docs returned HTTP 402 on 2026-11-30, so the marketing site was not readable. LICENSE and README were fetched from raw.githubusercontent.com/lobehub/lobe-chat. The GitHub HTML URL redirected to github.com/lobehub/lobehub.",
+    "source_urls": [
+      "https://raw.githubusercontent.com/lobehub/lobe-chat/HEAD/README.md",
+      "https://raw.githubusercontent.com/lobehub/lobe-chat/HEAD/LICENSE",
+      "https://github.com/lobehub/lobe-chat"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/lobehub/lobe-chat/HEAD/LICENSE"
+      ]
+    },
+    "url_status": "partial",
+    "affiliate_fee": "",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "localai",
+    "name": "LocalAI",
+    "category": "Local LLM runtimes",
+    "official_url": "https://localai.io/",
+    "description": "Run open models for chat, images, speech and video on your own hardware, with an OpenAI- and Anthropic-compatible API.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/mudler/LocalAI",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://localai.io/",
+      "https://github.com/mudler/LocalAI",
+      "https://raw.githubusercontent.com/mudler/LocalAI/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/mudler/LocalAI/master/LICENSE"
+      ],
+      "description": [
+        "https://localai.io/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "manticore",
+    "name": "Manticore Search",
+    "category": "Search engines & indexes",
+    "official_url": "https://manticoresearch.com/",
+    "description": "An open-source search database for full-text, typo-tolerant, vector, hybrid and conversational search, queried over SQL or HTTP on your own servers.",
+    "license": "GPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/manticoresoftware/manticoresearch",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "manticoresearch.com/pricing/ returned 404.",
+    "source_urls": [
+      "https://manticoresearch.com/",
+      "https://github.com/manticoresoftware/manticoresearch",
+      "https://raw.githubusercontent.com/manticoresoftware/manticoresearch/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/manticoresoftware/manticoresearch/master/LICENSE"
+      ],
+      "description": [
+        "https://manticoresearch.com/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "meilisearch",
+    "name": "Meilisearch",
+    "category": "Search engines & indexes",
+    "official_url": "https://www.meilisearch.com/",
+    "description": "A typo-tolerant search engine you can self-host for free, or use as Meilisearch Cloud (from $20/month with a 14-day trial, per the pricing page).",
+    "license": "MIT AND OpenLDAP AND BUSL-1.1 (as the SPDX identifier in LICENSE; enterprise edition is BUSL 1.1)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/meilisearch/meilisearch",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "www.meilisearch.com/partners and /affiliate returned 404.",
+    "source_urls": [
+      "https://www.meilisearch.com/",
+      "https://www.meilisearch.com/pricing",
+      "https://github.com/meilisearch/meilisearch",
+      "https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/meilisearch/meilisearch/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://www.meilisearch.com/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "milvus",
+    "name": "Milvus",
+    "category": "Vector & semantic search",
+    "official_url": "https://milvus.io/",
+    "description": "An open-source, high-performance vector database you can self-host; Zilliz Cloud is the fully managed offering.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/milvus-io/milvus",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://zilliz.com/partners",
+    "affiliate_terms": "zilliz.com/partners is a 'Become a partner' page. zilliz.com/affiliate returned 404. No public commission affiliate program was found.",
+    "source_urls": [
+      "https://milvus.io/",
+      "https://zilliz.com/pricing",
+      "https://zilliz.com/partners",
+      "https://github.com/milvus-io/milvus",
+      "https://raw.githubusercontent.com/milvus-io/milvus/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/milvus-io/milvus/master/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://zilliz.com/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "mlc-llm",
+    "name": "MLC LLM",
+    "category": "Local LLM runtimes",
+    "official_url": "https://llm.mlc.ai/",
+    "description": "A machine learning compiler and high-performance deployment engine for running large language models across platforms.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/mlc-ai/mlc-llm",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://llm.mlc.ai/",
+      "https://github.com/mlc-ai/mlc-llm",
+      "https://raw.githubusercontent.com/mlc-ai/mlc-llm/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/mlc-ai/mlc-llm/main/LICENSE"
+      ],
+      "description": [
+        "https://llm.mlc.ai/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "mlx-lm",
+    "name": "MLX LM",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/ml-explore/mlx-lm",
+    "description": "Run and work with large language models on Apple silicon using the MLX framework.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/ml-explore/mlx-lm",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/ml-explore/mlx-lm",
+      "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "nextchat",
+    "name": "NextChat",
+    "category": "Open-source chat UIs",
+    "official_url": "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
+    "description": "A popular open-source, deploy-yourself web UI for chatting with LLM APIs (the ChatGPT-Next-Web / NextChat project).",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "nextchat.github.io returned 404. Facts are from the GitHub repo, README and LICENSE.",
+    "source_urls": [
+      "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
+      "https://raw.githubusercontent.com/ChatGPTNextWeb/ChatGPT-Next-Web/main/README.md",
+      "https://raw.githubusercontent.com/ChatGPTNextWeb/ChatGPT-Next-Web/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/ChatGPTNextWeb/ChatGPT-Next-Web/main/LICENSE"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "Local LLM runtimes",
+    "official_url": "https://ollama.com/",
+    "description": "Run open models locally on your computer, or in Ollama's cloud, with an API that keeps prompts off training data (vendor wording).",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/ollama/ollama",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://ollama.com/",
+      "https://ollama.com/cloud",
+      "https://github.com/ollama/ollama",
+      "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://ollama.com/cloud"
+      ],
+      "self_hostable": [
+        "https://ollama.com/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "open-webui",
+    "name": "Open WebUI",
+    "category": "Open-source chat UIs",
+    "official_url": "https://openwebui.com/",
+    "description": "A self-hosted, provider-agnostic workspace for talking to local and cloud models and agents, on your own infrastructure.",
+    "license": "Open WebUI License (BSD-3-Clause-style terms plus branding conditions, including a 50-user exception)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/open-webui/open-webui",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "openwebui.com/pricing returned 404. The LICENSE is not plain BSD-3-Clause: condition 4 restricts removing Open WebUI branding above 50 end users unless you have written permission or an enterprise license.",
+    "source_urls": [
+      "https://openwebui.com/",
+      "https://docs.openwebui.com/",
+      "https://github.com/open-webui/open-webui",
+      "https://raw.githubusercontent.com/open-webui/open-webui/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/open-webui/open-webui/main/LICENSE"
+      ],
+      "description": [
+        "https://openwebui.com/",
+        "https://docs.openwebui.com/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "opensearch",
+    "name": "OpenSearch",
+    "category": "Search engines & indexes",
+    "official_url": "https://opensearch.org/",
+    "description": "A community-driven, Apache-licensed search and analytics suite you can self-host; Amazon also sells Amazon OpenSearch Service.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/opensearch-project/OpenSearch",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "Paid hosted product evidence is AWS's Amazon OpenSearch Service pricing page, not a program on opensearch.org. opensearch.org/license/ returned 404; the Apache-2.0 text is from the project's LICENSE.txt.",
+    "source_urls": [
+      "https://opensearch.org/",
+      "https://opensearch.org/about/",
+      "https://github.com/opensearch-project/OpenSearch",
+      "https://raw.githubusercontent.com/opensearch-project/OpenSearch/main/LICENSE.txt",
+      "https://aws.amazon.com/opensearch-service/pricing/"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/opensearch-project/OpenSearch/main/LICENSE.txt"
+      ],
+      "paid_hosted": [
+        "https://aws.amazon.com/opensearch-service/pricing/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "paradedb",
+    "name": "ParadeDB",
+    "category": "Search engines & indexes",
+    "official_url": "https://www.paradedb.com/",
+    "description": "Postgres-native full-text and vector search, offered from self-hosted to fully managed (including BYOC).",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/paradedb/paradedb",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://www.paradedb.com/",
+      "https://www.paradedb.com/pricing",
+      "https://github.com/paradedb/paradedb",
+      "https://raw.githubusercontent.com/paradedb/paradedb/dev/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/paradedb/paradedb/dev/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://www.paradedb.com/pricing"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "pgvector",
+    "name": "pgvector",
+    "category": "Vector & semantic search",
+    "official_url": "https://github.com/pgvector/pgvector",
+    "description": "Open-source vector similarity search for PostgreSQL, installed as an extension on a database you run.",
+    "license": "PostgreSQL license text (the LICENSE file does not use a short title; it is the standard PostgreSQL/BSD-style permission grant)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/pgvector/pgvector",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/pgvector/pgvector",
+      "https://raw.githubusercontent.com/pgvector/pgvector/master/README.md",
+      "https://raw.githubusercontent.com/pgvector/pgvector/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/pgvector/pgvector/master/LICENSE"
+      ],
+      "description": [
+        "https://github.com/pgvector/pgvector"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "privategpt",
+    "name": "PrivateGPT",
+    "category": "RAG & document Q&A",
+    "official_url": "https://docs.privategpt.dev/",
+    "description": "Ask questions of your documents with a private, self-hosted RAG application; the docs say the goal is a Claude-style API on your own infrastructure.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/zylon-ai/private-gpt",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "zylon.ai describes a pre-configured on-prem server with 'zero cloud dependency.' zylon.ai/pricing returned 404, so a paid hosted/cloud product was not confirmed.",
+    "source_urls": [
+      "https://docs.privategpt.dev/",
+      "https://zylon.ai/",
+      "https://github.com/zylon-ai/private-gpt",
+      "https://raw.githubusercontent.com/zylon-ai/private-gpt/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/zylon-ai/private-gpt/main/LICENSE"
+      ],
+      "description": [
+        "https://docs.privategpt.dev/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "qdrant",
+    "name": "Qdrant",
+    "category": "Vector & semantic search",
+    "official_url": "https://qdrant.tech/",
+    "description": "An open-source vector database and search engine, also offered as Qdrant Managed Cloud, Hybrid Cloud and Private Cloud.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/qdrant/qdrant",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://qdrant.tech/partners/",
+    "affiliate_terms": "qdrant.tech/partners/ is a 'Become a partner' page. qdrant.tech/affiliate and /affiliates returned 404. No public commission affiliate program was found.",
+    "source_urls": [
+      "https://qdrant.tech/",
+      "https://qdrant.tech/pricing/",
+      "https://qdrant.tech/partners/",
+      "https://github.com/qdrant/qdrant",
+      "https://raw.githubusercontent.com/qdrant/qdrant/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/qdrant/qdrant/master/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://qdrant.tech/pricing/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "quickwit",
+    "name": "Quickwit",
+    "category": "Search engines & indexes",
+    "official_url": "https://quickwit.io/",
+    "description": "A sub-second search and analytics engine designed to run on cloud storage. The homepage states that Quickwit has joined Datadog.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/quickwit-oss/quickwit",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "The official homepage announces that Quickwit joined Datadog. No Datadog Quickwit pricing page was opened, so paid_hosted is unknown.",
+    "source_urls": [
+      "https://quickwit.io/",
+      "https://github.com/quickwit-oss/quickwit",
+      "https://raw.githubusercontent.com/quickwit-oss/quickwit/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/quickwit-oss/quickwit/main/LICENSE"
+      ],
+      "description": [
+        "https://quickwit.io/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "ragflow",
+    "name": "RAGFlow",
+    "category": "RAG & document Q&A",
+    "official_url": "https://ragflow.io/",
+    "description": "An open-source RAG engine for building document-grounded AI agents, with deep document understanding (layout, OCR, tables).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/infiniflow/ragflow",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "ragflow.io/pricing returned 404.",
+    "source_urls": [
+      "https://ragflow.io/",
+      "https://github.com/infiniflow/ragflow",
+      "https://raw.githubusercontent.com/infiniflow/ragflow/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/infiniflow/ragflow/main/LICENSE"
+      ],
+      "description": [
+        "https://ragflow.io/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "scrapy",
+    "name": "Scrapy",
+    "category": "Web crawlers",
+    "official_url": "https://scrapy.org/",
+    "description": "A widely used open-source Python framework for crawling websites and extracting structured data.",
+    "license": "BSD-3-Clause",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/scrapy/scrapy",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://scrapy.org/",
+      "https://docs.scrapy.org/",
+      "https://github.com/scrapy/scrapy",
+      "https://raw.githubusercontent.com/scrapy/scrapy/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/scrapy/scrapy/master/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "searxng",
+    "name": "SearXNG",
+    "category": "Self-hosted search & metasearch",
+    "official_url": "https://docs.searxng.org/",
+    "description": "A privacy-respecting, open-source metasearch engine you run yourself; it aggregates results from other search services without tracking you.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/searxng/searxng",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://docs.searxng.org/",
+      "https://github.com/searxng/searxng",
+      "https://raw.githubusercontent.com/searxng/searxng/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/searxng/searxng/master/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "sglang",
+    "name": "SGLang",
+    "category": "Local LLM runtimes",
+    "official_url": "https://docs.sglang.ai/",
+    "description": "Open-source high-performance LLM serving and inference framework, documented as widely deployed on GPUs.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/sgl-project/sglang",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://docs.sglang.ai/",
+      "https://github.com/sgl-project/sglang",
+      "https://raw.githubusercontent.com/sgl-project/sglang/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/sgl-project/sglang/main/LICENSE"
+      ],
+      "description": [
+        "https://docs.sglang.ai/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "sillytavern",
+    "name": "SillyTavern",
+    "category": "Open-source chat UIs",
+    "official_url": "https://docs.sillytavern.app/",
+    "description": "A locally installed, highly customizable front-end for talking to text generation models and character cards.",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/SillyTavern/SillyTavern",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://docs.sillytavern.app/",
+      "https://github.com/SillyTavern/SillyTavern",
+      "https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "stormcrawler",
+    "name": "StormCrawler",
+    "category": "Web crawlers",
+    "official_url": "https://stormcrawler.net/",
+    "description": "An open-source SDK for building low-latency, scalable web crawlers (originally on Apache Storm; also used with other streams/search stacks).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/DigitalPebble/storm-crawler",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://stormcrawler.net/",
+      "https://github.com/DigitalPebble/storm-crawler",
+      "https://raw.githubusercontent.com/DigitalPebble/storm-crawler/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/DigitalPebble/storm-crawler/master/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "tensorrt-llm",
+    "name": "TensorRT-LLM",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "description": "NVIDIA's open-source library for optimizing and running large language model inference with TensorRT.",
+    "license": "Apache-2.0, with third-party notices (including MIT and BSD-3-Clause components) in the same LICENSE file",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/NVIDIA/TensorRT-LLM",
+      "https://nvidia.github.io/TensorRT-LLM/",
+      "https://raw.githubusercontent.com/NVIDIA/TensorRT-LLM/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/NVIDIA/TensorRT-LLM/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "tgi",
+    "name": "Text Generation Inference",
+    "category": "Local LLM runtimes",
+    "official_url": "https://huggingface.co/docs/text-generation-inference/index",
+    "description": "Hugging Face's toolkit for deploying and serving large language models (Text Generation Inference).",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "repo_url": "https://github.com/huggingface/text-generation-inference",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "huggingface.co/pricing was opened while researching TGI; it is Hugging Face platform pricing, not a TGI-specific cloud SKU, so paid_hosted is unknown.",
+    "source_urls": [
+      "https://huggingface.co/docs/text-generation-inference/index",
+      "https://github.com/huggingface/text-generation-inference",
+      "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/LICENSE",
+      "https://huggingface.co/pricing"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/LICENSE"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "text-generation-webui",
+    "name": "text-generation-webui",
+    "category": "Local LLM runtimes",
+    "official_url": "https://github.com/oobabooga/text-generation-webui",
+    "description": "A widely used Gradio web UI for running large language models locally (often called oobabooga).",
+    "license": "AGPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/oobabooga/text-generation-webui",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/oobabooga/text-generation-webui",
+      "https://raw.githubusercontent.com/oobabooga/text-generation-webui/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/oobabooga/text-generation-webui/main/LICENSE"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "typesense",
+    "name": "Typesense",
+    "category": "Search engines & indexes",
+    "official_url": "https://typesense.org/",
+    "description": "An open-source typo-tolerant search engine you can self-host, with Typesense Cloud as the hosted SaaS version.",
+    "license": "GPL-3.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/typesense/typesense",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "typesense.org/affiliate and typesense.org/partners returned 404.",
+    "source_urls": [
+      "https://typesense.org/",
+      "https://cloud.typesense.org/",
+      "https://github.com/typesense/typesense",
+      "https://raw.githubusercontent.com/typesense/typesense/v31/LICENSE.txt"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/typesense/typesense/v31/LICENSE.txt"
+      ],
+      "paid_hosted": [
+        "https://cloud.typesense.org/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "verba",
+    "name": "Verba",
+    "category": "RAG & document Q&A",
+    "official_url": "https://github.com/weaviate/Verba",
+    "description": "Weaviate's open-source RAG application for chatting with your documents (The Golden RAGtriever).",
+    "license": "BSD-3-Clause",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/weaviate/Verba",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "affiliate_terms": "verba.weaviate.io did not respond. Facts are from the GitHub repo and Weaviate's Verba blog post.",
+    "source_urls": [
+      "https://github.com/weaviate/Verba",
+      "https://weaviate.io/blog/verba-open-source-rag-app",
+      "https://raw.githubusercontent.com/weaviate/Verba/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/weaviate/Verba/main/LICENSE"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "vespa",
+    "name": "Vespa",
+    "category": "Search engines & indexes",
+    "official_url": "https://vespa.ai/",
+    "description": "An open-source engine for large-scale search, recommendation and serving; Vespa also offers Vespa Cloud, Vespa Enclave and Vespa Enterprise.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/vespa-engine/vespa",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://vespa.ai/partners/",
+    "affiliate_terms": "vespa.ai/partners/ is a 'Become a partner' / technology-partner directory (for example AWS ISV Accelerate). It does not describe a public commission affiliate program.",
+    "source_urls": [
+      "https://vespa.ai/",
+      "https://vespa.ai/pricing",
+      "https://cloud.vespa.ai/",
+      "https://vespa.ai/partners/",
+      "https://github.com/vespa-engine/vespa",
+      "https://raw.githubusercontent.com/vespa-engine/vespa/master/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/vespa-engine/vespa/master/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://vespa.ai/pricing",
+        "https://cloud.vespa.ai/"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "vllm",
+    "name": "vLLM",
+    "category": "Local LLM runtimes",
+    "official_url": "https://vllm.ai/",
+    "description": "High-throughput, memory-efficient inference and serving for open-source models, with an OpenAI-compatible API, on hardware you run.",
+    "license": "Apache-2.0",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/vllm-project/vllm",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://vllm.ai/",
+      "https://docs.vllm.ai/en/latest/",
+      "https://github.com/vllm-project/vllm",
+      "https://raw.githubusercontent.com/vllm-project/vllm/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/vllm-project/vllm/main/LICENSE"
+      ],
+      "description": [
+        "https://vllm.ai/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "weaviate",
+    "name": "Weaviate",
+    "category": "Vector & semantic search",
+    "official_url": "https://weaviate.io/",
+    "description": "An AI-native vector database you can self-host or use as Weaviate Cloud, with a free tier described on the pricing page.",
+    "license": "BSD-3-Clause, with the wl/ directory under the Weaviate License / a separate enterprise license (as stated in LICENSE)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "repo_url": "https://github.com/weaviate/weaviate",
+    "affiliate_program": "partner_only",
+    "affiliate_url": "https://weaviate.io/partners",
+    "affiliate_terms": "weaviate.io/partners describes a Weaviate Partner Program ('Become a Partner', 'Register a Deal'). It is not described as a public commission affiliate program.",
+    "source_urls": [
+      "https://weaviate.io/",
+      "https://weaviate.io/pricing",
+      "https://weaviate.io/partners",
+      "https://github.com/weaviate/weaviate",
+      "https://raw.githubusercontent.com/weaviate/weaviate/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/weaviate/weaviate/main/LICENSE"
+      ],
+      "paid_hosted": [
+        "https://weaviate.io/pricing"
+      ]
+    },
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "whoogle",
+    "name": "Whoogle Search",
+    "category": "Self-hosted search & metasearch",
+    "official_url": "https://github.com/benbusby/whoogle-search",
+    "description": "A self-hosted, ad-free, privacy-respecting frontend for Google Search.",
+    "license": "MIT",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/benbusby/whoogle-search",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://github.com/benbusby/whoogle-search",
+      "https://raw.githubusercontent.com/benbusby/whoogle-search/main/README.md",
+      "https://raw.githubusercontent.com/benbusby/whoogle-search/main/LICENSE"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/benbusby/whoogle-search/main/LICENSE"
+      ],
+      "description": [
+        "https://raw.githubusercontent.com/benbusby/whoogle-search/main/README.md"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  },
+  {
+    "id": "yacy",
+    "name": "YaCy",
+    "category": "Self-hosted search & metasearch",
+    "official_url": "https://yacy.net/",
+    "description": "A distributed, peer-to-peer search engine you can run yourself, with your own crawl and index.",
+    "license": "GPL-2.0-or-later, with some files under the GNU Lesser General Public License (as stated in COPYRIGHT)",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "repo_url": "https://github.com/yacy/yacy_search_server",
+    "affiliate_program": "none_found",
+    "affiliate_url": "",
+    "source_urls": [
+      "https://yacy.net/",
+      "https://github.com/yacy/yacy_search_server",
+      "https://raw.githubusercontent.com/yacy/yacy_search_server/master/COPYRIGHT"
+    ],
+    "field_sources": {
+      "license": [
+        "https://raw.githubusercontent.com/yacy/yacy_search_server/master/COPYRIGHT"
+      ],
+      "description": [
+        "https://yacy.net/"
+      ]
+    },
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "url_status": "ok",
+    "date_verified": "2026-11-30"
+  }
+]

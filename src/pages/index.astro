@@ -1,0 +1,51 @@
+---
+import Base from "../layouts/Base.astro";
+import { categories } from "../lib/categories";
+import { guides } from "../lib/guides";
+import { tools, toolsInCategory } from "../lib/tools";
+import { siteName, siteUrl, tagline } from "../config";
+const local = tools.filter((t) => t.self_hostable === "yes").length;
+const featured = ["run-an-open-model-locally", "self-hosted-metasearch", "open-source-chat-uis", "self-hosted-document-qa", "crawlers-for-search-and-ai", "vector-search-you-can-self-host"].map((s) => guides.find((g) => g.slug === s)!);
+---
+<Base title={`${siteName}: open-source AI and search tools, checked against official pages`} description={`${tools.length} local LLM runtimes, chat UIs, self-hosted search engines, crawlers and RAG tools. Licenses and self-hosting facts copied from each project's own pages, with dates.`}
+  jsonLd={{ "@context": "https://schema.org", "@type": "WebSite", name: siteName, url: siteUrl }}>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow"><code>run it on your own machine</code></p>
+      <h1>Open-source AI and search tools, checked against the project's own pages.</h1>
+      <p class="lede">{tagline}. {tools.length} tools across {categories.length} categories, from local LLM runtimes to self-hosted search and RAG. Every fact links to the page it came from.</p>
+      <div class="cta-row"><a class="btn" href="/directory/">Browse the directory</a><a class="btn ghost" href="/guides/run-an-open-model-locally/">Run a model locally</a></div>
+    </div>
+    <div class="hero-panel" aria-hidden="true">
+      <div class="term">
+        <div class="term-bar"><i></i><i></i><i></i><span>local: models &amp; search</span></div>
+        <pre><span class="k">runtime</span>      on hardware you control
+<span class="k">metasearch</span>   a server you host
+<span class="k">documents</span>    RAG on your machine
+<span class="ok">✓ dated sources on every row</span></pre>
+      </div>
+    </div>
+  </section>
+  <ul class="stats">
+    <li><b>{tools.length}</b> tools</li><li><b>{local}</b> self-host / local</li><li><b>{categories.length}</b> categories</li><li><b>0</b> paid placements</li>
+  </ul>
+  <section class="block">
+    <h2>Browse by job</h2>
+    <ul class="cat-grid">
+      {categories.map((c) => <li><a href={`/categories/${c.slug}/`}><span class="glyph">{c.icon}</span><strong>{c.name}</strong><span>{c.summary}</span><em>{toolsInCategory(c.name).length} tools →</em></a></li>)}
+    </ul>
+  </section>
+  {guides.length > 0 && (
+    <section class="block">
+      <h2>Guides</h2>
+      <ul class="guide-list">
+        {featured.map((g) => <li><a href={`/guides/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}
+      </ul>
+      <p><a href="/guides/">All {guides.length} guides →</a></p>
+    </section>
+  )}
+  <section class="block note">
+    <h2>How this directory works</h2>
+    <p>We fetch each project's own homepage, docs, GitHub README or about page, and any pricing or partner page, and keep a fact only when the words are on the page. Anything we could not confirm says <em>Unknown</em>. The order is alphabetical and nobody pays to be listed. <a href="/methodology/">Read the methodology</a>.</p>
+  </section>
+</Base>

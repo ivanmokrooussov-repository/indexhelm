@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { VALUE_MEANS } from "../lib/format";
+import { tools } from "../lib/tools";
+import { siteName } from "../config";
+const unknown = (k: keyof (typeof tools)[number]) => tools.filter((t) => t[k] === "unknown").length;
+---
+<Base title={`Methodology: how ${siteName} checks each tool | ${siteName}`} description="How each row is checked against the project's own pages, what the values mean, and what we do not claim.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Methodology</span></nav>
+  <h1>Methodology</h1>
+  <p class="lede">Every fact on this site comes from the project's own website, documentation, repository or license file, fetched on the date shown in the row. If the words were not on the page, the value is “Unknown”.</p>
+  <h2>How a row is checked</h2>
+  <ol>
+    <li>We fetch the tool's homepage, docs, GitHub README or about page, LICENSE, and any pricing or partner page, and save the text.</li>
+    <li>Each value we record (license, self-hosting, free to run, paid hosted product, affiliate program) must be supported by those saved pages. If it is missing, the value is “Unknown”.</li>
+    <li>The pages that supported each value are linked on the tool's page.</li>
+    <li>A few sites block automated requests or return an error; for those we say so, and we do not invent the missing fact.</li>
+  </ol>
+  <h2>What the values mean</h2>
+  <dl class="defs">{VALUE_MEANS.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}
+    <dt>License</dt><dd>The short name or wording as it appears in the project's LICENSE file or official statement, including extra conditions when the file states them. We do not relabel a custom license as a plain OSI license.</dd>
+  </dl>
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not benchmark models, measure search quality, or audit security ourselves. Nothing here is a lab result.</li>
+    <li>We do not rank by commission. Order is alphabetical.</li>
+    <li>We do not guess. In this build, {unknown("paid_hosted")} paid-cloud values and {unknown("affiliate_program")} affiliate-program values are “Unknown”.</li>
+  </ul>
+  <h2>How often</h2>
+  <p>We plan to re-check every row at least every three months, and sooner when a correction comes in.</p>
+</Base>
