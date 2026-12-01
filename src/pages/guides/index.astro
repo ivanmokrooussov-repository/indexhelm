@@ -1,0 +1,17 @@
+---
+import Base from "../../layouts/Base.astro";
+import { guides } from "../../lib/guides";
+import { siteName } from "../../config";
+---
+<Base title={`Guides | ${siteName}`} description="Plain-English guides to running open-source AI and search tools yourself, each with a dated tool table.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Guides</span></nav>
+  <h1>Guides</h1>
+  {guides.length === 0 ? (
+    <p class="lede">No guides are in this build yet.</p>
+  ) : (
+    <>
+      <p class="lede">Each guide explains the job first, then shows the tools from the dataset that do it.</p>
+      <ul class="guide-list">{guides.map((g) => <li><a href={`/guides/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}</ul>
+    </>
+  )}
+</Base>

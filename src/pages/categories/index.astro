@@ -1,0 +1,13 @@
+---
+import Base from "../../layouts/Base.astro";
+import { categories } from "../../lib/categories";
+import { toolsInCategory } from "../../lib/tools";
+import { siteName } from "../../config";
+---
+<Base title={`Categories | ${siteName}`} description="Open-source AI and search tools grouped by the job they do: local runtimes, chat UIs, metasearch, indexes, crawlers, RAG and vector search.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Categories</span></nav>
+  <h1>Categories</h1>
+  <ul class="cat-grid">
+    {categories.map((c) => <li><a href={`/categories/${c.slug}/`}><span class="glyph">{c.icon}</span><strong>{c.name}</strong><span>{c.summary}</span><em>{toolsInCategory(c.name).length} tools →</em></a></li>)}
+  </ul>
+</Base>

@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import Directory from "../components/Directory.astro";
+import { tools } from "../lib/tools";
+import { siteName } from "../config";
+---
+<Base title={`Open-source AI and search directory: filter by category and hosting | ${siteName}`} description={`Filter ${tools.length} local LLM, search, crawler and RAG tools by category and whether a paid cloud exists. Facts copied from official pages, dated.`} wide>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Directory</span></nav>
+  <h1>The directory</h1>
+  <p class="lede">Every tool in the dataset, alphabetical. Filter by what you need; the facts and their sources are on each tool's page.</p>
+  <Directory />
+</Base>
