@@ -16,9 +16,12 @@ export const siteUrl = "https://indexhelm.pages.dev";
 export const contactUrl = "https://mokrooussov.gumroad.com";
 
 /**
- * Tracking URLs. Empty for now: every visit link goes to the project's official URL.
+ * Tracking URLs, keyed by the tool id from tools.json. Tools without a line
+ * keep linking to the project's official URL.
  */
-export const affiliateLinks: Record<string, string> = {};
+export const affiliateLinks: Record<string, string> = {
+  firecrawl: "https://firecrawl.link/ivan-mokrooussov",
+};
 
 export const affiliateDisclosure =
   "Some links may be affiliate links: if you sign up, IndexHelm may earn a commission at no extra cost to you. It never changes the order or the facts shown.";
