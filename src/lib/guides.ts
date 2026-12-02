@@ -248,7 +248,7 @@ export const guides: Guide[] = [
         "It copies the LICENSE file or an official statement. It does not relabel a custom license as a plain OSI name. Open WebUI, Dify, LobeChat, Flowise, Meilisearch and Weaviate each have extra conditions in that field. pgvector's file has no short title, so the cell quotes the license text's description instead.",
       ] },
       { h: "What the Visit button uses", p: [
-        "The Visit button uses official_url unless a tracking URL is later added in src/config.ts under affiliateLinks. That object is empty in this build, so every Visit button goes to the official site. affiliate_url in the data file is the vendor's program page when one was found. It is a research note. It is not the button. Firecrawl and Flowise have public program pages recorded that way. Crawlee's program note points at Apify's program, for Apify, not at a tracking link.",
+        "The Visit button uses official_url unless a tracking URL is added in src/config.ts under affiliateLinks. In this build, Firecrawl's Visit button uses that tracking URL and is labelled affiliate. Every other Visit button goes to the official site. affiliate_url in the data file is the vendor's program page when one was found. It is a research note. It is not the button. Firecrawl and Flowise have public program pages recorded that way. Crawlee's program note points at Apify's program, for Apify, not at a tracking link.",
       ] },
     ],
     tableTitle: "Examples of how a row is filled in",

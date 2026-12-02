@@ -4,7 +4,8 @@ import ToolTable from "../../components/ToolTable.astro";
 import { categories } from "../../lib/categories";
 import { guides } from "../../lib/guides";
 import { toolsInCategory } from "../../lib/tools";
-import { siteName } from "../../config";
+import { anyAffiliate } from "../../lib/links";
+import { affiliateDisclosure, siteName } from "../../config";
 export function getStaticPaths() { return categories.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
 const { c } = Astro.props;
 const list = toolsInCategory(c.name);
@@ -14,6 +15,7 @@ const related = guides.filter((g) => g.categories?.includes(c.name));
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/categories/">Categories</a> / <span>{c.name}</span></nav>
   <h1>{c.name}</h1>
   <p class="lede">{c.summary}</p>
+  {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
   <ToolTable list={list} />
   {related.length > 0 && <section class="block"><h2>Related guides</h2><ul class="links">{related.map((g) => <li><a href={`/guides/${g.slug}/`}>{g.h1}</a></li>)}</ul></section>}
   <p class="small"><a href={`/directory/?category=${encodeURIComponent(c.name)}`}>Open this category in the filterable directory →</a></p>
