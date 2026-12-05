@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import { versusPages } from "../../lib/discover";
+import { siteName } from "../../config";
+---
+<Base title={`Comparisons | ${siteName}`} description="Side-by-side comparisons of AI tools, using prices and licences copied from each product's own pages.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Comparisons</span></nav>
+  <h1>Comparisons</h1>
+  <p class="lede">Each pair repeats fields already on the tool pages. There is no quality score. For any two or three tools, use the <a href="/compare/">compare tool</a>.</p>
+  <ul class="guide-list">{versusPages.map((g) => <li><a href={`/vs/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}</ul>
+</Base>

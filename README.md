@@ -1,6 +1,6 @@
 # IndexHelm
 
-IndexHelm is a static directory of 63 open-source AI and search tools, grouped into categories, plus short guides (running a model locally, self-hosted search, RAG, and similar). After you build it, the site is a folder of plain files. There is no server to run, no accounts, and no tracking script.
+IndexHelm is a static directory of open-source and commercial AI software, grouped into categories, plus short guides, alternative pages, comparisons, and "best for" collections. After you build it, the site is a folder of plain files. There is no server to run, no accounts, and no tracking script.
 
 The facts live in one file: `src/data/tools.json`. The pages are generated from that file. If a fact was not found, the file says `unknown` and the site says unknown. It does not guess.
 
@@ -22,9 +22,15 @@ What the values mean:
 | `free_to_use` | `yes`, `no`, `unknown` |
 | `self_hostable` | `yes`, `no`, `unknown` |
 | `paid_hosted` | `yes`, `no`, `unknown` |
+| `offering` | `open-source`, `open-core`, `commercial` |
+| `free_tier` | `yes`, `no`, `unknown` |
 | `affiliate_program` | `public_program`, `partner_only`, `none_found`, `unknown` |
 
-`free_to_use` value `yes` means the project's own pages describe software you can run without paying a license fee. Limits may still apply. `no` means the pages said it is paid. `unknown` means you did not find it.
+`free_to_use` value `yes` means the project's own pages describe a way to use the product without a license fee. For downloadable software, that means you can run it. For a hosted product, it means a free plan, free tier, or free credits were stated. Limits may still apply. `no` means the pages said payment is required. `unknown` means you did not find it.
+
+`offering` is a label, not a new licence. `open-source` means the licence field quotes an OSI or FSF-style grant and does not also describe a proprietary edition. `open-core` means the licence field or the vendor page describes a commercial or enterprise licence, a proprietary directory, or extra conditions on commercial use. `commercial` means the pages describe a hosted or proprietary product and did not publish an open-source licence.
+
+`free_tier` is the hosted free plan, free credits, or $0 tier. `yes` needs `free_tier_summary` to say what the page offered, including when it is a one-time credit or a trial. Software that is only free to run is not, by itself, a hosted free tier. `pricing_summary` copies prices that were on the page and tied to a plan. If a number was not clearly tied to a plan, leave it out. `pricing_checked` is the day those two lines were checked. It can be later than `date_verified`. `added_on` is the day the row was added.
 
 `self_hostable` value `yes` means the official pages say you can run it on your own computer or servers. `no` means they do not. `unknown` means you did not find it.
 

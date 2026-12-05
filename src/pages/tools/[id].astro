@@ -2,7 +2,8 @@
 import Base from "../../layouts/Base.astro";
 import Visit from "../../components/Visit.astro";
 import { categoryByName } from "../../lib/categories";
-import { AFF_LABEL, FREE_LABEL, HOSTED_LABEL, SELF_LABEL, sourceLabel } from "../../lib/format";
+import { AFF_LABEL, FREE_LABEL, HOSTED_LABEL, OFFERING_LABEL, SELF_LABEL, TIER_LABEL, sourceLabel } from "../../lib/format";
+import { pagesMentioning } from "../../lib/discover";
 import { tools, toolsInCategory } from "../../lib/tools";
 import { anyAffiliate } from "../../lib/links";
 import { affiliateDisclosure, siteName } from "../../config";
@@ -11,11 +12,15 @@ const { t } = Astro.props;
 const c = categoryByName(t.category)!;
 const others = toolsInCategory(t.category).filter((x) => x.id !== t.id);
 const src = (k: string) => (t.field_sources?.[k] ?? []).slice(0, 2);
+const mentions = pagesMentioning(t.id);
 const rows: [string, string, string[]][] = [
+  ["Offering", OFFERING_LABEL[t.offering], src("offering")],
   ["License", t.license, src("license")],
   ["Self-host / runs locally", SELF_LABEL[t.self_hostable], src("self_hostable")],
-  ["Free to run", FREE_LABEL[t.free_to_use], src("free_to_use")],
+  ["Free to use", FREE_LABEL[t.free_to_use], src("free_to_use")],
   ["Paid hosted / cloud product", HOSTED_LABEL[t.paid_hosted], src("paid_hosted")],
+  ["Free tier", `${TIER_LABEL[t.free_tier]}. ${t.free_tier_summary}`, src("free_tier")],
+  ["Pricing", t.pricing_summary, src("pricing")],
   ["Affiliate / referral program", AFF_LABEL[t.affiliate_program], src("affiliate_program")],
 ];
 ---
@@ -23,12 +28,12 @@ const rows: [string, string, string[]][] = [
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href={`/categories/${c.slug}/`}>{c.name}</a> / <span>{t.name}</span></nav>
   <div class="tool-head">
     <span class="glyph big" aria-hidden="true">{c.icon}</span>
-    <div><h1>{t.name}</h1><p class="lede">{t.description}</p></div>
+    <div><h1>{t.name}</h1><p><span class={`pill offering-${t.offering}`}>{OFFERING_LABEL[t.offering]}</span></p><p class="lede">{t.description}</p></div>
   </div>
   {anyAffiliate([t]) && <p class="aff-note">{affiliateDisclosure}</p>}
   <p><Visit tool={t} /></p>
   <table class="facts-table">
-    <caption>What the project's own pages showed on {t.date_verified}</caption>
+    <caption>Licence and hosting were checked on {t.date_verified}. Pricing and the free tier were checked on {t.pricing_checked}. Added {t.added_on}.</caption>
     <tbody>
       {rows.map(([k, v, s]) => <tr><th scope="row">{k}</th><td>{v}{s.length > 0 && <span class="src">Source: {s.map((u, i) => <>{i > 0 && ", "}<a href={u} rel="noopener nofollow" target="_blank">{sourceLabel(u)}</a></>)}</span>}</td></tr>)}
       {t.repo_url && <tr><th scope="row">Source code</th><td><a href={t.repo_url} rel="noopener" target="_blank">{sourceLabel(t.repo_url)}</a></td></tr>}
@@ -39,5 +44,7 @@ const rows: [string, string, string[]][] = [
   <p class="small">Values are copied from the project's own pages; licenses, plans and program terms change, so confirm on the official site before you rely on them. “Unknown” means the pages we checked did not say. <a href="/methodology/">How we check</a>.</p>
   <h2>Pages checked</h2>
   <ul class="links">{t.source_urls.map((u) => <li><a href={u} rel="noopener nofollow" target="_blank">{sourceLabel(u)}</a></li>)}</ul>
+  <p><a href={`/compare/?a=${t.id}`}>Compare this tool</a></p>
+  {mentions.length > 0 && <><h2>On other pages</h2><ul class="links">{mentions.map((m) => <li><a href={m.href}>{m.label}</a></li>)}</ul></>}
   {others.length > 0 && <><h2>More in {c.name}</h2><ul class="chips">{others.map((o) => <li><a href={`/tools/${o.id}/`}>{o.name}</a></li>)}</ul></>}
 </Base>

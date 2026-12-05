@@ -1,0 +1,38 @@
+---
+import Base from "../../layouts/Base.astro";
+import FactColumns from "../../components/FactColumns.astro";
+import ToolTable from "../../components/ToolTable.astro";
+import { versusPages } from "../../lib/discover";
+import { requireTool } from "../../lib/tools";
+import { anyAffiliate } from "../../lib/links";
+import { affiliateDisclosure } from "../../config";
+export function getStaticPaths() {
+  return versusPages.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const pair = (g.pair ?? []).map((id) => requireTool(id));
+const list = g.toolIds.map((id) => requireTool(id));
+---
+<Base title={g.title} description={g.description}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/vs/">Comparisons</a> / <span>{g.h1}</span></nav>
+  <article class="guide">
+    <h1>{g.h1}</h1>
+    <p class="lede">{g.lede}</p>
+    {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
+    <FactColumns list={pair} />
+    {g.sections.map((s, i) => (
+      <section id={`s${i}`}>
+        <h2>{s.h}</h2>
+        {s.p?.map((p) => <p>{p}</p>)}
+        {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
+      </section>
+    ))}
+    {list.length > pair.length && (
+      <section>
+        <h2>Also in this comparison</h2>
+        <ToolTable list={list.filter((t) => !pair.some((p) => p.id === t.id))} showCategory />
+      </section>
+    )}
+    <p class="small"><a href={`/compare/?a=${pair[0].id}&b=${pair[1].id}`}>Open these two in the compare tool →</a></p>
+  </article>
+</Base>

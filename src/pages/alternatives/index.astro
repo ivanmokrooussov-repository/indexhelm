@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import { alternatives } from "../../lib/discover";
+import { siteName } from "../../config";
+---
+<Base title={`Alternatives | ${siteName}`} description="Open-source and other alternatives to popular AI products, using only facts already copied from each vendor's pages.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Alternatives</span></nav>
+  <h1>Alternatives</h1>
+  <p class="lede">Each page names a well-known product and the directory rows that do a related job. Open-source tools are labelled open-source. Nothing is ranked by quality.</p>
+  <ul class="guide-list">{alternatives.map((g) => <li><a href={`/alternatives/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}</ul>
+</Base>

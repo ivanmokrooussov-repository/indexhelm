@@ -6,13 +6,20 @@
     "official_url": "https://4get.ca/",
     "description": "A self-hosted proxy/metasearch engine (the project's git page describes it as a proxy search engine that does not track you).",
     "license": "AGPL-3.0-only",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://git.lolcat.ca/lolcat/4get",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "github.com/lolamtisch/4get returned 404. The official source is the git.lolcat.ca repository, which states the license as AGPLv3-only; license.txt is the GNU AGPL v3 text.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://4get.ca/",
       "https://git.lolcat.ca/lolcat/4get",
@@ -24,7 +31,6 @@
         "https://git.lolcat.ca/lolcat/4get/raw/branch/master/license.txt"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -35,13 +41,20 @@
     "official_url": "https://anythingllm.com/",
     "description": "A private, all-in-one AI workspace for documents and agents, which you can self-host or have hosted by the vendor.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "no",
+    "free_tier_summary": "The cloud pricing extract did not list a $0 hosted plan. The MIT software remains free to run yourself.",
+    "pricing_summary": "Checked 2026-12-05. The cloud page lists a plan at $50/month (private instance and custom subdomain) and Pro at $99/month.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/Mintplex-Labs/anything-llm",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "anythingllm.com/affiliate and /affiliates returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://anythingllm.com/",
       "https://anythingllm.com/pricing",
@@ -54,9 +67,14 @@
       ],
       "paid_hosted": [
         "https://anythingllm.com/pricing"
+      ],
+      "pricing": [
+        "https://anythingllm.com/pricing"
+      ],
+      "free_tier": [
+        "https://anythingllm.com/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -67,12 +85,20 @@
     "official_url": "https://nutch.apache.org/",
     "description": "Apache's open-source, highly extensible web crawler, often used as the fetching layer in a search stack.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/apache/nutch",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://nutch.apache.org/",
       "https://github.com/apache/nutch",
@@ -83,8 +109,6 @@
         "https://raw.githubusercontent.com/apache/nutch/master/LICENSE.txt"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -95,12 +119,20 @@
     "official_url": "https://solr.apache.org/",
     "description": "The Apache Lucene-based open-source search platform for indexing and querying large collections of documents.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/apache/solr",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://solr.apache.org/",
       "https://github.com/apache/solr",
@@ -111,8 +143,6 @@
         "https://raw.githubusercontent.com/apache/solr/main/LICENSE.txt"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -123,12 +153,20 @@
     "official_url": "https://archivebox.io/",
     "description": "A self-hosted, open-source internet archiving tool for saving web pages, media and other content you browse or crawl.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/ArchiveBox/ArchiveBox",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://archivebox.io/",
       "https://github.com/ArchiveBox/ArchiveBox",
@@ -139,8 +177,6 @@
         "https://raw.githubusercontent.com/ArchiveBox/ArchiveBox/dev/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -151,12 +187,20 @@
     "official_url": "https://github.com/webrecorder/browsertrix-crawler",
     "description": "Webrecorder's browser-based crawling tool for high-fidelity web archiving, which you can run yourself (including in Browsertrix).",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/webrecorder/browsertrix-crawler",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/webrecorder/browsertrix-crawler",
       "https://webrecorder.net/",
@@ -167,8 +211,6 @@
         "https://raw.githubusercontent.com/webrecorder/browsertrix-crawler/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -179,12 +221,20 @@
     "official_url": "https://www.cherry-ai.com/",
     "description": "A desktop client for working with many LLM providers in one open-source app.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/CherryHQ/cherry-studio",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.cherry-ai.com/",
       "https://github.com/CherryHQ/cherry-studio",
@@ -195,8 +245,6 @@
         "https://raw.githubusercontent.com/CherryHQ/cherry-studio/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -207,12 +255,20 @@
     "official_url": "https://www.trychroma.com/",
     "description": "Open-source search infrastructure for AI (vector, full-text and metadata), with a usage-based Chroma Cloud.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Starter is $0/month plus usage, with free credits then usage-based pricing. The card lists 10 databases and 10 team members.",
+    "pricing_summary": "Checked 2026-12-05. Starter is $0/month plus usage. Team is $250/month plus usage, with $100 credits then usage-based pricing.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/chroma-core/chroma",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.trychroma.com/",
       "https://www.trychroma.com/pricing",
@@ -225,10 +281,14 @@
       ],
       "paid_hosted": [
         "https://www.trychroma.com/pricing"
+      ],
+      "pricing": [
+        "https://www.trychroma.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.trychroma.com/pricing"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -239,9 +299,15 @@
     "official_url": "https://crawlee.dev/",
     "description": "Apify's open-source web scraping and crawling library for Node.js and Python, which you can run yourself.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/apify/crawlee",
     "affiliate_program": "public_program",
     "affiliate_url": "https://apify.com/partners/affiliate",
@@ -274,9 +340,15 @@
     "official_url": "https://dify.ai/",
     "description": "An open-source platform for building and running AI agents and RAG pipelines, available as Dify Cloud or as a self-hosted deployment.",
     "license": "Modified Apache-2.0 with additional conditions (multi-tenant use and logo/copyright restrictions, as stated in LICENSE)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free plan was not in the Professional section checked on 2026-12-05.",
+    "pricing_summary": "Checked 2026-12-05. Professional is listed at $590 per workspace per year, with 5,000 message credits per month and 3 team members in that section.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/langgenius/dify",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://dify.ai/partners",
@@ -298,6 +370,12 @@
       ],
       "affiliate_program": [
         "https://dify.ai/partners"
+      ],
+      "pricing": [
+        "https://dify.ai/pricing"
+      ],
+      "free_tier": [
+        "https://dify.ai/pricing"
       ]
     },
     "url_status": "ok",
@@ -310,13 +388,20 @@
     "official_url": "https://docs.docsgpt.cloud/",
     "description": "Open-source, self-hosted AI agents grounded in your docs, with an optional DocsGPT Cloud at app.docsgpt.cloud.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/arc53/DocsGPT",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "www.docsgpt.com is not this project (it redirected to Doximity). Official sources used: GitHub README, docs.docsgpt.cloud, and the README's link to DocsGPT Cloud (app.docsgpt.cloud). Whether Cloud is paid was not confirmed on a pricing page.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://docs.docsgpt.cloud/",
       "https://github.com/arc53/DocsGPT",
@@ -334,7 +419,6 @@
         "https://raw.githubusercontent.com/arc53/DocsGPT/main/README.md"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -345,13 +429,20 @@
     "official_url": "https://github.com/exo-explore/exo",
     "description": "Run frontier AI locally by connecting your devices into a cluster, with automatic discovery and an OpenAI/Ollama-compatible API.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/exo-explore/exo",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "exo.computer and docs.exo.computer did not respond (connection failed) on 2026-11-30. Facts are from the GitHub repo and README.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/exo-explore/exo",
       "https://raw.githubusercontent.com/exo-explore/exo/HEAD/README.md",
@@ -365,7 +456,6 @@
         "https://raw.githubusercontent.com/exo-explore/exo/HEAD/README.md"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -376,12 +466,20 @@
     "official_url": "https://fess.codelibs.org/",
     "description": "An open-source enterprise search server (by CodeLibs) that can crawl and index websites, files and other sources you point it at.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/codelibs/fess",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://fess.codelibs.org/",
       "https://github.com/codelibs/fess",
@@ -392,8 +490,6 @@
         "https://raw.githubusercontent.com/codelibs/fess/master/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -404,9 +500,15 @@
     "official_url": "https://www.firecrawl.dev/",
     "description": "A web crawling and scraping API for turning sites into LLM-ready data, with an open-source repo you can self-host and a paid hosted cloud.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan is $0/month, no card, with 1,000 credits per month. The page says that is 500 searches or 1,000 pages scraped.",
+    "pricing_summary": "Checked 2026-12-05. Free is $0/month for 1,000 credits. Hobby is 5,000 credits per month at $16, and the card also says Save $38. Standard is listed at $83/month.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/firecrawl/firecrawl",
     "affiliate_program": "public_program",
     "affiliate_url": "https://www.firecrawl.dev/affiliates",
@@ -428,6 +530,12 @@
       ],
       "paid_hosted": [
         "https://www.firecrawl.dev/pricing"
+      ],
+      "pricing": [
+        "https://www.firecrawl.dev/pricing"
+      ],
+      "free_tier": [
+        "https://www.firecrawl.dev/pricing"
       ]
     },
     "url_status": "ok",
@@ -440,9 +548,15 @@
     "official_url": "https://flowiseai.com/",
     "description": "An open-source, visual platform for building AI agents and LLM workflows, with cloud and on-premises deployment options.",
     "license": "Apache-2.0, with the packages/server/src/enterprise directory under a Commercial License (as stated in LICENSE.md)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/FlowiseAI/Flowise",
     "affiliate_program": "public_program",
     "affiliate_url": "https://flowiseai.com/affiliates",
@@ -476,13 +590,20 @@
     "official_url": "https://www.nomic.ai/gpt4all",
     "description": "A local AI chatbot that runs open-source language models on your device, with local document chat and no requirement to send data to the cloud.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/nomic-ai/gpt4all",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://www.nomic.ai/partners",
     "affiliate_terms": "Nomic has a 'Become a partner' page. It does not describe a public commission/affiliate program. nomic.ai/pricing describes Nomic Individual/Business plans ($20/mo and up) that appear to be for Nomic's broader platform, not clearly a GPT4All hosted product.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.nomic.ai/gpt4all",
       "https://github.com/nomic-ai/gpt4all",
@@ -501,7 +622,6 @@
         "https://www.nomic.ai/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -512,13 +632,20 @@
     "official_url": "https://www.gpustack.ai/",
     "description": "A platform to deploy, govern and scale LLMs and GPU compute on hardware you run \u2014 described as on-premise, cloud, or hybrid.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/gpustack/gpustack",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "www.gpustack.ai/pricing returned 404. The homepage mentions on-premise, cloud, or hybrid deployment; that is not by itself a GPUStack-hosted paid cloud product.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.gpustack.ai/",
       "https://github.com/gpustack/gpustack",
@@ -532,7 +659,6 @@
         "https://www.gpustack.ai/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -543,13 +669,20 @@
     "official_url": "https://haystack.deepset.ai/",
     "description": "deepset's open-source Python framework for building production RAG, search and LLM applications, with a commercial Haystack Enterprise Platform.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/deepset-ai/haystack",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://www.deepset.ai/partners",
     "affiliate_terms": "deepset.ai/partners is a 'Become a partner' page, not a documented public commission affiliate program. Pricing is for the Haystack Enterprise Platform, including 'Cloud or custom deployment.'",
+    "affiliate_fee": "",
     "source_urls": [
       "https://haystack.deepset.ai/",
       "https://www.deepset.ai/pricing",
@@ -565,7 +698,6 @@
         "https://www.deepset.ai/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -576,12 +708,20 @@
     "official_url": "https://github.com/internetarchive/heritrix3",
     "description": "The Internet Archive's open-source, large-scale web crawler, used for archiving the web.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/internetarchive/heritrix3",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/internetarchive/heritrix3",
       "https://raw.githubusercontent.com/internetarchive/heritrix3/master/LICENSE"
@@ -591,8 +731,6 @@
         "https://raw.githubusercontent.com/internetarchive/heritrix3/master/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -603,12 +741,20 @@
     "official_url": "https://github.com/huggingface/chat-ui",
     "description": "The open-source SvelteKit chat interface used to run HuggingChat, which you can also deploy yourself.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/huggingface/chat-ui",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/huggingface/chat-ui",
       "https://huggingface.co/chat",
@@ -619,8 +765,6 @@
         "https://raw.githubusercontent.com/huggingface/chat-ui/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -631,13 +775,20 @@
     "official_url": "https://jan.ai/",
     "description": "An open-source ChatGPT-style desktop app: run local open models or plug in online models, described as your personal intelligence.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/menloresearch/jan",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "jan.ai/pricing and www.jan.ai/pricing both returned 404 on 2026-11-30.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://jan.ai/",
       "https://docs.jan.ai/",
@@ -652,7 +803,6 @@
         "https://jan.ai/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -663,13 +813,20 @@
     "official_url": "https://khoj.dev/",
     "description": "An open-source, self-hostable personal AI that can search and chat over your own notes and documents.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/khoj-ai/khoj",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "khoj.dev/pricing returned 404. app.khoj.dev states: 'Thank you for being part of the Khoj Cloud journey. We made the difficult decision to shut down the hosted service.' So paid_hosted is recorded as no (hosted service shut down, as stated on that page).",
+    "affiliate_fee": "",
     "source_urls": [
       "https://khoj.dev/",
       "https://docs.khoj.dev/",
@@ -685,7 +842,6 @@
         "https://app.khoj.dev/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -696,12 +852,20 @@
     "official_url": "https://github.com/LostRuins/koboldcpp",
     "description": "Run GGUF AI models locally with a KoboldAI UI, described as one file and zero install.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/LostRuins/koboldcpp",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/LostRuins/koboldcpp",
       "https://raw.githubusercontent.com/LostRuins/koboldcpp/concedo/LICENSE.md"
@@ -714,8 +878,6 @@
         "https://github.com/LostRuins/koboldcpp"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -726,12 +888,20 @@
     "official_url": "https://cinnamon.github.io/kotaemon/",
     "description": "An open-source, clean and customizable RAG UI for chatting with your documents (from Cinnamon).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/Cinnamon/kotaemon",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://cinnamon.github.io/kotaemon/",
       "https://github.com/Cinnamon/kotaemon",
@@ -742,8 +912,6 @@
         "https://raw.githubusercontent.com/Cinnamon/kotaemon/main/LICENSE.txt"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -754,12 +922,20 @@
     "official_url": "https://lancedb.com/",
     "description": "An open-source multimodal lakehouse / retrieval library you can run yourself, plus LanceDB Enterprise (including a LanceDB-managed deployment).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/lancedb/lancedb",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://lancedb.com/",
       "https://docs.lancedb.com/",
@@ -775,8 +951,6 @@
         "https://docs.lancedb.com/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -787,13 +961,20 @@
     "official_url": "https://www.langflow.org/",
     "description": "An open-source, Python-based visual framework for building AI applications; the homepage offers a free cloud account as well as self-deployment.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/langflow-ai/langflow",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "www.langflow.org/pricing returned 404. The homepage states you can 'Deploy yourself or sign up for a free cloud account' and 'Use a free, enterprise-grade cloud to deploy your app.' Paid cloud tiers were not listed on a pricing page we could open.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.langflow.org/",
       "https://docs.langflow.org/",
@@ -808,7 +989,6 @@
         "https://www.langflow.org/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -819,13 +999,20 @@
     "official_url": "https://www.librechat.ai/",
     "description": "An open-source ChatGPT-style UI you can self-host and connect to many model providers and agents.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/danny-avila/LibreChat",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "www.librechat.ai/pricing returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.librechat.ai/",
       "https://github.com/danny-avila/LibreChat",
@@ -836,7 +1023,6 @@
         "https://raw.githubusercontent.com/danny-avila/LibreChat/main/LICENSE"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -847,12 +1033,20 @@
     "official_url": "https://github.com/Ahwxorg/LibreY",
     "description": "A framework-free, JavaScript-free, privacy-respecting metasearch engine (a fork of LibreX).",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/Ahwxorg/LibreY",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/Ahwxorg/LibreY",
       "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/README.md",
@@ -866,8 +1060,6 @@
         "https://raw.githubusercontent.com/Ahwxorg/LibreY/main/README.md"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -878,12 +1070,20 @@
     "official_url": "https://github.com/ggml-org/llama.cpp",
     "description": "LLM inference in C/C++, built to run on a wide range of hardware, locally or on your own servers.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/ggml-org/llama.cpp",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/ggml-org/llama.cpp",
       "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md",
@@ -897,8 +1097,6 @@
         "https://github.com/ggml-org/llama.cpp"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -909,12 +1107,20 @@
     "official_url": "https://github.com/mozilla-ai/llamafile",
     "description": "Distribute and run LLMs with a single file (Mozilla Builders / mozilla-ai project).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/mozilla-ai/llamafile",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/mozilla-ai/llamafile",
       "https://raw.githubusercontent.com/Mozilla-Ocho/llamafile/main/README.md",
@@ -928,8 +1134,6 @@
         "https://github.com/mozilla-ai/llamafile"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -940,13 +1144,20 @@
     "official_url": "https://llmware.ai/",
     "description": "A toolkit for running AI agent workflows on your device or private infrastructure, described as having no cloud dependency and no token costs.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/llmware-ai/llmware",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "llmware.ai/pricing returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://llmware.ai/",
       "https://github.com/llmware-ai/llmware",
@@ -960,7 +1171,6 @@
         "https://llmware.ai/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -971,13 +1181,20 @@
     "official_url": "https://github.com/lobehub/lobe-chat",
     "description": "An open-source, modern chat UI and framework for working with many AI providers (LobeHub).",
     "license": "LobeHub Community License (based on Apache-2.0, with additional conditions on derivative commercial distribution)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/lobehub/lobe-chat",
     "affiliate_program": "unknown",
     "affiliate_url": "",
     "affiliate_terms": "lobehub.com, lobehub.com/pricing and lobehub.com/docs returned HTTP 402 on 2026-11-30, so the marketing site was not readable. LICENSE and README were fetched from raw.githubusercontent.com/lobehub/lobe-chat. The GitHub HTML URL redirected to github.com/lobehub/lobehub.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://raw.githubusercontent.com/lobehub/lobe-chat/HEAD/README.md",
       "https://raw.githubusercontent.com/lobehub/lobe-chat/HEAD/LICENSE",
@@ -989,7 +1206,6 @@
       ]
     },
     "url_status": "partial",
-    "affiliate_fee": "",
     "date_verified": "2026-11-30"
   },
   {
@@ -999,12 +1215,20 @@
     "official_url": "https://localai.io/",
     "description": "Run open models for chat, images, speech and video on your own hardware, with an OpenAI- and Anthropic-compatible API.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/mudler/LocalAI",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://localai.io/",
       "https://github.com/mudler/LocalAI",
@@ -1018,8 +1242,6 @@
         "https://localai.io/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1030,13 +1252,20 @@
     "official_url": "https://manticoresearch.com/",
     "description": "An open-source search database for full-text, typo-tolerant, vector, hybrid and conversational search, queried over SQL or HTTP on your own servers.",
     "license": "GPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/manticoresoftware/manticoresearch",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "manticoresearch.com/pricing/ returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://manticoresearch.com/",
       "https://github.com/manticoresoftware/manticoresearch",
@@ -1050,7 +1279,6 @@
         "https://manticoresearch.com/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1061,13 +1289,20 @@
     "official_url": "https://www.meilisearch.com/",
     "description": "A typo-tolerant search engine you can self-host for free, or use as Meilisearch Cloud (from $20/month with a 14-day trial, per the pricing page).",
     "license": "MIT AND OpenLDAP AND BUSL-1.1 (as the SPDX identifier in LICENSE; enterprise edition is BUSL 1.1)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "no",
+    "free_tier_summary": "Cloud has a 14-day free trial, which is not recorded as an ongoing free tier. The page says self-hosting the open-source engine is free, and that no credit card is required to start the trial.",
+    "pricing_summary": "Checked 2026-12-05. Meilisearch Cloud starts at $20/month. The page says the monthly price is fixed for the instance no matter how many searches you run.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/meilisearch/meilisearch",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "www.meilisearch.com/partners and /affiliate returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.meilisearch.com/",
       "https://www.meilisearch.com/pricing",
@@ -1080,9 +1315,14 @@
       ],
       "paid_hosted": [
         "https://www.meilisearch.com/pricing"
+      ],
+      "pricing": [
+        "https://www.meilisearch.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.meilisearch.com/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1093,13 +1333,20 @@
     "official_url": "https://milvus.io/",
     "description": "An open-source, high-performance vector database you can self-host; Zilliz Cloud is the fully managed offering.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/milvus-io/milvus",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://zilliz.com/partners",
     "affiliate_terms": "zilliz.com/partners is a 'Become a partner' page. zilliz.com/affiliate returned 404. No public commission affiliate program was found.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://milvus.io/",
       "https://zilliz.com/pricing",
@@ -1115,7 +1362,6 @@
         "https://zilliz.com/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1126,12 +1372,20 @@
     "official_url": "https://llm.mlc.ai/",
     "description": "A machine learning compiler and high-performance deployment engine for running large language models across platforms.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/mlc-ai/mlc-llm",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://llm.mlc.ai/",
       "https://github.com/mlc-ai/mlc-llm",
@@ -1145,8 +1399,6 @@
         "https://llm.mlc.ai/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1157,12 +1409,20 @@
     "official_url": "https://github.com/ml-explore/mlx-lm",
     "description": "Run and work with large language models on Apple silicon using the MLX framework.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/ml-explore/mlx-lm",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/ml-explore/mlx-lm",
       "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/LICENSE"
@@ -1172,8 +1432,6 @@
         "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1184,13 +1442,20 @@
     "official_url": "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
     "description": "A popular open-source, deploy-yourself web UI for chatting with LLM APIs (the ChatGPT-Next-Web / NextChat project).",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "nextchat.github.io returned 404. Facts are from the GitHub repo, README and LICENSE.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
       "https://raw.githubusercontent.com/ChatGPTNextWeb/ChatGPT-Next-Web/main/README.md",
@@ -1201,7 +1466,6 @@
         "https://raw.githubusercontent.com/ChatGPTNextWeb/ChatGPT-Next-Web/main/LICENSE"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1212,17 +1476,26 @@
     "official_url": "https://ollama.com/",
     "description": "Run open models locally on your computer, or in Ollama's cloud, with an API that keeps prompts off training data (vendor wording).",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "no",
+    "free_tier_summary": "The cloud pricing page does not state a free token allowance. Pay as you go has a $0 subscription and says you pay per token for cloud models. Running models locally is included and remains free to use, which is the 2026-11-30 free-to-use value.",
+    "pricing_summary": "Checked 2026-12-05. Pay as you go is listed at $0 and includes running models locally, no subscription, and 3 concurrent requests. Pro is shown as $20/month or $200/year billed annually ($16.67/month billed annually). Max is shown as $100/month.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/ollama/ollama",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://ollama.com/",
       "https://ollama.com/cloud",
       "https://github.com/ollama/ollama",
-      "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE"
+      "https://raw.githubusercontent.com/ollama/ollama/main/LICENSE",
+      "https://ollama.com/pricing"
     ],
     "field_sources": {
       "license": [
@@ -1233,10 +1506,14 @@
       ],
       "self_hostable": [
         "https://ollama.com/"
+      ],
+      "pricing": [
+        "https://ollama.com/pricing"
+      ],
+      "free_tier": [
+        "https://ollama.com/pricing"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1247,13 +1524,20 @@
     "official_url": "https://openwebui.com/",
     "description": "A self-hosted, provider-agnostic workspace for talking to local and cloud models and agents, on your own infrastructure.",
     "license": "Open WebUI License (BSD-3-Clause-style terms plus branding conditions, including a 50-user exception)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/open-webui/open-webui",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "openwebui.com/pricing returned 404. The LICENSE is not plain BSD-3-Clause: condition 4 restricts removing Open WebUI branding above 50 end users unless you have written permission or an enterprise license.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://openwebui.com/",
       "https://docs.openwebui.com/",
@@ -1269,7 +1553,6 @@
         "https://docs.openwebui.com/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1280,13 +1563,20 @@
     "official_url": "https://opensearch.org/",
     "description": "A community-driven, Apache-licensed search and analytics suite you can self-host; Amazon also sells Amazon OpenSearch Service.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/opensearch-project/OpenSearch",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "Paid hosted product evidence is AWS's Amazon OpenSearch Service pricing page, not a program on opensearch.org. opensearch.org/license/ returned 404; the Apache-2.0 text is from the project's LICENSE.txt.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://opensearch.org/",
       "https://opensearch.org/about/",
@@ -1302,7 +1592,6 @@
         "https://aws.amazon.com/opensearch-service/pricing/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1313,12 +1602,20 @@
     "official_url": "https://www.paradedb.com/",
     "description": "Postgres-native full-text and vector search, offered from self-hosted to fully managed (including BYOC).",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/paradedb/paradedb",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://www.paradedb.com/",
       "https://www.paradedb.com/pricing",
@@ -1333,8 +1630,6 @@
         "https://www.paradedb.com/pricing"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1345,12 +1640,20 @@
     "official_url": "https://github.com/pgvector/pgvector",
     "description": "Open-source vector similarity search for PostgreSQL, installed as an extension on a database you run.",
     "license": "PostgreSQL license text (the LICENSE file does not use a short title; it is the standard PostgreSQL/BSD-style permission grant)",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/pgvector/pgvector",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/pgvector/pgvector",
       "https://raw.githubusercontent.com/pgvector/pgvector/master/README.md",
@@ -1364,8 +1667,6 @@
         "https://github.com/pgvector/pgvector"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1376,13 +1677,20 @@
     "official_url": "https://docs.privategpt.dev/",
     "description": "Ask questions of your documents with a private, self-hosted RAG application; the docs say the goal is a Claude-style API on your own infrastructure.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/zylon-ai/private-gpt",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "zylon.ai describes a pre-configured on-prem server with 'zero cloud dependency.' zylon.ai/pricing returned 404, so a paid hosted/cloud product was not confirmed.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://docs.privategpt.dev/",
       "https://zylon.ai/",
@@ -1397,7 +1705,6 @@
         "https://docs.privategpt.dev/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1408,13 +1715,20 @@
     "official_url": "https://qdrant.tech/",
     "description": "An open-source vector database and search engine, also offered as Qdrant Managed Cloud, Hybrid Cloud and Private Cloud.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Qdrant Cloud's pricing page lists a free tier, free forever, for testing and prototypes: a single-node cluster, 0.5 vCPU, 1 GB RAM, 4 GB disk, and free cloud inference with selected models.",
+    "pricing_summary": "Checked 2026-12-05. The free tier is the figure above. Standard is described as usage-based. A dollar rate for Standard was not copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/qdrant/qdrant",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://qdrant.tech/partners/",
     "affiliate_terms": "qdrant.tech/partners/ is a 'Become a partner' page. qdrant.tech/affiliate and /affiliates returned 404. No public commission affiliate program was found.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://qdrant.tech/",
       "https://qdrant.tech/pricing/",
@@ -1428,9 +1742,14 @@
       ],
       "paid_hosted": [
         "https://qdrant.tech/pricing/"
+      ],
+      "pricing": [
+        "https://qdrant.tech/pricing/"
+      ],
+      "free_tier": [
+        "https://qdrant.tech/pricing/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1441,13 +1760,20 @@
     "official_url": "https://quickwit.io/",
     "description": "A sub-second search and analytics engine designed to run on cloud storage. The homepage states that Quickwit has joined Datadog.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/quickwit-oss/quickwit",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "The official homepage announces that Quickwit joined Datadog. No Datadog Quickwit pricing page was opened, so paid_hosted is unknown.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://quickwit.io/",
       "https://github.com/quickwit-oss/quickwit",
@@ -1461,7 +1787,6 @@
         "https://quickwit.io/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1472,13 +1797,20 @@
     "official_url": "https://ragflow.io/",
     "description": "An open-source RAG engine for building document-grounded AI agents, with deep document understanding (layout, OCR, tables).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/infiniflow/ragflow",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "ragflow.io/pricing returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://ragflow.io/",
       "https://github.com/infiniflow/ragflow",
@@ -1492,7 +1824,6 @@
         "https://ragflow.io/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1503,12 +1834,20 @@
     "official_url": "https://scrapy.org/",
     "description": "A widely used open-source Python framework for crawling websites and extracting structured data.",
     "license": "BSD-3-Clause",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/scrapy/scrapy",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://scrapy.org/",
       "https://docs.scrapy.org/",
@@ -1520,8 +1859,6 @@
         "https://raw.githubusercontent.com/scrapy/scrapy/master/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1532,12 +1869,20 @@
     "official_url": "https://docs.searxng.org/",
     "description": "A privacy-respecting, open-source metasearch engine you run yourself; it aggregates results from other search services without tracking you.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/searxng/searxng",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://docs.searxng.org/",
       "https://github.com/searxng/searxng",
@@ -1548,8 +1893,6 @@
         "https://raw.githubusercontent.com/searxng/searxng/master/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1560,12 +1903,20 @@
     "official_url": "https://docs.sglang.ai/",
     "description": "Open-source high-performance LLM serving and inference framework, documented as widely deployed on GPUs.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/sgl-project/sglang",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://docs.sglang.ai/",
       "https://github.com/sgl-project/sglang",
@@ -1579,8 +1930,6 @@
         "https://docs.sglang.ai/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1591,12 +1940,20 @@
     "official_url": "https://docs.sillytavern.app/",
     "description": "A locally installed, highly customizable front-end for talking to text generation models and character cards.",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/SillyTavern/SillyTavern",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://docs.sillytavern.app/",
       "https://github.com/SillyTavern/SillyTavern",
@@ -1607,8 +1964,6 @@
         "https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1619,12 +1974,20 @@
     "official_url": "https://stormcrawler.net/",
     "description": "An open-source SDK for building low-latency, scalable web crawlers (originally on Apache Storm; also used with other streams/search stacks).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/DigitalPebble/storm-crawler",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://stormcrawler.net/",
       "https://github.com/DigitalPebble/storm-crawler",
@@ -1635,8 +1998,6 @@
         "https://raw.githubusercontent.com/DigitalPebble/storm-crawler/master/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1647,12 +2008,20 @@
     "official_url": "https://github.com/NVIDIA/TensorRT-LLM",
     "description": "NVIDIA's open-source library for optimizing and running large language model inference with TensorRT.",
     "license": "Apache-2.0, with third-party notices (including MIT and BSD-3-Clause components) in the same LICENSE file",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/NVIDIA/TensorRT-LLM",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/NVIDIA/TensorRT-LLM",
       "https://nvidia.github.io/TensorRT-LLM/",
@@ -1663,8 +2032,6 @@
         "https://raw.githubusercontent.com/NVIDIA/TensorRT-LLM/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1675,13 +2042,20 @@
     "official_url": "https://huggingface.co/docs/text-generation-inference/index",
     "description": "Hugging Face's toolkit for deploying and serving large language models (Text Generation Inference).",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/huggingface/text-generation-inference",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "huggingface.co/pricing was opened while researching TGI; it is Hugging Face platform pricing, not a TGI-specific cloud SKU, so paid_hosted is unknown.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://huggingface.co/docs/text-generation-inference/index",
       "https://github.com/huggingface/text-generation-inference",
@@ -1693,7 +2067,6 @@
         "https://raw.githubusercontent.com/huggingface/text-generation-inference/main/LICENSE"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1704,12 +2077,20 @@
     "official_url": "https://github.com/oobabooga/text-generation-webui",
     "description": "A widely used Gradio web UI for running large language models locally (often called oobabooga).",
     "license": "AGPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/oobabooga/text-generation-webui",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/oobabooga/text-generation-webui",
       "https://raw.githubusercontent.com/oobabooga/text-generation-webui/main/LICENSE"
@@ -1719,8 +2100,6 @@
         "https://raw.githubusercontent.com/oobabooga/text-generation-webui/main/LICENSE"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1731,13 +2110,20 @@
     "official_url": "https://typesense.org/",
     "description": "An open-source typo-tolerant search engine you can self-host, with Typesense Cloud as the hosted SaaS version.",
     "license": "GPL-3.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/typesense/typesense",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "typesense.org/affiliate and typesense.org/partners returned 404.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://typesense.org/",
       "https://cloud.typesense.org/",
@@ -1752,7 +2138,6 @@
         "https://cloud.typesense.org/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1763,13 +2148,20 @@
     "official_url": "https://github.com/weaviate/Verba",
     "description": "Weaviate's open-source RAG application for chatting with your documents (The Golden RAGtriever).",
     "license": "BSD-3-Clause",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/weaviate/Verba",
     "affiliate_program": "none_found",
     "affiliate_url": "",
     "affiliate_terms": "verba.weaviate.io did not respond. Facts are from the GitHub repo and Weaviate's Verba blog post.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/weaviate/Verba",
       "https://weaviate.io/blog/verba-open-source-rag-app",
@@ -1780,7 +2172,6 @@
         "https://raw.githubusercontent.com/weaviate/Verba/main/LICENSE"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1791,13 +2182,20 @@
     "official_url": "https://vespa.ai/",
     "description": "An open-source engine for large-scale search, recommendation and serving; Vespa also offers Vespa Cloud, Vespa Enclave and Vespa Enterprise.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/vespa-engine/vespa",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://vespa.ai/partners/",
     "affiliate_terms": "vespa.ai/partners/ is a 'Become a partner' / technology-partner directory (for example AWS ISV Accelerate). It does not describe a public commission affiliate program.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://vespa.ai/",
       "https://vespa.ai/pricing",
@@ -1815,7 +2213,6 @@
         "https://cloud.vespa.ai/"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1826,12 +2223,20 @@
     "official_url": "https://vllm.ai/",
     "description": "High-throughput, memory-efficient inference and serving for open-source models, with an OpenAI-compatible API, on hardware you run.",
     "license": "Apache-2.0",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/vllm-project/vllm",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://vllm.ai/",
       "https://docs.vllm.ai/en/latest/",
@@ -1846,8 +2251,6 @@
         "https://vllm.ai/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1858,13 +2261,20 @@
     "official_url": "https://weaviate.io/",
     "description": "An AI-native vector database you can self-host or use as Weaviate Cloud, with a free tier described on the pricing page.",
     "license": "BSD-3-Clause, with the wl/ directory under the Weaviate License / a separate enterprise license (as stated in LICENSE)",
+    "offering": "open-core",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The pricing page lists a Free plan at $0/month, no credit card, described as always free: 1 database per user, 100,000 objects, 1 GB memory, 10 GB disk, 1 collection, up to 3 tenants, embeddings at 2,000 requests/day, and Query Agent at 1,000 requests/month.",
+    "pricing_summary": "Checked 2026-12-05. The free plan is $0/month with the limits in the free-tier line. Paid usage rates are on the same page and were not copied into this sentence.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/weaviate/weaviate",
     "affiliate_program": "partner_only",
     "affiliate_url": "https://weaviate.io/partners",
     "affiliate_terms": "weaviate.io/partners describes a Weaviate Partner Program ('Become a Partner', 'Register a Deal'). It is not described as a public commission affiliate program.",
+    "affiliate_fee": "",
     "source_urls": [
       "https://weaviate.io/",
       "https://weaviate.io/pricing",
@@ -1878,9 +2288,14 @@
       ],
       "paid_hosted": [
         "https://weaviate.io/pricing"
+      ],
+      "pricing": [
+        "https://weaviate.io/pricing"
+      ],
+      "free_tier": [
+        "https://weaviate.io/pricing"
       ]
     },
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1891,12 +2306,20 @@
     "official_url": "https://github.com/benbusby/whoogle-search",
     "description": "A self-hosted, ad-free, privacy-respecting frontend for Google Search.",
     "license": "MIT",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/benbusby/whoogle-search",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://github.com/benbusby/whoogle-search",
       "https://raw.githubusercontent.com/benbusby/whoogle-search/main/README.md",
@@ -1910,8 +2333,6 @@
         "https://raw.githubusercontent.com/benbusby/whoogle-search/main/README.md"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
   },
@@ -1922,12 +2343,20 @@
     "official_url": "https://yacy.net/",
     "description": "A distributed, peer-to-peer search engine you can run yourself, with your own crawl and index.",
     "license": "GPL-2.0-or-later, with some files under the GNU Lesser General Public License (as stated in COPYRIGHT)",
+    "offering": "open-source",
     "self_hostable": "yes",
     "free_to_use": "yes",
     "paid_hosted": "no",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not recorded on the 2026-11-30 check.",
+    "pricing_summary": "No price figure was copied on the 2026-11-30 check. Free to use and paid cloud on this row are that check's record.",
+    "pricing_checked": "2026-11-30",
+    "added_on": "2026-11-30",
     "repo_url": "https://github.com/yacy/yacy_search_server",
     "affiliate_program": "none_found",
     "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
     "source_urls": [
       "https://yacy.net/",
       "https://github.com/yacy/yacy_search_server",
@@ -1941,9 +2370,2860 @@
         "https://yacy.net/"
       ]
     },
-    "affiliate_terms": "",
-    "affiliate_fee": "",
     "url_status": "ok",
     "date_verified": "2026-11-30"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity API",
+    "category": "AI search & answer engines",
+    "official_url": "https://docs.perplexity.ai/docs/getting-started/overview",
+    "description": "Perplexity's docs describe search, agent, embedding, and orchestrator APIs. The orchestrator page says it calls frontier and open-weight models through one API key, in the OpenAI or Anthropic request format.",
+    "license": "No open-source license found on the docs pages checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free allowance was not described in the pricing sections checked on 2026-12-05.",
+    "pricing_summary": "The pricing page lists web_search (standard) at $0.0025 per invocation ($2.50 per 1,000) and web_search Fast Search at $0.001 per invocation ($1.00 per 1,000). Image search is listed at $0.0025 per successful invocation. Model token rates are on the same docs and were not copied here.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://docs.perplexity.ai/docs/getting-started/overview",
+      "https://docs.perplexity.ai/docs/getting-started/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://docs.perplexity.ai/docs/getting-started/overview"
+      ],
+      "pricing": [
+        "https://docs.perplexity.ai/docs/getting-started/pricing"
+      ],
+      "free_tier": [
+        "https://docs.perplexity.ai/docs/getting-started/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "exa",
+    "name": "Exa",
+    "category": "AI search & answer engines",
+    "official_url": "https://exa.ai/",
+    "description": "Exa's pricing page describes a search API, a contents API, an agent API, and a monitors API, and calls Exa an AI search engine with crawling tools.",
+    "license": "No open-source license found on the pages checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Starter plan is free: $10 of credits a month plus a $10 bonus, with no payment method required. The page says that is about 2,500 Lite searches.",
+    "pricing_summary": "Starter is the free credit above. The Developer section says search from $4 per 1,000 requests, with no commitment. Eligible startups are offered up to $15,000 in credits, and the page says amounts vary by partner program.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://exa.ai/",
+      "https://exa.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://exa.ai/pricing"
+      ],
+      "pricing": [
+        "https://exa.ai/pricing"
+      ],
+      "free_tier": [
+        "https://exa.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "tavily",
+    "name": "Tavily",
+    "category": "AI search & answer engines",
+    "official_url": "https://www.tavily.com/",
+    "description": "Tavily's pricing page describes an API for search, extract, and crawl, and says you sign up for an API key.",
+    "license": "No open-source license found on the pages checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The pricing FAQ says you start with 1,000 free API credits per month, with no credit card required. Credits reset on the first day of each month.",
+    "pricing_summary": "The free credit is the figure copied here. A $0.008 figure appeared on the page without a plan name beside it, so it is not repeated. The page also says a student offer is at no cost.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.tavily.com/pricing",
+      "https://docs.tavily.com/"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://www.tavily.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.tavily.com/pricing"
+      ],
+      "description": [
+        "https://www.tavily.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "brave-search-api",
+    "name": "Brave Search API",
+    "category": "AI search & answer engines",
+    "official_url": "https://brave.com/search/api/",
+    "description": "Brave's page describes a search API that returns URLs, text, news, and images, and says answers come from Brave's own index.",
+    "license": "No open-source license found on the page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Search plan says it includes $5 in free credits every month. Credits are described as applied to the account.",
+    "pricing_summary": "The Search plan is listed at $5 per 1,000 requests, with a capacity line of 50 queries per second. The page also says up to $20 in free calls every month in a separate headline; both figures are on the page, and they are not the same number.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://brave.com/search/api/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://brave.com/search/api/"
+      ],
+      "pricing": [
+        "https://brave.com/search/api/"
+      ],
+      "free_tier": [
+        "https://brave.com/search/api/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "kagi",
+    "name": "Kagi",
+    "category": "AI search & answer engines",
+    "official_url": "https://kagi.com/",
+    "description": "Kagi's pricing page describes a paid, ad-free search product funded by its users, with a search and an assistant.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A Trial plan is free and includes 100 searches. The FAQ says the trial also includes 100 interactions with Kagi Assistant.",
+    "pricing_summary": "On 2026-12-05 the individual monthly prices were Trial free (100 searches), Starter $5/month (300 searches), Professional $10/month (unlimited searches), and Ultimate $25/month (unlimited searches and Premium AI). The page says prices are plus sales tax, and annual billing is labelled 10% off.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://kagi.com/",
+      "https://kagi.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://kagi.com/pricing"
+      ],
+      "pricing": [
+        "https://kagi.com/pricing"
+      ],
+      "free_tier": [
+        "https://kagi.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "you-com",
+    "name": "You.com",
+    "category": "AI search & answer engines",
+    "official_url": "https://you.com/",
+    "description": "You.com's pricing page describes web search, extract, and inference router APIs.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Web Search API free tier is live search through the MCP server, with no API key and no account, up to 100 queries a day.",
+    "pricing_summary": "Web Search API Standard is listed at $5 per 1,000 calls. ExtractLite is listed at $0.90 per 1,000 URLs. Other extract and research rates are on the same page and were not all copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://you.com/",
+      "https://you.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://you.com/pricing"
+      ],
+      "pricing": [
+        "https://you.com/pricing"
+      ],
+      "free_tier": [
+        "https://you.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "vane",
+    "name": "Vane",
+    "category": "AI search & answer engines",
+    "official_url": "https://github.com/ItzCrazyKns/Vane",
+    "description": "The GitHub page says Vane is an AI-powered answering engine. The repository topics include self-hosted AI and SearXNG. The older Perplexica name redirects to this repository.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described. The software is free to run under the MIT license named on the repository.",
+    "pricing_summary": "No price figure was on the repository page checked on 2026-12-05.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/ItzCrazyKns/Vane",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/ItzCrazyKns/Vane"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/ItzCrazyKns/Vane"
+      ],
+      "license": [
+        "https://github.com/ItzCrazyKns/Vane"
+      ],
+      "self_hostable": [
+        "https://github.com/ItzCrazyKns/Vane"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "apify",
+    "name": "Apify",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://apify.com/",
+    "description": "Apify's site describes a marketplace of ready-to-run tools and a platform you pay for by plan plus compute.",
+    "license": "No open-source license for the Apify platform was found on the pricing page checked. Crawlee, which Apify publishes, is a separate row.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The pricing page lists a Free plan at $0.",
+    "pricing_summary": "Free is $0, with a line at $0.2 per compute unit in that part of the page. A later line describes a \"$19 Starter plan + pay as you go\". The comparison table names Free, Starter, Scale, Business, and Enterprise.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://apify.com/",
+      "https://apify.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://apify.com/"
+      ],
+      "pricing": [
+        "https://apify.com/pricing"
+      ],
+      "free_tier": [
+        "https://apify.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "browserbase",
+    "name": "Browserbase",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://www.browserbase.com/",
+    "description": "Browserbase's pricing page describes hosted browser hours for automation.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A Free plan is listed. The free column includes 1 browser hour.",
+    "pricing_summary": "Developer is $20/month and the Developer section includes 100 browser hours. Startup is $99/month and includes 500 browser hours.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.browserbase.com/",
+      "https://www.browserbase.com/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://www.browserbase.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.browserbase.com/pricing"
+      ],
+      "description": [
+        "https://www.browserbase.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "spider",
+    "name": "Spider",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://spider.cloud/",
+    "description": "Spider's pricing page describes a web crawler you can pay for by the gigabyte or as an unlimited plan.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 plan was not named in the headlines checked. The page says there is no subscription on the pay-as-you-go option.",
+    "pricing_summary": "The page says starting at $1/GB, no subscription, top up from $5, and unlimited requests from $40 a month. A further unlimited line reads \"$350/mo \u00b7 25 requests at once\".",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://spider.cloud/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://spider.cloud/pricing"
+      ],
+      "pricing": [
+        "https://spider.cloud/pricing"
+      ],
+      "free_tier": [
+        "https://spider.cloud/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "scrapfly",
+    "name": "Scrapfly",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://scrapfly.io/",
+    "description": "Scrapfly's pricing page describes a web scraping API billed by credits, with one API key across its products.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan is 1,000 credits every month, renewed each month, with no credit card. The page says that is for prototypes and smoke tests.",
+    "pricing_summary": "A paid plan is shown at $30/month next to that free-credit explanation. Other credit rates are on the page and were not copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://scrapfly.io/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://scrapfly.io/pricing"
+      ],
+      "free_tier": [
+        "https://scrapfly.io/pricing"
+      ],
+      "description": [
+        "https://scrapfly.io/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "crawl4ai",
+    "name": "Crawl4AI",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://github.com/unclecode/crawl4ai",
+    "description": "The repository says Crawl4AI Cloud is a hosted scraping, extraction, and search API, and that this repo is the Apache-2.0 crawler behind it, which you can run with Python or Docker.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The repository says the cloud offers a free API key and 1,000 credits a month, with no card.",
+    "pricing_summary": "The free cloud credit is the figure copied. A paid cloud rate was not copied from this page.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/unclecode/crawl4ai",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/unclecode/crawl4ai"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/unclecode/crawl4ai"
+      ],
+      "license": [
+        "https://github.com/unclecode/crawl4ai"
+      ],
+      "free_tier": [
+        "https://github.com/unclecode/crawl4ai"
+      ],
+      "self_hostable": [
+        "https://github.com/unclecode/crawl4ai"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "browser-use",
+    "name": "Browser Use",
+    "category": "Web scraping & data platforms",
+    "official_url": "https://github.com/browser-use/browser-use",
+    "description": "The repository describes an open-source browser agent: you give it a task and a model drives a real browser. It says it runs on any LLM, locally or on Browser Use Cloud.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "The page does not state a hosted free allowance. It does say the library runs locally.",
+    "pricing_summary": "No cloud price was copied. The page says the library is MIT licensed and mentions Browser Use Cloud without a price in the text used here.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/browser-use/browser-use",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/browser-use/browser-use"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/browser-use/browser-use"
+      ],
+      "license": [
+        "https://github.com/browser-use/browser-use"
+      ],
+      "self_hostable": [
+        "https://github.com/browser-use/browser-use"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "openai-api",
+    "name": "OpenAI API",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://developers.openai.com/api/docs/pricing",
+    "description": "OpenAI's API pricing page lists token prices for its models. This row is the API, not the ChatGPT app.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 API allowance was not described in the token tables checked.",
+    "pricing_summary": "Prices are per 1M tokens. In the Standard table, columns are Input, Output, Cached input, 30m write, and 12h write. gpt-6.2-sol is $2.00 input and $10.00 output. The page also lists batch, flex, fast, and other models.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "pricing": [
+        "https://developers.openai.com/api/docs/pricing"
+      ],
+      "free_tier": [
+        "https://developers.openai.com/api/docs/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://chatgpt.com/",
+    "description": "OpenAI's pricing page describes ChatGPT as the chat product, with a free version and paid plans named Go, Plus, Pro, Business, and Enterprise.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The page lists a Free plan, described as best for trying out ChatGPT, with unlimited text chats with GPT-6 subject to the page's abuse-guardrail note.",
+    "pricing_summary": "The FAQ says paid plans (Go, Plus, Business, and Enterprise) are priced per user per month. Dollar amounts for Go and Plus were not in the fetched HTML. Page data includes the label \"ChatGPT Pricing > Consumer > Pro $100\", and the Pro card says \"From\" and describes three usage tiers, so $100 is not recorded here as the only Pro price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://chatgpt.com/",
+      "https://chatgpt.com/pricing/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://chatgpt.com/pricing/"
+      ],
+      "pricing": [
+        "https://chatgpt.com/pricing/"
+      ],
+      "free_tier": [
+        "https://chatgpt.com/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "anthropic-api",
+    "name": "Claude Platform",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "description": "Anthropic's platform pricing page lists Claude model token prices. This row is the API. The Claude chat plans are a separate row.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 API tier was not in the model table checked.",
+    "pricing_summary": "The table columns are Input, Output, 5m writes, 1h writes, and Hits and refreshes, in $/MTok. Claude Sonnet 5.5 is $2 input and $10 output. Claude Haiku 5.5 is $0.10 input and $0.50 output for prompts up to 100,000 tokens. Other models are on the same page.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ],
+      "description": [
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ],
+      "free_tier": [
+        "https://platform.claude.com/docs/en/about-claude/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://claude.com/",
+    "description": "Anthropic's pricing page describes Claude as a chat product on the web, desktop, and mobile, with paid plans that add Claude Code and more usage.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0, described as free for everyone, with limited usage every 5 hours and every week.",
+    "pricing_summary": "Pro is $17 per month with annual billing ($200 billed up front) or $20 if billed monthly. Max is $100 per month. Ultra is $200 per month. The page says prices exclude tax and can change. Team seats are also listed, at $20 per seat per month billed annually ($25 monthly) for one seat type and $100 ($125 monthly) for another.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://claude.com/",
+      "https://claude.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://claude.com/pricing"
+      ],
+      "pricing": [
+        "https://claude.com/pricing"
+      ],
+      "free_tier": [
+        "https://claude.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "category": "AI coding assistants",
+    "official_url": "https://claude.com/product/claude-code",
+    "description": "Claude Code's product page says you hand Claude a bug fix, test, or multi-day migration, set permissions, and steer it from the desktop, terminal, IDE, Slack, or the web.",
+    "license": "No open-source license found on the product page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Claude's pricing page says Claude Code is not on the Free plan and is included on Pro, Max, and Ultra. Those chat plans are on the Claude row.",
+    "pricing_summary": "The product page says that with a Claude Console account, Claude Code consumes API tokens at standard API pricing. It also says one research-preview option on Claude Code is priced at $8/$40 per million tokens. The chat-plan prices are on the Claude row, not repeated as a separate seat price here.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://claude.com/product/claude-code",
+      "https://claude.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://claude.com/product/claude-code"
+      ],
+      "pricing": [
+        "https://claude.com/product/claude-code",
+        "https://claude.com/pricing"
+      ],
+      "free_tier": [
+        "https://claude.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://mistral.ai/",
+    "description": "Mistral's pricing page describes Vibe, a personal AI agent with chat, search, and coding, and an API billed per million tokens.",
+    "license": "No open-source license for the hosted Vibe product or the API was stated on the pricing page checked. Mistral also publishes open models; that license was not the page used here.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The FAQ says the Free plan provides limited access to Vibe, including chat, search, creation, and Vibe for code, plus Mistral Studio.",
+    "pricing_summary": "The FAQ gives an API example: Mistral Large at $0.5 per million tokens in and $1.5 per million tokens out. It says batch processing reduces that price by 50%, and cached input can reduce input cost by up to 90%. Plan card prices for paid Vibe seats were not copied because the extract did not pair them cleanly.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://mistral.ai/",
+      "https://mistral.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://mistral.ai/pricing"
+      ],
+      "pricing": [
+        "https://mistral.ai/pricing"
+      ],
+      "free_tier": [
+        "https://mistral.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "groq",
+    "name": "Groq",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://groq.com/",
+    "description": "Groq's site describes an inference cloud. The docs page checked lists model ids, speed, and a price per 1M tokens.",
+    "license": "No open-source license for the hosted service was found on the pages checked",
+    "offering": "commercial",
+    "self_hostable": "unknown",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 developer allowance was not stated on the model table checked. Rate-limit columns refer to a developer plan.",
+    "pricing_summary": "On the supported-models page, GPT OSS 120B (openai/gpt-oss-120b) is listed at $0.33 input and $0.71 output per 1M tokens. GPT OSS 20B is $0.17 input and $0.36 output. Whisper Large v3 is $0.111 per hour. Other models are on the page.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://groq.com/",
+      "https://console.groq.com/docs/models"
+    ],
+    "field_sources": {
+      "description": [
+        "https://groq.com/",
+        "https://console.groq.com/docs/models"
+      ],
+      "pricing": [
+        "https://console.groq.com/docs/models"
+      ],
+      "free_tier": [
+        "https://console.groq.com/docs/models"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "fireworks",
+    "name": "Fireworks",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://fireworks.ai/",
+    "description": "Fireworks' pricing page describes serverless inference you pay per token, reserved throughput, and running Fireworks inside your own cloud.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "unknown",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A free token allowance was not in the serverless section checked.",
+    "pricing_summary": "Serverless is described as pay per token, from $0.05 per 1M input tokens, with no commitment. The page says cached input is billed at half price or less, with no write fee.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://fireworks.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://fireworks.ai/pricing"
+      ],
+      "pricing": [
+        "https://fireworks.ai/pricing"
+      ],
+      "free_tier": [
+        "https://fireworks.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://openrouter.ai/",
+    "description": "OpenRouter's pricing page describes one API in front of many models, with Free, Standard, Business, and Enterprise plans.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan lists 25+ free models, 4 free providers, and chat and API access.",
+    "pricing_summary": "The Free plan is the allowance copied here. A large dollar figure on the homepage was a live total, not a plan price, and is not copied. Paid plan fees were not paired to a monthly price in the extract.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://openrouter.ai/",
+      "https://openrouter.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://openrouter.ai/pricing"
+      ],
+      "pricing": [
+        "https://openrouter.ai/pricing"
+      ],
+      "free_tier": [
+        "https://openrouter.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "deepinfra",
+    "name": "DeepInfra",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://deepinfra.com/",
+    "description": "DeepInfra's pricing page says most language models are priced per token, with a lower rate for cached input on many of them.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 tier was not named in the model table checked.",
+    "pricing_summary": "One listed row, DeepSeek-V4-Pro, is $1.30 per 1M input tokens ($0.10 cached) and $2.60 per 1M output tokens, with a 1024k context. Other model rows are on the page, including discounted prices shown next to list prices.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://deepinfra.com/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://deepinfra.com/pricing"
+      ],
+      "description": [
+        "https://deepinfra.com/pricing"
+      ],
+      "free_tier": [
+        "https://deepinfra.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://replicate.com/",
+    "description": "Replicate's pricing page says you pay for what you use. Public models are billed by hardware time or by input and output, and the page says the community has contributed open-source models.",
+    "license": "No single license: the page says public models include community open-source models and proprietary models. The platform's own license was not stated.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A platform free tier was not stated in the pricing introduction checked.",
+    "pricing_summary": "Examples on the page: black-forest-labs/flux-1.1-pro at $0.04 per output image, and black-forest-labs/flux-dev at $0.025 per output image. The page says the model's own page has the estimate.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://replicate.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://replicate.com/pricing"
+      ],
+      "pricing": [
+        "https://replicate.com/pricing"
+      ],
+      "free_tier": [
+        "https://replicate.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://huggingface.co/pricing",
+    "description": "Hugging Face's pricing page describes Hub plans and inference hardware. This row is the platform, not the separate chat-ui project already in the directory.",
+    "license": "No single open-source license for the Hub was stated on the pricing page. Many models on the Hub have their own licenses.",
+    "offering": "commercial",
+    "self_hostable": "unknown",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "Pro includes $2 of inference credits monthly. A standing $0 Hub plan was not given a feature list in the extract, so the free tier is Unknown even though hardware lines say starting at $0.",
+    "pricing_summary": "Pro is $9/month and includes $2 of inference credits monthly, 10\u00d7 private storage, and other items listed on the page. Team is $20/month per user. The page also says on-demand GPU hardware starting at $0, and dedicated inference starting at $0.033/hour.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://huggingface.co/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://huggingface.co/pricing"
+      ],
+      "description": [
+        "https://huggingface.co/pricing"
+      ],
+      "free_tier": [
+        "https://huggingface.co/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "cloudflare-workers-ai",
+    "name": "Cloudflare Workers AI",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "description": "Cloudflare's docs describe Workers AI as model inference billed in neurons, included with Workers plans.",
+    "license": "No open-source license for the hosted models was stated on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The free allocation is 10,000 neurons per day at no charge, on both the Free and Paid Workers plans. The page says the daily free allocation was last updated in the doc on Nov 18, 2026.",
+    "pricing_summary": "Beyond the daily free neurons, Workers Paid is $0.011 per 1,000 neurons. The page says some named models require a paid billing method. Limits reset daily at 00:00 UTC.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+      ],
+      "free_tier": [
+        "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+      ],
+      "description": [
+        "https://developers.cloudflare.com/workers-ai/platform/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "gemini-api",
+    "name": "Gemini API",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "description": "Google's Gemini Developer API pricing page says you can start building free of charge, then move to prepaid and pay-as-you-go pricing.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free card says it is for developers and small projects: limited access to certain models, free input and output tokens, and Google AI Studio access. The page says content on the free tier is used to improve Google's products, with a link to the terms. It also says Gemini 4 Carbon is not available on the Free tier.",
+    "pricing_summary": "Paid is described as higher rate limits, context caching, a Batch API at a 50% cost reduction, and access to more models. A per-token number is not copied here because the rate tables are per model and this row does not single one out.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://ai.google.dev/gemini-api/docs/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "pricing": [
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ],
+      "free_tier": [
+        "https://ai.google.dev/gemini-api/docs/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek API",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "description": "DeepSeek's docs list model prices per 1M tokens for deepseek-flash and deepseek-v4-pro, plus search and fetch APIs.",
+    "license": "No open-source license for the hosted API was stated on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 API tier was not in the pricing table checked.",
+    "pricing_summary": "The model table has one column for DeepSeek-V4.1-Flash-1017 and one for DeepSeek-V4-Pro-0813. Cache-miss input, off-peak, is $0.15 and $0.66 per 1M tokens in that column order. The page says off-peak rates are half of peak rates. Search API (text) and Fetch API are each $0.75 per 1,000 successful requests.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://api-docs.deepseek.com/quick_start/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://api-docs.deepseek.com/quick_start/pricing"
+      ],
+      "description": [
+        "https://api-docs.deepseek.com/quick_start/pricing"
+      ],
+      "free_tier": [
+        "https://api-docs.deepseek.com/quick_start/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras Inference",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://www.cerebras.ai/pricing",
+    "description": "Cerebras' pricing page describes Cerebras Inference for development and, by agreement, other tiers. It also lists partner access through AWS Marketplace and OpenRouter.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A footnote says you add a valid payment method to receive a one-time $5 promotional credit. The credit expires 30 days after activation. The page says you will not be charged or automatically enrolled in paid usage. That is a one-time credit, not an ongoing free allowance.",
+    "pricing_summary": "The developer tier is described as for development, evaluation, and experimentation, not for production. The $5 credit is the figure copied. Per-token rates were not paired to a model in the extract.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.cerebras.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.cerebras.ai/pricing"
+      ],
+      "pricing": [
+        "https://www.cerebras.ai/pricing"
+      ],
+      "free_tier": [
+        "https://www.cerebras.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "litellm",
+    "name": "LiteLLM",
+    "category": "LLM APIs & model hosting",
+    "official_url": "https://github.com/BerriAI/litellm",
+    "description": "The repository describes LiteLLM as an AI gateway with a Rust core and a Python SDK that calls many LLM APIs in an OpenAI-style format. The README tells you to run the proxy yourself.",
+    "license": "MIT for content outside litellm/enterprise/, and a separate license for the litellm/enterprise/ directory, as stated in the repository LICENSE file",
+    "offering": "open-core",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not described. The MIT portion is free to run.",
+    "pricing_summary": "No hosted price was copied. The README has an Enterprise section that points at an enterprise license and support.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/BerriAI/litellm",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/BerriAI/litellm",
+      "https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/BerriAI/litellm"
+      ],
+      "license": [
+        "https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE"
+      ],
+      "self_hostable": [
+        "https://github.com/BerriAI/litellm"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/features/copilot",
+    "description": "GitHub's docs describe Copilot as an AI coding assistant in the editor, on GitHub, and in a CLI and app. The plans page says it is not currently available for GitHub Enterprise Server.",
+    "license": "No open-source license found on the plans page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Copilot Free includes limited access at no cost. The plans page says inline suggestions on Copilot Free are limited to 2,000 completions per month, and that Free and Student plans use auto model selection only.",
+    "pricing_summary": "Copilot Pro is $10 USD per month. Pro+ is $39 USD per month. Copilot Max is $100 USD per month. Copilot Business is $19 USD per granted seat per month. Copilot Enterprise is $39 USD per granted seat per month. Student access is free for verified students. The page says verified teachers and maintainers of popular open-source projects may be eligible for free Copilot Pro.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/features/copilot",
+      "https://docs.github.com/en/copilot/get-started/plans"
+    ],
+    "field_sources": {
+      "description": [
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ],
+      "pricing": [
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ],
+      "free_tier": [
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ],
+      "self_hostable": [
+        "https://docs.github.com/en/copilot/get-started/plans"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "AI coding assistants",
+    "official_url": "https://cursor.com/",
+    "description": "The cursor.com homepage describes Cursor as a coding agent. The account and billing help page, which cursor.com's pricing help resolved to, calls that product Grok Build and says it is part of The X Subscription, one subscription for Grok, Grok Build, and X.",
+    "license": "No open-source license found on the pages checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The X Subscription table on the help page lists Free at $0 with limited usage. Legacy Hobby is also listed as free, and the page says legacy plans are not available to new customers.",
+    "pricing_summary": "New customers use The X Subscription. The help page lists Plus $8/month, Premium $30/month, Super $100/month, and Ultra $200/month, and annual billing at $80, $300, $1,000, and $2,000 a year for those four. It says prices exclude tax. Legacy plans still listed: Pro $20/month, Pro+ $60/month, Ultra $200/month, Teams Standard $40/user/month, Teams Premium $120/user/month. On 2026-12-05, https://cursor.com/pricing redirected to https://grok.com/pricing.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://cursor.com/",
+      "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "https://grok.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://cursor.com/",
+        "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing"
+      ],
+      "pricing": [
+        "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing"
+      ],
+      "free_tier": [
+        "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "devin",
+    "name": "Devin",
+    "category": "AI coding assistants",
+    "official_url": "https://devin.ai/",
+    "description": "Devin's pricing page describes an agent for coding, with a desktop app, concurrent sessions, and a Devin API. On 2026-12-05, windsurf.com and codeium.com pricing URLs redirected to Devin.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0. The FAQ says the Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.",
+    "pricing_summary": "Pro is $20 per month. Max is $200 per month. Teams is a flat $80 per month. The page says Teams is self-serve.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://devin.ai/pricing",
+      "https://devin.ai/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://devin.ai/pricing"
+      ],
+      "pricing": [
+        "https://devin.ai/pricing"
+      ],
+      "free_tier": [
+        "https://devin.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "amazon-q-developer",
+    "name": "Amazon Q Developer",
+    "category": "AI coding assistants",
+    "official_url": "https://aws.amazon.com/q/developer/pricing/",
+    "description": "AWS describes Amazon Q Developer as a coding assistant with a free tier and a Pro tier, including agentic requests and Java upgrade limits.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free tier is described as advanced capabilities at zero cost, with 50 included agentic requests per month and 1,000 lines of code per month for the Java upgrade capability.",
+    "pricing_summary": "Pro is $19/month per user. The page says Pro includes the free tier's capabilities with expanded limits, and 4,000 lines of code per month per user for Java upgrades, pooled at the account level.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://aws.amazon.com/q/developer/pricing/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://aws.amazon.com/q/developer/pricing/"
+      ],
+      "pricing": [
+        "https://aws.amazon.com/q/developer/pricing/"
+      ],
+      "free_tier": [
+        "https://aws.amazon.com/q/developer/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "augment-code",
+    "name": "Augment Code",
+    "category": "AI coding assistants",
+    "official_url": "https://www.augmentcode.com/pricing",
+    "description": "Augment Code's pricing page describes coding agents, code review, and a CLI, sold as a flat team price rather than per seat.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "no",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A $0 plan was not in the Standard and Business sections checked.",
+    "pricing_summary": "Standard is $20/month, flat, with up to 50 seats and $20 of usage included. Business is $100/month, flat, with up to 50 seats and $100 of usage included. Both say there is no per-seat charge.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.augmentcode.com/pricing"
+    ],
+    "field_sources": {
+      "pricing": [
+        "https://www.augmentcode.com/pricing"
+      ],
+      "description": [
+        "https://www.augmentcode.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.augmentcode.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "qodo",
+    "name": "Qodo",
+    "category": "AI coding assistants",
+    "official_url": "https://www.qodo.ai/pricing/",
+    "description": "Qodo's pricing page describes an agentic code-review product billed with credits, plus a note that open-source projects are free.",
+    "license": "No open-source license for the Qodo product was found on the pricing page. The page says open-source projects can use it free.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "no",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A free trial is $0 for 14 days, with no credit card, unlimited reviews during the trial. The page also says open source is free for open-source projects. The trial is not an ongoing free plan for everyone else.",
+    "pricing_summary": "Pro team is listed at $30/month, with the card also showing $60 and $240 and a line of about 19 PR reviews and 2,000 credits. A credit is described as the unit for review activity. Extra credits are listed at $0.015 per credit in one section.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.qodo.ai/pricing/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.qodo.ai/pricing/"
+      ],
+      "pricing": [
+        "https://www.qodo.ai/pricing/"
+      ],
+      "free_tier": [
+        "https://www.qodo.ai/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "continue",
+    "name": "Continue",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/continuedev/continue",
+    "description": "The GitHub page describes Continue as an open-source coding agent. The license section says Apache 2.0, copyright 2023-2026 Continue Dev, Inc.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described. The software is free to run under Apache-2.0.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/continuedev/continue",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/continuedev/continue"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/continuedev/continue"
+      ],
+      "license": [
+        "https://github.com/continuedev/continue"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/Aider-AI/aider",
+    "description": "The GitHub page describes aider as AI pair programming in your terminal.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted product was described. The software is free to run under Apache-2.0.",
+    "pricing_summary": "No price was on the repository page checked. You still pay any model API you point it at; that cost is not Aider's price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/Aider-AI/aider",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/Aider-AI/aider"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/Aider-AI/aider"
+      ],
+      "license": [
+        "https://github.com/Aider-AI/aider"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/cline/cline",
+    "description": "The GitHub page describes Cline as an autonomous coding agent available as an SDK, an IDE extension, or a CLI.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described on the repository page.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/cline/cline",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/cline/cline"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/cline/cline"
+      ],
+      "license": [
+        "https://github.com/cline/cline"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/OpenHands/OpenHands",
+    "description": "The GitHub page describes OpenHands as AI-driven development. The older All-Hands-AI/OpenHands URL redirected here.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described on the repository page.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/OpenHands/OpenHands",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/OpenHands/OpenHands"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/OpenHands/OpenHands"
+      ],
+      "license": [
+        "https://github.com/OpenHands/OpenHands"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "roo-code",
+    "name": "Roo Code",
+    "category": "AI coding assistants",
+    "official_url": "https://github.com/RooCodeInc/Roo-Code",
+    "description": "The GitHub page says Roo Code gives you a whole dev team of AI agents.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described on the repository page.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/RooCodeInc/Roo-Code",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/RooCodeInc/Roo-Code"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/RooCodeInc/Roo-Code"
+      ],
+      "license": [
+        "https://github.com/RooCodeInc/Roo-Code"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "zed",
+    "name": "Zed",
+    "category": "AI coding assistants",
+    "official_url": "https://zed.dev/",
+    "description": "Zed's pricing page describes a code editor that is free forever, and a Pro plan with Zed-hosted models. The repository says the source is licensed primarily under GPL-3.0-or-later, with Apache-2.0 components where marked.",
+    "license": "GPL-3.0-or-later, with Apache-2.0 components where marked (as stated on the GitHub repository)",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The editor's personal plan is $0 and labelled free forever. The FAQ says that plan is for people who want the editor without AI, or who use their own keys.",
+    "pricing_summary": "Pro is $10 per month, with a free trial mentioned on the card. Pro is the plan the FAQ ties to Zed-hosted models.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/zed-industries/zed",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://zed.dev/pricing",
+      "https://github.com/zed-industries/zed"
+    ],
+    "field_sources": {
+      "description": [
+        "https://zed.dev/pricing"
+      ],
+      "license": [
+        "https://github.com/zed-industries/zed"
+      ],
+      "pricing": [
+        "https://zed.dev/pricing"
+      ],
+      "free_tier": [
+        "https://zed.dev/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "AI agents & automation",
+    "official_url": "https://n8n.io/",
+    "description": "n8n's site and docs describe a workflow automation product you can self-host. The GitHub README says it is fair-code under the Sustainable Use License and the n8n Enterprise License.",
+    "license": "Sustainable Use License and n8n Enterprise License (fair-code, as stated in the GitHub README). Not a plain MIT or Apache grant.",
+    "offering": "open-core",
+    "self_hostable": "yes",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free plan price was not copied. The docs describe a self-hosted Community edition under the sustainable use license.",
+    "pricing_summary": "The pricing page names Starter, Pro, and Enterprise, and says a standard self-hosted version is on GitHub. A dollar figure in the fetch was not clearly a plan price, so none is copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/n8n-io/n8n",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://n8n.io/",
+      "https://n8n.io/pricing/",
+      "https://github.com/n8n-io/n8n",
+      "https://docs.n8n.io/deploy/host-n8n"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/n8n-io/n8n",
+        "https://docs.n8n.io/deploy/host-n8n"
+      ],
+      "license": [
+        "https://github.com/n8n-io/n8n"
+      ],
+      "self_hostable": [
+        "https://docs.n8n.io/deploy/host-n8n",
+        "https://n8n.io/pricing/"
+      ],
+      "paid_hosted": [
+        "https://n8n.io/pricing/"
+      ],
+      "free_tier": [
+        "https://n8n.io/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "category": "AI agents & automation",
+    "official_url": "https://zapier.com/",
+    "description": "Zapier's pricing page describes workflow automation (Zaps) with AI tools in the editor, and names Free, Professional, Team, and Enterprise.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0/month and labelled free forever.",
+    "pricing_summary": "Professional is $19.99/month. Team and Enterprise are named. Their dollar prices were not in the lines used for this row.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://zapier.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://zapier.com/pricing"
+      ],
+      "pricing": [
+        "https://zapier.com/pricing"
+      ],
+      "free_tier": [
+        "https://zapier.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "crewai",
+    "name": "CrewAI",
+    "category": "AI agents & automation",
+    "official_url": "https://github.com/crewAIInc/crewAI",
+    "description": "The repository says CrewAI is a framework for orchestrating role-playing, autonomous agents, released under the MIT license. The company pricing page lists Free and Custom plans.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The pricing page lists a Free plan. The feature list of that plan was not copied beyond the plan name.",
+    "pricing_summary": "Custom is the other named plan. Dollar amounts on the fetched pricing page were not tied to a plan name in the extract, so none are copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/crewAIInc/crewAI",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/crewAIInc/crewAI",
+      "https://crewai.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/crewAIInc/crewAI"
+      ],
+      "license": [
+        "https://github.com/crewAIInc/crewAI"
+      ],
+      "free_tier": [
+        "https://crewai.com/pricing"
+      ],
+      "paid_hosted": [
+        "https://crewai.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "autogen",
+    "name": "AutoGen",
+    "category": "AI agents & automation",
+    "official_url": "https://github.com/microsoft/autogen",
+    "description": "The repository describes AutoGen as a programming framework for agentic AI. The license note says documentation is CC-BY-4.0 and code is MIT.",
+    "license": "MIT for code (LICENSE-CODE) and CC-BY-4.0 for documentation, as stated in the repository README",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted product was described on the repository page.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/microsoft/autogen",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/microsoft/autogen"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/microsoft/autogen"
+      ],
+      "license": [
+        "https://github.com/microsoft/autogen"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "activepieces",
+    "name": "Activepieces",
+    "category": "AI agents & automation",
+    "official_url": "https://www.activepieces.com/",
+    "description": "Activepieces' site describes AI agents and workflow automation. The GitHub README says the Community Edition is MIT and enterprise features are under a Commercial License.",
+    "license": "MIT for the Community Edition, with enterprise features under a Commercial License (as stated in the GitHub README)",
+    "offering": "open-core",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The pricing page lists Free at $0, free forever, no card.",
+    "pricing_summary": "The plan table, labelled billed monthly, shows Free $0, Plus $20/month, and Team $200/month. Ultimate says talk to sales. Embed is listed from $36k a year. Going over on Plus and Team is listed at $0.007 per credit.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/activepieces/activepieces",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.activepieces.com/pricing",
+      "https://github.com/activepieces/activepieces"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/activepieces/activepieces"
+      ],
+      "license": [
+        "https://github.com/activepieces/activepieces"
+      ],
+      "pricing": [
+        "https://www.activepieces.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.activepieces.com/pricing"
+      ],
+      "self_hostable": [
+        "https://github.com/activepieces/activepieces"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "category": "AI agents & automation",
+    "official_url": "https://github.com/langchain-ai/langchain",
+    "description": "The repository describes LangChain as an agent engineering platform. The license on the repository is MIT. LangSmith, the hosted product, is a separate row.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier for the library itself. LangSmith's free developer plan is on the LangSmith row.",
+    "pricing_summary": "No price for the library was on the repository page. The pricing page at langchain.com is recorded under LangSmith.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/langchain-ai/langchain",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/langchain-ai/langchain"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/langchain-ai/langchain"
+      ],
+      "license": [
+        "https://github.com/langchain-ai/langchain"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "langsmith",
+    "name": "LangSmith",
+    "category": "AI agents & automation",
+    "official_url": "https://www.langchain.com/pricing",
+    "description": "LangChain's pricing page is titled LangSmith Plans and Pricing and describes hosted seats for tracing and related product features.",
+    "license": "No open-source license for LangSmith was stated on the pricing page checked. The LangChain library is a separate MIT row.",
+    "offering": "commercial",
+    "self_hostable": "unknown",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Developer is $0 per seat per month.",
+    "pricing_summary": "Plus is $39 per seat per month. Other plan details are on the page.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.langchain.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.langchain.com/pricing"
+      ],
+      "pricing": [
+        "https://www.langchain.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.langchain.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "mastra",
+    "name": "Mastra",
+    "category": "AI agents & automation",
+    "official_url": "https://github.com/mastra-ai/mastra",
+    "description": "The repository describes Mastra as a TypeScript framework for AI products. It says the core is Apache-2.0 and code under directories named ee/ is under the Mastra Enterprise License.",
+    "license": "Apache-2.0 for the core, with ee/ directories under the Mastra Enterprise License (as stated in the GitHub README). The README says ee/ features can be used for development and testing without a license, and need an enterprise license for production.",
+    "offering": "open-core",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "unknown",
+    "free_tier": "unknown",
+    "free_tier_summary": "A hosted free tier was not described. The README's development-and-testing note is about the enterprise-licensed code, not a cloud plan.",
+    "pricing_summary": "No hosted price was copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/mastra-ai/mastra",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/mastra-ai/mastra"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/mastra-ai/mastra"
+      ],
+      "license": [
+        "https://github.com/mastra-ai/mastra"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "semantic-kernel",
+    "name": "Semantic Kernel",
+    "category": "AI agents & automation",
+    "official_url": "https://github.com/microsoft/semantic-kernel",
+    "description": "The repository describes Semantic Kernel as a way to integrate LLM technology into apps, and says it is under the MIT license.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted product was described on the repository page.",
+    "pricing_summary": "No price was copied. A dollar amount visible in the GitHub page chrome was not a Semantic Kernel plan price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/microsoft/semantic-kernel",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/microsoft/semantic-kernel"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/microsoft/semantic-kernel"
+      ],
+      "license": [
+        "https://github.com/microsoft/semantic-kernel"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "botpress",
+    "name": "Botpress",
+    "category": "AI agents & automation",
+    "official_url": "https://botpress.com/",
+    "description": "Botpress' pricing page describes a platform for building chat agents, with a free plan and paid conversation packs.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0.",
+    "pricing_summary": "A paid step is described as packs of 100 conversations for $65 ($0.65 per conversation). Another pack line is 100 for $50 ($0.50 per conversation). The page says every conversation includes $0.10 of AI usage covered by Botpress.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://botpress.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://botpress.com/pricing"
+      ],
+      "pricing": [
+        "https://botpress.com/pricing"
+      ],
+      "free_tier": [
+        "https://botpress.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "category": "RAG frameworks",
+    "official_url": "https://www.llamaindex.ai/",
+    "description": "The GitHub repository describes LlamaIndex as a document-processing platform and shows an MIT license. The company pricing page describes a hosted credit plan.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Pay-as-you-go is $0/month and includes 10,000 free credits every month, then $1.50 per 1,000 credits.",
+    "pricing_summary": "Pro is $500/month and includes 400,000 credits every month, then $1.25 per 1,000, plus a limited-time one-time bonus the page describes as 800k included credits. The library itself is the MIT project.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/run-llama/llama_index",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/run-llama/llama_index",
+      "https://www.llamaindex.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/run-llama/llama_index"
+      ],
+      "license": [
+        "https://github.com/run-llama/llama_index"
+      ],
+      "pricing": [
+        "https://www.llamaindex.ai/pricing"
+      ],
+      "free_tier": [
+        "https://www.llamaindex.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "dspy",
+    "name": "DSPy",
+    "category": "RAG frameworks",
+    "official_url": "https://github.com/stanfordnlp/dspy",
+    "description": "The repository describes DSPy as a framework for programming language models rather than prompting them.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described. The software is free to run.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/stanfordnlp/dspy",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/stanfordnlp/dspy"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/stanfordnlp/dspy"
+      ],
+      "license": [
+        "https://github.com/stanfordnlp/dspy"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "graphrag",
+    "name": "GraphRAG",
+    "category": "RAG frameworks",
+    "official_url": "https://github.com/microsoft/graphrag",
+    "description": "The repository describes GraphRAG as a modular graph-based retrieval-augmented generation system.",
+    "license": "MIT",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted product was described on the repository page.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/microsoft/graphrag",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/microsoft/graphrag"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/microsoft/graphrag"
+      ],
+      "license": [
+        "https://github.com/microsoft/graphrag"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "unstructured",
+    "name": "Unstructured",
+    "category": "RAG frameworks",
+    "official_url": "https://unstructured.io/",
+    "description": "Unstructured's GitHub repository is Apache-2.0 and describes converting documents to structured data. The pricing page describes a hosted credit balance.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The hosted signup includes $150 in credit, one time, with no card required. That is a one-time credit, not a monthly free plan. You can add balance from $50.",
+    "pricing_summary": "The $150 credit is the hosted figure copied. Per-page rates are on the pricing page and were not copied into this sentence.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/Unstructured-IO/unstructured",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/Unstructured-IO/unstructured",
+      "https://unstructured.io/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/Unstructured-IO/unstructured"
+      ],
+      "license": [
+        "https://github.com/Unstructured-IO/unstructured"
+      ],
+      "pricing": [
+        "https://unstructured.io/pricing"
+      ],
+      "free_tier": [
+        "https://unstructured.io/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "mem0",
+    "name": "Mem0",
+    "category": "RAG frameworks",
+    "official_url": "https://github.com/mem0ai/mem0",
+    "description": "The repository describes Mem0 as a memory layer for AI agents. The license section is Apache-2.0. The pricing page describes a free hosted plan.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan says: first 30 days, 10,000 adds and 1,000 retrievals a month with model calls included; with your own LLM key, 50,000 adds and 10,000 retrievals a month. Usage past the limits is billed, with a monthly cap you set.",
+    "pricing_summary": "The other named plan is Custom. Dollar prices that appeared in page markup were not paired to a plan name in the extract, so they are not copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/mem0ai/mem0",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/mem0ai/mem0",
+      "https://mem0.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/mem0ai/mem0"
+      ],
+      "license": [
+        "https://github.com/mem0ai/mem0"
+      ],
+      "free_tier": [
+        "https://mem0.ai/pricing"
+      ],
+      "pricing": [
+        "https://mem0.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "ragie",
+    "name": "Ragie",
+    "category": "RAG frameworks",
+    "official_url": "https://www.ragie.ai/",
+    "description": "Ragie's pricing page describes hosted retrieval for AI workflows, with Developer, Starter, and Pro plans.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "unknown",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Developer is free and described as for personal projects or exploring Ragie.",
+    "pricing_summary": "Starter is $100 per month. Pro is named as the production plan. Its dollar price was not in the lines used here.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.ragie.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.ragie.ai/pricing"
+      ],
+      "pricing": [
+        "https://www.ragie.ai/pricing"
+      ],
+      "free_tier": [
+        "https://www.ragie.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "vectara",
+    "name": "Vectara",
+    "category": "RAG frameworks",
+    "official_url": "https://www.vectara.com/",
+    "description": "Vectara's pricing page describes a hosted RAG platform with SaaS, VPC, and on-prem deployments.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "yes",
+    "free_to_use": "no",
+    "paid_hosted": "yes",
+    "free_tier": "no",
+    "free_tier_summary": "No free plan was listed. The page says request access.",
+    "pricing_summary": "SaaS starts at $100K per year. VPC starts at $250K per year. On-prem starts at $500K per year. Each line says one deployment.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.vectara.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.vectara.com/pricing"
+      ],
+      "pricing": [
+        "https://www.vectara.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.vectara.com/pricing"
+      ],
+      "self_hostable": [
+        "https://www.vectara.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "ragas",
+    "name": "Ragas",
+    "category": "RAG frameworks",
+    "official_url": "https://github.com/vibrantlabsai/ragas",
+    "description": "The repository describes Ragas as a toolkit for evaluating LLM applications. The older explodinggradients/ragas URL redirected here. The license on the repository is Apache-2.0.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "No hosted free tier was described.",
+    "pricing_summary": "No price was on the repository page checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/vibrantlabsai/ragas",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/vibrantlabsai/ragas"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/vibrantlabsai/ragas"
+      ],
+      "license": [
+        "https://github.com/vibrantlabsai/ragas"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "category": "Vector & semantic search",
+    "official_url": "https://www.pinecone.io/",
+    "description": "Pinecone's pricing page describes a managed vector database with Starter, Builder, Standard, and Enterprise plans, plus a bring-your-own-cloud option. pg_pinecone, the Postgres extension, is a separate row.",
+    "license": "No open-source license for the managed database was found. The pricing page says the pg_pinecone extension is Apache-2.0.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Starter is free. It includes up to 2 GB storage, 2 million write units a month, 1 million read units a month, and 1 GB egress a month. Usage past a monthly allowance is blocked until the next period, not billed, until you upgrade.",
+    "pricing_summary": "Builder is $20/month flat (up to 10 GB). Standard has a $50/month minimum, then usage, and the page offers a 3-week trial with $300 in credits. Enterprise has a $500/month minimum. The page says database billing was updated November 2026. Storage on Standard and Enterprise is $0.33/GB/month in the table checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.pinecone.io/pricing/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.pinecone.io/pricing/"
+      ],
+      "pricing": [
+        "https://www.pinecone.io/pricing/"
+      ],
+      "free_tier": [
+        "https://www.pinecone.io/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "turbopuffer",
+    "name": "turbopuffer",
+    "category": "Vector & semantic search",
+    "official_url": "https://turbopuffer.com/",
+    "description": "turbopuffer's homepage describes a search engine built on object storage. The pricing page describes a launch plan with a monthly minimum.",
+    "license": "No open-source license found on the pages checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "no",
+    "paid_hosted": "yes",
+    "free_tier": "no",
+    "free_tier_summary": "No free tier was listed. The launch plan has a minimum of $16/month.",
+    "pricing_summary": "The launch plan minimum is $16/month. The page also lists add-on prices, including audit log streams at $128/month. Usage rates above the minimum are on the page.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://turbopuffer.com/",
+      "https://turbopuffer.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://turbopuffer.com/"
+      ],
+      "pricing": [
+        "https://turbopuffer.com/pricing"
+      ],
+      "free_tier": [
+        "https://turbopuffer.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "zilliz-cloud",
+    "name": "Zilliz Cloud",
+    "category": "Vector & semantic search",
+    "official_url": "https://zilliz.com/pricing",
+    "description": "Zilliz Cloud's pricing page describes a managed vector database. Milvus, the open-source database, is already a separate row.",
+    "license": "No open-source license for Zilliz Cloud was found on the pricing page. Milvus is the open-source project.",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan is $0, with 5 GB storage, 2.5 million vCUs per month, and up to 5 collections.",
+    "pricing_summary": "The free plan is the figure copied. Other dollar amounts on the page were not paired to a named paid plan in the extract.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://zilliz.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://zilliz.com/pricing"
+      ],
+      "pricing": [
+        "https://zilliz.com/pricing"
+      ],
+      "free_tier": [
+        "https://zilliz.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "pg-pinecone",
+    "name": "pg_pinecone",
+    "category": "Vector & semantic search",
+    "official_url": "https://github.com/pinecone-io/pg_pinecone",
+    "description": "Pinecone's pricing FAQ and this repository describe pg_pinecone as an open-source Postgres extension. The FAQ says search can run inside your Postgres server, or a remote engine can keep a Pinecone index in sync.",
+    "license": "Apache-2.0",
+    "offering": "open-source",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "no",
+    "free_tier": "no",
+    "free_tier_summary": "The extension is free to run. A hosted free tier for the extension was not listed. The remote engine uses a Pinecone index, billed like other Pinecone indexes (see the Pinecone row).",
+    "pricing_summary": "The Pinecone FAQ says the extension is free under Apache 2.0, and that embeddings Pinecone generates are billed by tokens. No separate pg_pinecone price was listed.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/pinecone-io/pg_pinecone",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://github.com/pinecone-io/pg_pinecone",
+      "https://www.pinecone.io/pricing/"
+    ],
+    "field_sources": {
+      "description": [
+        "https://github.com/pinecone-io/pg_pinecone",
+        "https://www.pinecone.io/pricing/"
+      ],
+      "license": [
+        "https://github.com/pinecone-io/pg_pinecone"
+      ],
+      "pricing": [
+        "https://www.pinecone.io/pricing/"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "elasticsearch",
+    "name": "Elasticsearch",
+    "category": "Search engines & indexes",
+    "official_url": "https://www.elastic.co/",
+    "description": "Elastic's site describes Elasticsearch and Elastic Cloud. The source repository LICENSE says the default license is a triple of AGPL-3.0-only, SSPL-1.0, and Elastic License 2.0, and that code only under Elastic License 2.0 is in the x-pack folder.",
+    "license": "Triple license by default: GNU Affero General Public License v3.0 only, Server Side Public License v1, and Elastic License 2.0, unless a file header says otherwise. x-pack code is Elastic License 2.0 only. Quoted from the repository LICENSE on 2026-12-05.",
+    "offering": "open-core",
+    "self_hostable": "yes",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "A free-tier dollar allowance was not in the extracted pricing text, so the hosted free tier is Unknown. The software can be run from the licensed source.",
+    "pricing_summary": "The Elastic Cloud pricing page was opened. Dollar amounts were not in the extracted text, so none are copied.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "https://github.com/elastic/elasticsearch",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.elastic.co/",
+      "https://www.elastic.co/pricing",
+      "https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.elastic.co/",
+        "https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt"
+      ],
+      "license": [
+        "https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt"
+      ],
+      "paid_hosted": [
+        "https://www.elastic.co/pricing"
+      ],
+      "self_hostable": [
+        "https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.grammarly.com/",
+    "description": "Grammarly's plans page describes a writing assistant with Free, Pro, and Enterprise columns, including AI prompt limits.",
+    "license": "No open-source license found on the plans page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free includes 100 AI prompts per month in the comparison table. Pro is offered as a 14-day try for $0.00.",
+    "pricing_summary": "The comparison table lists 100 AI prompts per month on Free, 2,000 prompts per member per month on Pro, and unlimited prompts per member per month on Enterprise. An ongoing Pro subscription price was not next to the Pro plan in the text checked.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.grammarly.com/plans"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.grammarly.com/plans"
+      ],
+      "pricing": [
+        "https://www.grammarly.com/plans"
+      ],
+      "free_tier": [
+        "https://www.grammarly.com/plans"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "otter",
+    "name": "Otter.ai",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://otter.ai/",
+    "description": "Otter's pricing page describes an AI meeting notes product with transcription minutes, a Free plan, Pro, and Business.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A Free plan is listed. The section before Pro lists 300 monthly transcription minutes.",
+    "pricing_summary": "Pro is listed at $16.99 per user per month. The same card also shows $8.49 per user per month, marked save 50%. A banner on the page advertised 50% off Pro annual. Business prices are also on the page ($30 and $24 were visible) and were not given a cleaner label than the Pro line, so they are not repeated as the Business price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://otter.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://otter.ai/pricing"
+      ],
+      "pricing": [
+        "https://otter.ai/pricing"
+      ],
+      "free_tier": [
+        "https://otter.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "fireflies",
+    "name": "Fireflies",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://fireflies.ai/",
+    "description": "Fireflies' pricing page describes an AI meeting-notes product with Free, Pro, Business, and Enterprise plans.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0 and labelled free forever.",
+    "pricing_summary": "A clear line says Pro is $10 per seat per month, billed annually, and the Pro card also shows $18. Business is $19 per seat per month, billed annually, and the card also shows $29. Enterprise is $39 per seat per month, billed annually (the card shows $39 and says annual only).",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://fireflies.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://fireflies.ai/pricing"
+      ],
+      "pricing": [
+        "https://fireflies.ai/pricing"
+      ],
+      "free_tier": [
+        "https://fireflies.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.granola.ai/",
+    "description": "Granola's pricing page describes AI meeting notes with Basic, Business, and Enterprise plans.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Basic is $0 per user per month. It includes AI meeting notes, limited meeting history, and AI chat within and across meetings.",
+    "pricing_summary": "Business is $14 per user per month and includes unlimited meeting notes and history. Enterprise is $35 per user per month.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.granola.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.granola.ai/pricing"
+      ],
+      "pricing": [
+        "https://www.granola.ai/pricing"
+      ],
+      "free_tier": [
+        "https://www.granola.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "fathom",
+    "name": "Fathom",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.fathom.ai/",
+    "description": "Fathom's pricing page describes meeting intelligence: recordings, call summaries, and an AI note taker. The fathom.video pricing URL redirected here.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "The Free plan is described as free forever, with unlimited recordings and instant call summaries.",
+    "pricing_summary": "The Team plan is shown per user per month with a 2-user minimum. With the annual toggle labelled save 25% or more, the card shows both $15 and $19. This row does not assign which of those two is the monthly list price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.fathom.ai/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.fathom.ai/pricing"
+      ],
+      "pricing": [
+        "https://www.fathom.ai/pricing"
+      ],
+      "free_tier": [
+        "https://www.fathom.ai/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.notion.com/",
+    "description": "Notion's pricing page describes a workspace with Free, Plus, and Business plans, and it mentions Notion AI on those plans.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0 per seat per month. The Free and Plus sections say you can trial AI capabilities such as generating docs or autofilling databases. That is a trial of Notion AI, not a statement that AI is unlimited on Free.",
+    "pricing_summary": "Plus is $10 per seat per month. Business is $20 per seat per month. The Business section says AI agents handle repetitive tasks. The page says admins can buy Notion credits for more AI usage.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.notion.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.notion.com/pricing"
+      ],
+      "pricing": [
+        "https://www.notion.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.notion.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.descript.com/",
+    "description": "Descript's pricing page describes an AI video and podcast editor with Free, Hobbyist, and Creator plans, including Underlord, which the page calls an AI video co-editor.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "A Free plan is listed.",
+    "pricing_summary": "With the annual view selected (the toggle says saving up to 35% over the monthly plan), Hobbyist shows $16 and $24 per person per month, 1 person included, 10 media hours per month, and 400 AI credits per month. This row does not assign which of $16 or $24 is the monthly list price.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.descript.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.descript.com/pricing"
+      ],
+      "pricing": [
+        "https://www.descript.com/pricing"
+      ],
+      "free_tier": [
+        "https://www.descript.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://grok.com/",
+    "description": "Grok's pricing page describes one subscription for Grok Chat, Grok Build, Grok Bot, and X. Cursor's billing help describes the same subscription; Cursor is a separate row.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "yes",
+    "paid_hosted": "yes",
+    "free_tier": "yes",
+    "free_tier_summary": "Free is $0/month, with limited chat requests and limited Grok Build agent requests.",
+    "pricing_summary": "Plus is $8/month. Premium is $30/month (4\u00d7 the usage of Plus). Super is $100/month (15\u00d7 Plus). Ultra is $200/month (50\u00d7 Plus). The page says prices do not include tax and can change. Third-party models in Grok Build are billed separately.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://grok.com/pricing"
+    ],
+    "field_sources": {
+      "description": [
+        "https://grok.com/pricing"
+      ],
+      "pricing": [
+        "https://grok.com/pricing"
+      ],
+      "free_tier": [
+        "https://grok.com/pricing"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
+  },
+  {
+    "id": "microsoft-copilot",
+    "name": "Microsoft 365 Copilot",
+    "category": "AI writing, meetings & productivity",
+    "official_url": "https://www.microsoft.com/en-us/copilot/pricing/business",
+    "description": "Microsoft's business pricing page describes Copilot plans for organizations. One plan on the page is Microsoft 365 Business Premium with Copilot, including Copilot in Word, Excel, PowerPoint, Outlook, and Teams.",
+    "license": "No open-source license found on the pricing page checked",
+    "offering": "commercial",
+    "self_hostable": "no",
+    "free_to_use": "unknown",
+    "paid_hosted": "yes",
+    "free_tier": "unknown",
+    "free_tier_summary": "The plan has a Try for free link and points at trial terms. The trial length was not in the lines used here, so this is not recorded as an ongoing free tier.",
+    "pricing_summary": "Microsoft 365 Business Premium with Copilot is listed at $32.00 per user per month, paid yearly. The page says the annual subscription auto-renews, and that some advanced AI features use usage-based billing. A line on the fetched page also said the product is not available in your market.",
+    "pricing_checked": "2026-12-05",
+    "added_on": "2026-12-05",
+    "repo_url": "",
+    "affiliate_program": "unknown",
+    "affiliate_url": "",
+    "affiliate_terms": "",
+    "affiliate_fee": "",
+    "source_urls": [
+      "https://www.microsoft.com/en-us/copilot/pricing/business"
+    ],
+    "field_sources": {
+      "description": [
+        "https://www.microsoft.com/en-us/copilot/pricing/business"
+      ],
+      "pricing": [
+        "https://www.microsoft.com/en-us/copilot/pricing/business"
+      ],
+      "free_tier": [
+        "https://www.microsoft.com/en-us/copilot/pricing/business"
+      ]
+    },
+    "url_status": "ok",
+    "date_verified": "2026-12-05"
   }
 ]

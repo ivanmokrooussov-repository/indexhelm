@@ -1,35 +1,42 @@
 ---
 import Visit from "./Visit.astro";
 import { categories, categoryByName } from "../lib/categories";
-import { HOSTED_LABEL, SELF_LABEL } from "../lib/format";
+import { HOSTED_LABEL, OFFERING_LABEL, SELF_LABEL, TIER_LABEL } from "../lib/format";
 import { tools } from "../lib/tools";
 ---
 <section class="directory" aria-labelledby="dir-h">
   <h2 id="dir-h" class="sr">Filter the directory</h2>
   <form class="filters" role="search" onsubmit="return false">
-    <label class="f-search"><span>Search</span><input id="q" type="search" placeholder="Try “SearXNG”, “Ollama”, “vector”…" autocomplete="off" /></label>
+    <label class="f-search"><span>Search</span><input id="q" type="search" placeholder="Try “Ollama”, “Pinecone”, “meeting”…" autocomplete="off" /></label>
     <label><span>Category</span>
       <select id="cat"><option value="">All categories</option>{categories.map((c) => <option value={c.name}>{c.name}</option>)}</select>
+    </label>
+    <label><span>Licence</span>
+      <select id="offer"><option value="">Any</option><option value="open-source">Open-source</option><option value="open-core">Open-core</option><option value="commercial">Commercial</option></select>
+    </label>
+    <label><span>Free tier</span>
+      <select id="tier"><option value="">Any</option><option value="yes">Free tier</option><option value="no">No free tier found</option><option value="unknown">Unknown</option></select>
     </label>
     <label><span>Paid cloud</span>
       <select id="hosted"><option value="">Any</option><option value="yes">Paid cloud exists</option><option value="no">No hosted product found</option><option value="unknown">Unknown</option></select>
     </label>
-    <label class="f-check"><input id="local" type="checkbox" checked /> <span>Self-host / local only</span></label>
+    <label class="f-check"><input id="local" type="checkbox" /> <span>Self-host / local only</span></label>
   </form>
   <p class="count" aria-live="polite"><span id="shown">{tools.length}</span> of {tools.length} tools · alphabetical</p>
   <ul class="cards" id="cards">
     {tools.map((t) => {
       const c = categoryByName(t.category)!;
       return (
-        <li class="card" data-cat={t.category} data-hosted={t.paid_hosted} data-self={t.self_hostable}
-            data-text={`${t.name} ${t.category} ${t.description} ${t.license}`.toLowerCase()}>
+        <li class="card" data-cat={t.category} data-hosted={t.paid_hosted} data-self={t.self_hostable} data-offer={t.offering} data-tier={t.free_tier}
+            data-text={`${t.name} ${t.category} ${t.description} ${t.license} ${t.offering}`.toLowerCase()}>
           <div class="card-top">
             <span class="glyph" aria-hidden="true">{c.icon}</span>
-            <div><h3><a href={`/tools/${t.id}/`}>{t.name}</a></h3><a class="pill cat" href={`/categories/${c.slug}/`}>{t.category}</a></div>
+            <div><h3><a href={`/tools/${t.id}/`}>{t.name}</a></h3><a class="pill cat" href={`/categories/${c.slug}/`}>{t.category}</a> <span class={`pill offering-${t.offering}`}>{OFFERING_LABEL[t.offering]}</span></div>
           </div>
           <p>{t.description}</p>
           <dl class="facts">
             <div><dt>Self-host?</dt><dd><span class={`pill free-${t.self_hostable}`}>{SELF_LABEL[t.self_hostable]}</span></dd></div>
+            <div><dt>Free tier?</dt><dd><span class={`pill free-${t.free_tier}`}>{TIER_LABEL[t.free_tier]}</span></dd></div>
             <div><dt>Paid cloud?</dt><dd>{HOSTED_LABEL[t.paid_hosted]}</dd></div>
             <div class="span"><dt>License</dt><dd>{t.license}</dd></div>
           </dl>
@@ -43,23 +50,28 @@ import { tools } from "../lib/tools";
 <script is:inline>
 (() => {
   const $ = (id) => document.getElementById(id);
-  const q = $("q"), cat = $("cat"), hosted = $("hosted"), local = $("local");
+  const q = $("q"), cat = $("cat"), hosted = $("hosted"), local = $("local"), offer = $("offer"), tier = $("tier");
   const cards = [...document.querySelectorAll("#cards .card")];
   const params = new URLSearchParams(location.search);
   if (params.get("category")) cat.value = params.get("category");
   if (params.get("q")) q.value = params.get("q");
+  if (params.get("offering")) offer.value = params.get("offering");
+  if (params.get("tier")) tier.value = params.get("tier");
+  if (params.get("hosted")) hosted.value = params.get("hosted");
   function apply() {
     const term = q.value.trim().toLowerCase();
     let n = 0;
     for (const c of cards) {
       const ok = (!term || c.dataset.text.includes(term)) && (!cat.value || c.dataset.cat === cat.value) &&
+        (!offer.value || c.dataset.offer === offer.value) &&
+        (!tier.value || c.dataset.tier === tier.value) &&
         (!hosted.value || c.dataset.hosted === hosted.value) && (!local.checked || c.dataset.self === "yes");
       c.hidden = !ok; if (ok) n++;
     }
     $("shown").textContent = n; $("none").hidden = n > 0;
   }
-  [q, cat, hosted, local].forEach((el) => el.addEventListener("input", apply));
-  $("reset").addEventListener("click", () => { q.value = ""; cat.value = ""; hosted.value = ""; local.checked = false; apply(); });
+  [q, cat, hosted, local, offer, tier].forEach((el) => el.addEventListener("input", apply));
+  $("reset").addEventListener("click", () => { q.value = ""; cat.value = ""; hosted.value = ""; offer.value = ""; tier.value = ""; local.checked = false; apply(); });
   apply();
 })();
 </script>
