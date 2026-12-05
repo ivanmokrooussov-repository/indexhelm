@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import { bestPages } from "../../lib/discover";
+import { siteName } from "../../config";
+---
+<Base title={`Best for | ${siteName}`} description="Collections of AI tools for scraping, RAG, coding, local setups, meetings, and free API tiers. Fit, not a quality ranking.">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Best for</span></nav>
+  <h1>Best for</h1>
+  <p class="lede">These pages say which requirement a tool's own page supports: self-hosting, a free tier, or a licence you can read. They do not rank answer quality, scrape quality, or speed.</p>
+  <ul class="guide-list">{bestPages.map((g) => <li><a href={`/best/${g.slug}/`}><strong>{g.h1}</strong><span>{g.description}</span></a></li>)}</ul>
+</Base>

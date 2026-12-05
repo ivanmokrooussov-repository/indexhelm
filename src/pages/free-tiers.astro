@@ -1,0 +1,32 @@
+---
+import Base from "../layouts/Base.astro";
+import { categories } from "../lib/categories";
+import { TIER_LABEL } from "../lib/format";
+import { tools } from "../lib/tools";
+import { siteName } from "../config";
+const listed = tools.filter((t) => t.free_tier === "yes");
+const groups = categories
+  .map((c) => ({ c, rows: listed.filter((t) => t.category === c.name) }))
+  .filter((g) => g.rows.length);
+---
+<Base title={`Free tiers | ${siteName}`} description={`${listed.length} AI tools whose own pages described a hosted free plan, free credits, or a $0 tier. Each line is dated.`}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Free tiers</span></nav>
+  <h1>Free tiers</h1>
+  <p class="lede">{listed.length} tools whose pricing or product page described a hosted free plan, ongoing free credits, or a $0 tier. The sentence under each name says whether that is ongoing or a one-time credit. Software that is only free to run yourself, with no hosted free tier recorded, is not in this list.</p>
+  <p class="small">Open a tool for the source URL. A trial of a few days is recorded as a free tier only when the summary says it is a trial. Prices change. The date is the day that page was checked.</p>
+  {groups.map(({ c, rows }) => (
+    <section>
+      <h2><a href={`/categories/${c.slug}/`}>{c.name}</a></h2>
+      <ul class="tier-list">
+        {rows.map((t) => (
+          <li>
+            <a href={`/tools/${t.id}/`}><strong>{t.name}</strong></a>
+            <span class={`pill free-${t.free_tier}`}>{TIER_LABEL[t.free_tier]}</span>
+            <p>{t.free_tier_summary}</p>
+            <p class="small">Pricing checked {t.pricing_checked}. {t.pricing_summary}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

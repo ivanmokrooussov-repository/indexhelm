@@ -1,0 +1,85 @@
+---
+import Base from "../layouts/Base.astro";
+import { OFFERING_LABEL } from "../lib/format";
+import { tools } from "../lib/tools";
+import { affiliateDisclosure, affiliateLinks, siteName } from "../config";
+const payload = tools.map((t) => ({
+  id: t.id,
+  name: t.name,
+  category: t.category,
+  offering: OFFERING_LABEL[t.offering] ?? t.offering,
+  license: t.license,
+  self: t.self_hostable,
+  free: t.free_to_use,
+  hosted: t.paid_hosted,
+  tier: t.free_tier,
+  tierText: t.free_tier_summary,
+  price: t.pricing_summary,
+  priceDate: t.pricing_checked,
+  href: `/tools/${t.id}/`,
+}));
+const data = JSON.stringify(payload).replace(/</g, "\\u003c");
+const hasAffiliate = Object.values(affiliateLinks).some((u) => u.trim());
+---
+<Base title={`Compare tools | ${siteName}`} description="Pick two or three AI tools and read the licence, hosting, and pricing lines side by side. The comparison runs in your browser." wide>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Compare</span></nav>
+  <h1>Compare</h1>
+  <p class="lede">Choose two or three tools. The table uses the same fields as the tool pages. It runs in your browser and does not send your choice anywhere.</p>
+  {hasAffiliate && <p class="aff-note">{affiliateDisclosure} Official-site links on a tool page follow that rule. This table links to the tool page.</p>}
+  <form class="filters compare-picks" onsubmit="return false">
+    <label><span>First</span><select id="a"></select></label>
+    <label><span>Second</span><select id="b"></select></label>
+    <label><span>Third, optional</span><select id="c"><option value="">None</option></select></label>
+  </form>
+  <div class="table-scroll" id="out"></div>
+  <script id="compare-data" type="application/json" set:html={data}></script>
+  <script is:inline>
+  (() => {
+    const tools = JSON.parse(document.getElementById("compare-data").textContent);
+    const byId = Object.fromEntries(tools.map((t) => [t.id, t]));
+    const names = tools.slice().sort((a, b) => a.name.localeCompare(b.name, "en", { sensitivity: "base" }));
+    const a = document.getElementById("a");
+    const b = document.getElementById("b");
+    const c = document.getElementById("c");
+    const opt = (t) => { const o = document.createElement("option"); o.value = t.id; o.textContent = t.name; return o; };
+    for (const t of names) { a.appendChild(opt(t)); b.appendChild(opt(t)); c.appendChild(opt(t)); }
+    const params = new URLSearchParams(location.search);
+    const pick = (sel, id, fallback) => { if (id && byId[id]) sel.value = id; else if (fallback) sel.value = fallback; };
+    pick(a, params.get("a"), names[0] && names[0].id);
+    pick(b, params.get("b"), names[1] && names[1].id);
+    pick(c, params.get("c"), "");
+    const yn = { yes: "Yes", no: "No", unknown: "Unknown" };
+    const rows = [
+      ["Category", (t) => t.category],
+      ["Offering", (t) => t.offering],
+      ["Licence", (t) => t.license],
+      ["Self-host", (t) => yn[t.self] || t.self],
+      ["Free to use", (t) => yn[t.free] || t.free],
+      ["Paid cloud", (t) => yn[t.hosted] || t.hosted],
+      ["Free tier", (t) => yn[t.tier] || t.tier],
+      ["Free-tier detail", (t) => t.tierText],
+      ["Pricing", (t) => t.price],
+      ["Pricing checked", (t) => t.priceDate],
+    ];
+    function draw() {
+      const chosen = [a.value, b.value, c.value].filter(Boolean).map((id) => byId[id]).filter(Boolean);
+      const seen = new Set();
+      const list = [];
+      for (const t of chosen) { if (!seen.has(t.id)) { seen.add(t.id); list.push(t); } }
+      const head = "<tr><th>Field</th>" + list.map((t) => `<th><a href="${t.href}">${escapeHtml(t.name)}</a></th>`).join("") + "</tr>";
+      const body = rows.map(([label, pick]) => "<tr><th>" + label + "</th>" + list.map((t) => "<td>" + escapeHtml(pick(t)) + "</td>").join("") + "</tr>").join("");
+      document.getElementById("out").innerHTML = "<table class=\"tools compare-table\"><thead>" + head + "</thead><tbody>" + body + "</tbody></table>";
+      const q = new URLSearchParams();
+      if (a.value) q.set("a", a.value);
+      if (b.value) q.set("b", b.value);
+      if (c.value) q.set("c", c.value);
+      history.replaceState(null, "", "?" + q.toString());
+    }
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+    }
+    [a, b, c].forEach((el) => el.addEventListener("change", draw));
+    draw();
+  })();
+  </script>
+</Base>

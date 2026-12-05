@@ -175,7 +175,7 @@ export const guides: Guide[] = [
     title: "Vector and semantic search you can self-host | IndexHelm",
     h1: "Vector and semantic search you can self-host",
     description: "Qdrant, Weaviate, Chroma, Milvus, LanceDB and pgvector, with license and paid-cloud facts from their own pages on 2026-11-30.",
-    lede: "A vector database stores embeddings so a program can search by meaning. Six projects were checked on 2026-11-30. All six are marked self-host / local and free to run. This guide does not compare query speed.",
+    lede: "A vector database stores embeddings so a program can search by meaning. Six projects were checked on 2026-11-30, and those six were marked self-host / local and free to use. The table lists the category as it is now, including hosted databases added later. This guide does not compare query speed.",
     sections: [
       { h: "What each page says you can run", ul: [
         "Qdrant's site describes an open-source vector database, and also Qdrant Managed Cloud, Hybrid Cloud and Private Cloud.",
@@ -203,7 +203,7 @@ export const guides: Guide[] = [
     title: "Search engines you can host yourself | IndexHelm",
     h1: "Search engines you can host yourself",
     description: "Open-source search and analytics engines in this directory, separate from metasearch, checked against their own pages on 2026-11-30.",
-    lede: "These engines index content you give them: a site, files, or logs. They are a different job from metasearch, which queries someone else's index. Nine projects were checked on 2026-11-30. All nine are marked self-host / local and free to run.",
+    lede: "These engines index content you give them: a site, files, or logs. They are a different job from metasearch, which queries someone else's index. Nine projects were checked on 2026-11-30, and those nine were marked self-host / local and free to use. The table lists the category as it is now, including later additions.",
     sections: [
       { h: "Indexes, not metasearch front ends", p: [
         "Apache Solr's site describes a search platform for indexing and querying documents. Fess's site describes an enterprise search server that crawls sites and files you point it at. Meilisearch and Typesense describe typo-tolerant engines you can self-host, each with a cloud the vendor offers. OpenSearch describes a search and analytics suite you can self-host. Manticore Search describes full-text and vector search on your own servers. ParadeDB describes Postgres-native search, from self-hosted to managed. Vespa describes large-scale search you can self-host, and also Vespa Cloud. Quickwit's homepage describes a search engine on cloud storage, and says Quickwit has joined Datadog.",
@@ -221,7 +221,7 @@ export const guides: Guide[] = [
         "For a small site search you host yourself, read Meilisearch, Typesense and Manticore, then the license.",
         "For a search platform or analytics stack, read Solr, OpenSearch, Vespa, Quickwit and ParadeDB.",
         "Fess is the one in this category whose page leads with crawling the sources it indexes. Pairing a crawler with a separate engine is the crawler guide.",
-        "Elasticsearch is not in this directory. A current OSI license page for it was not the basis of a row, and one was not added to fill the gap.",
+        "Elasticsearch was added on 2026-12-05. The license cell quotes the repository LICENSE: a default triple of AGPL-3.0-only, SSPL-1.0, and Elastic License 2.0, with x-pack under Elastic License 2.0 only. Elastic Cloud pricing was opened, and no dollar amount from that page was copied.",
       ] },
     ],
     tableTitle: "Search engines and indexes",
@@ -239,8 +239,8 @@ export const guides: Guide[] = [
         "Tables are alphabetical. Nobody pays to be listed, and a program page does not move a row. The same rule is on the about page.",
       ] },
       { h: "The three yes, no and unknown fields", ul: [
-        "Self-host / local means the official pages say you can run it on your own computer or servers. Every tool in this dataset is Yes.",
-        "Free to run means the pages describe software you can run without a license fee. Limits may still apply. Every tool in this dataset is Yes.",
+        "Self-host / local means the official pages say you can run it on your own computer or servers. On 2026-11-30 every tool then in the directory was Yes. Rows added later can be No or Unknown.",
+        "Free to use means the pages describe a way to use the product without a license fee. For the open-source tools checked on 2026-11-30, that meant you can run the software. A hosted free plan is a separate free-tier line. Rows added later can be No or Unknown.",
         "Paid cloud Yes means a pricing or cloud page described a paid hosted product. No means the pages opened did not describe a current one, or they said a hosted service had shut down. Unknown means the check did not find it.",
         "Ollama is Yes: its cloud page was opened. llama.cpp is No. GPT4All is Unknown. Nomic publishes a partner page and a pricing page; that pricing page was not recorded as a GPT4All hosted product.",
       ] },

@@ -5,10 +5,10 @@ import { tools } from "../lib/tools";
 import { anyAffiliate } from "../lib/links";
 import { affiliateDisclosure, siteName } from "../config";
 ---
-<Base title={`Open-source AI and search directory: filter by category and hosting | ${siteName}`} description={`Filter ${tools.length} local LLM, search, crawler and RAG tools by category and whether a paid cloud exists. Facts copied from official pages, dated.`} wide>
+<Base title={`AI software directory: search, licence, and pricing filters | ${siteName}`} description={`Filter ${tools.length} open-source and commercial AI tools by category, licence, free tier, and whether a paid cloud exists. Facts copied from official pages, dated.`} wide>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>Directory</span></nav>
   <h1>The directory</h1>
-  <p class="lede">Every tool in the dataset, alphabetical. Filter by what you need; the facts and their sources are on each tool's page.</p>
+  <p class="lede">Every tool in the dataset, alphabetical. Search, or filter by category, licence, free tier, and paid cloud. The facts and their sources are on each tool's page. The self-host box starts unchecked so commercial tools are visible.</p>
   {anyAffiliate(tools) && <p class="aff-note">{affiliateDisclosure}</p>}
   <Directory />
 </Base>

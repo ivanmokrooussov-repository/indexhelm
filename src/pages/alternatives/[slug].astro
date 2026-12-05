@@ -1,0 +1,32 @@
+---
+import Base from "../../layouts/Base.astro";
+import ToolTable from "../../components/ToolTable.astro";
+import { alternatives } from "../../lib/discover";
+import { requireTool } from "../../lib/tools";
+import { anyAffiliate } from "../../lib/links";
+import { affiliateDisclosure } from "../../config";
+export function getStaticPaths() {
+  return alternatives.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+const list = g.toolIds.map((id) => requireTool(id));
+---
+<Base title={g.title} description={g.description}>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/alternatives/">Alternatives</a> / <span>{g.h1}</span></nav>
+  <article class="guide">
+    <h1>{g.h1}</h1>
+    <p class="lede">{g.lede}</p>
+    {g.sections.map((s, i) => (
+      <section id={`s${i}`}>
+        <h2>{s.h}</h2>
+        {s.p?.map((p) => <p>{p}</p>)}
+        {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
+      </section>
+    ))}
+    <section id="tools">
+      <h2>Tools</h2>
+      {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
+      <ToolTable list={list} showCategory />
+    </section>
+  </article>
+</Base>

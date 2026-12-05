@@ -1,0 +1,36 @@
+---
+import { FREE_LABEL, HOSTED_LABEL, OFFERING_LABEL, SELF_LABEL, TIER_LABEL } from "../lib/format";
+import type { Tool } from "../lib/types";
+interface Props { list: Tool[] }
+const { list } = Astro.props;
+const rows: [string, (t: Tool) => string][] = [
+  ["Offering", (t) => OFFERING_LABEL[t.offering]],
+  ["Licence", (t) => t.license],
+  ["Self-host", (t) => SELF_LABEL[t.self_hostable]],
+  ["Free to use", (t) => FREE_LABEL[t.free_to_use]],
+  ["Paid cloud", (t) => HOSTED_LABEL[t.paid_hosted]],
+  ["Free tier", (t) => TIER_LABEL[t.free_tier]],
+  ["Free-tier detail", (t) => t.free_tier_summary],
+  ["Pricing", (t) => t.pricing_summary],
+  ["Pricing checked", (t) => t.pricing_checked],
+];
+---
+<div class="table-scroll">
+  <table class="tools compare-table">
+    <caption>Copied fields. Open the tool for the source links.</caption>
+    <thead>
+      <tr>
+        <th scope="col">Field</th>
+        {list.map((t) => <th scope="col"><a href={`/tools/${t.id}/`}>{t.name}</a></th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(([label, pick]) => (
+        <tr>
+          <th scope="row">{label}</th>
+          {list.map((t) => <td>{pick(t)}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

@@ -1,7 +1,7 @@
 ---
 import Visit from "./Visit.astro";
 import { categoryByName } from "../lib/categories";
-import { FREE_LABEL, HOSTED_LABEL, SELF_LABEL } from "../lib/format";
+import { HOSTED_LABEL, OFFERING_LABEL, SELF_LABEL, TIER_LABEL } from "../lib/format";
 import type { Tool } from "../lib/types";
 interface Props { list: Tool[]; showCategory?: boolean; caption?: string }
 const { list, showCategory = false, caption } = Astro.props;
@@ -15,16 +15,18 @@ const { list, showCategory = false, caption } = Astro.props;
     <th scope="col">License</th>
     <th scope="col">Self-host?</th>
     <th scope="col">Paid cloud?</th>
+    <th scope="col">Free tier?</th>
     <th scope="col"><span class="sr">Link</span></th>
   </tr></thead>
   <tbody>
     {list.map((t) => (
       <tr>
-        <th scope="row"><a class="tname" href={`/tools/${t.id}/`}>{t.name}</a><span class="tdesc">{t.description}</span></th>
+        <th scope="row"><a class="tname" href={`/tools/${t.id}/`}>{t.name}</a> <span class={`pill offering-${t.offering}`}>{OFFERING_LABEL[t.offering]}</span><span class="tdesc">{t.description}</span></th>
         {showCategory && <td><a class="pill cat" href={`/categories/${categoryByName(t.category)?.slug}/`}>{t.category}</a></td>}
         <td class="model">{t.license}</td>
         <td><span class={`pill free-${t.self_hostable}`}>{SELF_LABEL[t.self_hostable]}</span></td>
         <td><span class={`pill free-${t.paid_hosted === "yes" ? "trial_only" : t.paid_hosted}`}>{HOSTED_LABEL[t.paid_hosted]}</span></td>
+        <td><span class={`pill free-${t.free_tier}`}>{TIER_LABEL[t.free_tier]}</span></td>
         <td><Visit tool={t} /></td>
       </tr>
     ))}

@@ -12,7 +12,7 @@ const unknown = (k: keyof (typeof tools)[number]) => tools.filter((t) => t[k] ==
   <h2>How a row is checked</h2>
   <ol>
     <li>We fetch the tool's homepage, docs, GitHub README or about page, LICENSE, and any pricing or partner page, and save the text.</li>
-    <li>Each value we record (license, self-hosting, free to run, paid hosted product, affiliate program) must be supported by those saved pages. If it is missing, the value is “Unknown”.</li>
+    <li>Each value we record (licence, offering, self-hosting, free to use, paid hosted product, free tier, pricing, affiliate program) must be supported by those saved pages. If it is missing, the value is “Unknown”. A price that was on the page but not clearly tied to a plan is not copied.</li>
     <li>The pages that supported each value are linked on the tool's page.</li>
     <li>A few sites block automated requests or return an error; for those we say so, and we do not invent the missing fact.</li>
   </ol>
@@ -26,6 +26,8 @@ const unknown = (k: keyof (typeof tools)[number]) => tools.filter((t) => t[k] ==
     <li>We do not rank by commission. Order is alphabetical.</li>
     <li>We do not guess. In this build, {unknown("paid_hosted")} paid-cloud values and {unknown("affiliate_program")} affiliate-program values are “Unknown”.</li>
   </ul>
+  <h2>Pricing</h2>
+  <p>The pricing line and the free-tier line have their own checked date, which can be later than the rest of the row. “Free tier” means a hosted free plan, free credits, or a $0 tier the page described. Software that is free to run yourself is “free to use”, and is not listed on the free-tiers page unless a hosted free tier was also found. A one-time credit is described as one-time in the summary.</p>
   <h2>How often</h2>
   <p>We plan to re-check every row at least every three months, and sooner when a correction comes in.</p>
 </Base>
