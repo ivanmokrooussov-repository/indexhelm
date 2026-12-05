@@ -1,0 +1,16 @@
+---
+import { sisterSites } from "../config";
+interface Props { heading?: string }
+const { heading = "Our other sites" } = Astro.props;
+---
+<section class="family">
+  <h2>{heading}</h2>
+  <ul>
+    {sisterSites.map((s) => (
+      <li>
+        <a href={s.href} rel="noopener">{s.name}</a>
+        <span>{s.blurb}</span>
+      </li>
+    ))}
+  </ul>
+</section>

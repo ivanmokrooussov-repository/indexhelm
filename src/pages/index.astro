@@ -4,7 +4,8 @@ import { categories } from "../lib/categories";
 import { alternatives, bestPages, versusPages } from "../lib/discover";
 import { guides } from "../lib/guides";
 import { tools, toolsInCategory } from "../lib/tools";
-import { sisterSites, siteName, siteUrl, tagline } from "../config";
+import FamilySites from "../components/FamilySites.astro";
+import { siteName, siteUrl, tagline } from "../config";
 const local = tools.filter((t) => t.self_hostable === "yes").length;
 const commercial = tools.filter((t) => t.offering === "commercial").length;
 const featured = ["run-an-open-model-locally", "self-hosted-document-qa", "vector-search-you-can-self-host"].map((s) => guides.find((g) => g.slug === s)!);
@@ -58,10 +59,7 @@ const featured = ["run-an-open-model-locally", "self-hosted-document-qa", "vecto
     </section>
   )}
   <section class="block">
-    <h2>Sister sites</h2>
-    <ul class="guide-list">
-      {sisterSites.map((s) => <li><a href={s.href} rel="noopener"><strong>{s.name}</strong><span>{s.blurb}</span></a></li>)}
-    </ul>
+    <FamilySites />
   </section>
   <section class="block note">
     <h2>How this directory works</h2>
