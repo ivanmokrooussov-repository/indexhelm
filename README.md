@@ -1,6 +1,6 @@
 # IndexHelm
 
-IndexHelm is a static directory of open-source and commercial AI software, grouped into categories, plus short guides, alternative pages, comparisons, and "best for" collections. After you build it, the site is a folder of plain files. There is no server to run, no accounts, and no tracking script.
+IndexHelm is a static directory of open-source and commercial AI software, grouped into categories, plus short guides, alternative pages, comparisons, and "best for" collections. After you build it, the site is a folder of plain files. There is no server to run and no accounts. The pages load Cloudflare Web Analytics, which sets no cookies and does not track you across sites.
 
 The facts live in one file: `src/data/tools.json`. The pages are generated from that file. If a fact was not found, the file says `unknown` and the site says unknown. It does not guess.
 
@@ -107,7 +107,7 @@ Publishing, when that happens, matches RecordHelm: Cloudflare Pages by **Direct 
 2. In this folder, run `npm install`, then `npm run build`.
 3. In the Cloudflare dashboard, open the Pages project and upload the **contents** of the `dist` folder (Direct Upload).
 4. Leave environment variables empty. The site does not use any.
-5. Do not turn on Cloudflare Web Analytics, and do not paste a tracking snippet. The site has no tracking scripts and no cookies.
+5. Cloudflare Web Analytics is already in the page layout. Do not paste a second snippet. It sets no cookies and does not track visitors across sites.
 
 There is no build command and no output-directory setting on Cloudflare's side when you use Direct Upload. The output directory matters only on your computer: it is `dist`.
 
