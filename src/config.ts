@@ -12,10 +12,15 @@ export const tagline = "AI software, open-source and commercial, checked against
 
 /**
  * The family of sites. One line each. Not affiliate links.
- * RecordHelm's URL was confirmed with HTTP 200 on 2026-12-05; this repo names
- * RecordHelm only as the publishing sibling, without a URL.
+ * RecordHelm's URL was confirmed with HTTP 200 on 2026-12-05.
+ * HelmHub, DataHelm, and StatusHelm blurbs follow their homepages opened on 19 December 2026.
  */
 export const sisterSites: { href: string; name: string; blurb: string }[] = [
+  {
+    href: "https://helmhub.pages.dev/",
+    name: "HelmHub",
+    blurb: "Free tools, directories, and guides, in one place.",
+  },
   {
     href: "https://utilityhelm.pages.dev/",
     name: "UtilityHelm",
@@ -35,6 +40,16 @@ export const sisterSites: { href: string; name: string; blurb: string }[] = [
     href: "https://recordhelm.pages.dev/",
     name: "RecordHelm",
     blurb: "Email and DNS tools, checked against vendor pages.",
+  },
+  {
+    href: "https://datahelm.pages.dev/",
+    name: "DataHelm",
+    blurb: "Free browser data tools, plus scraping and pipeline guides.",
+  },
+  {
+    href: "https://statushelm.pages.dev/",
+    name: "StatusHelm",
+    blurb: "Free website checks, plus hosting and monitoring guides.",
   },
   {
     href: "https://hollyberryletters.com/",

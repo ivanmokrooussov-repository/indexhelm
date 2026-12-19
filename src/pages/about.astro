@@ -2,13 +2,16 @@
 import Base from "../layouts/Base.astro";
 import { categories } from "../lib/categories";
 import { tools } from "../lib/tools";
+import BrandBlock from "../components/BrandBlock.astro";
 import FamilySites from "../components/FamilySites.astro";
-import { contactUrl, siteName } from "../config";
+import { contactUrl, siteName, siteUrl } from "../config";
+import { brandDescription, brandJsonLd } from "../lib/brand";
 const dates = [...new Set(tools.map((t) => t.date_verified))].sort();
 ---
-<Base title={`About | ${siteName}`} description={`${siteName} is an independent directory of open-source and commercial AI software. It is not run by the tools it lists.`}>
+<Base title={`About ${siteName} (${new URL(siteUrl).host})`} description={brandDescription()} jsonLd={brandJsonLd()}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
   <h1>About {siteName}</h1>
+  <BrandBlock />
   <p class="lede">{siteName} is an independent directory of AI software. It started as open-source tools you can run yourself, and now also lists commercial products, labelled open-source, open-core, or commercial.</p>
   <p>It lists {tools.length} tools in {categories.length} categories. Each row records what the product's own pages showed when checked ({dates.join(", ")}), including when a fact could not be found. A price is copied only from a pricing page that was opened, and the pricing line has its own date.</p>
   <p>Tables are alphabetical. No vendor pays to be listed or to move up. Affiliate links, when present, are labelled and do not change order or facts.</p>
