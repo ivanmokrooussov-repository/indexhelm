@@ -1,6 +1,8 @@
 import { requireTool } from "./tools";
 
 export interface Block { h: string; p?: string[]; ul?: string[] }
+export interface CiteRow { name: string; href?: string; cells: string[] }
+export interface CiteTable { columns: string[]; rows: CiteRow[] }
 export interface DiscoverPage {
   slug: string;
   kind: "alternatives" | "versus" | "best";
@@ -12,7 +14,20 @@ export interface DiscoverPage {
   toolIds: string[];
   /** Versus pages name the two tools. The table still lists toolIds. */
   pair?: [string, string];
+  /** Short reading shown above the lede. Used by the December 2026 cite pages. */
+  verdict?: string;
+  /** Caption for citeTable. Cite pages use "Checked December 2026". */
+  checkedLabel?: string;
+  /** Facts read from official pages for this page, not the older directory columns. */
+  citeTable?: CiteTable;
+  related?: { href: string; label: string }[];
 }
+
+/** Caption on the new cite pages. Each page also names the day the source pages were opened. */
+export const citeCheckedLabel = "Checked December 2026";
+
+const noAffiliateHere =
+  "No link in the table is an affiliate link. The only tracking URL in this site's affiliate config is Firecrawl's, and Firecrawl is not on this page. The footer disclosure still applies.";
 
 const note = "This page does not score quality, speed, or accuracy. It groups tools by what their own pages said, and by the licence, hosting, and price lines already copied into the directory. Open a tool for the source URL and the date.";
 
@@ -446,6 +461,366 @@ export const discoverPages: DiscoverPage[] = [
     ],
     toolIds: ["gemini-api", "openrouter", "cloudflare-workers-ai", "cerebras", "mistral", "huggingface"],
   },
+  {
+    kind: "best",
+    slug: "free-coding-agents",
+    title: "Best free open-source coding agents | IndexHelm",
+    h1: "Best free open-source coding agents",
+    description: "A short verdict and a comparison of open-source coding agents from their own repositories, read on 19 December 2026. Not a quality ranking.",
+    verdict: "Aider and Cline are the two whose repositories still present an Apache-2.0 coding agent you can run, and do not say the project has shut down. OpenHands is MIT-licensed and describes a self-hosted control center, with an optional cloud. Continue's README still says Apache-2.0, and the same file says that repository is no longer actively maintained. Roo Code's README says the extension was shut down on May 15th, so it is not a current pick. A model API you connect can still cost money. This is not a quality ranking.",
+    lede: "“Best free” here means the repository publishes a licence that grants use without a fee, and the README describes a coding agent. IndexHelm did not run these tools. The repositories and licence files were read on 19 December 2026.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Tool", "What its repository said", "Licence file"],
+      rows: [
+        {
+          name: "Aider",
+          href: "https://github.com/Aider-AI/aider",
+          cells: [
+            "The README title is “AI Pair Programming in Your Terminal.” It says Aider lets you pair program with LLMs.",
+            "Apache License, Version 2.0, in LICENSE.txt.",
+          ],
+        },
+        {
+          name: "Cline",
+          href: "https://github.com/cline/cline",
+          cells: [
+            "The README calls it “The open source coding agent in your IDE, terminal, & desktop!”",
+            "Apache License, Version 2.0. The README credits “Apache 2.0 © 2026 Cline Bot Inc.”",
+          ],
+        },
+        {
+          name: "OpenHands",
+          href: "https://github.com/OpenHands/OpenHands",
+          cells: [
+            "The README calls it a self-hosted developer control center for coding agents. It says it runs locally by default, and that you can optionally run agents on OpenHands Cloud or OpenHands Enterprise.",
+            "The MIT License, in the LICENSE file.",
+          ],
+        },
+        {
+          name: "Continue",
+          href: "https://github.com/continuedev/continue",
+          cells: [
+            "The README calls it an open-source coding agent, available as a CLI, a VS Code extension, and a JetBrains plugin. The same README says the continuedev/continue repository is no longer actively maintained and is read-only.",
+            "Apache License, Version 2.0.",
+          ],
+        },
+        {
+          name: "Roo Code",
+          href: "https://github.com/RooCodeInc/Roo-Code",
+          cells: [
+            "The README says “Your AI-Powered Dev Team, Right in Your Editor,” and then says the Roo Code Extension was shut down on May 15th. It names ZooCode and Cline as places to look. ZooCode's own pages were not opened.",
+            "Apache License, Version 2.0. The README credits “Apache 2.0 © 2026 Roo Code, Inc.” The shutdown note is why this row is not a recommendation.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere], ul: [
+        "The commercial coding products already in the directory, including GitHub Copilot and Cursor, are on the coding collection. Their pricing pages were not re-opened for this table.",
+        "The longer coding collection is still the place that mixes open-source and hosted products.",
+      ] },
+    ],
+    related: [
+      { href: "/best/coding/", label: "Tools for coding, including hosted products" },
+      { href: "/alternatives/github-copilot/", label: "Alternatives to GitHub Copilot" },
+      { href: "/affiliate-disclosure/", label: "Affiliate disclosure" },
+    ],
+    toolIds: ["aider", "cline", "openhands", "continue", "roo-code"],
+  },
+  {
+    kind: "best",
+    slug: "free-local-models",
+    title: "Best free tools to run a model locally | IndexHelm",
+    h1: "Best free tools to run a model on your own computer",
+    description: "A short verdict and a comparison of Ollama, llama.cpp, Jan, and LocalAI from pages read on 19 December 2026. Not a speed test.",
+    verdict: "llama.cpp, LocalAI, and Jan are free to run from the licences and READMEs opened on 19 December 2026, and none of those three pages listed a subscription. Ollama is also MIT-licensed, and its pricing page says running models on your own hardware is included with no subscription. Cloud models on Ollama are a separate, paid option. Pick llama.cpp for the C/C++ project, LocalAI for an API on your machines, Jan for a desktop app, and Ollama when you also want that cloud price list. This is not a speed test.",
+    lede: "“Best free” here means you can run the software without a licence fee the page stated. It does not mean the model file is free of its own licence, and it does not mean a benchmark. The pages below were read on 19 December 2026. A longer guide from the 2026-11-30 check is linked under Related.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Tool", "What the page said", "Licence", "Price stated"],
+      rows: [
+        {
+          name: "llama.cpp",
+          href: "https://github.com/ggml-org/llama.cpp",
+          cells: [
+            "The README says the goal is LLM inference in C/C++ on a wide range of hardware, locally and in the cloud, and it shows install commands for your own machine.",
+            "MIT License. Copyright 2023-2026 The ggml authors.",
+            "No price on the README or the LICENSE file.",
+          ],
+        },
+        {
+          name: "LocalAI",
+          href: "https://github.com/mudler/LocalAI",
+          cells: [
+            "The README says LocalAI runs open models for chat, images, speech, and video on your own machines, and that the API speaks the OpenAI and Anthropic formats. It also says no GPU is needed, though a GPU makes it faster.",
+            "MIT License.",
+            "No price on the README.",
+          ],
+        },
+        {
+          name: "Jan",
+          href: "https://github.com/menloresearch/jan",
+          cells: [
+            "The README title is “Jan - Open-source ChatGPT replacement.” It says you download and run LLMs with full control and privacy, and that everything runs locally when you want it to.",
+            "The README says Apache 2.0. The LICENSE file names the Apache License, Version 2.0.",
+            "No price on the README.",
+          ],
+        },
+        {
+          name: "Ollama",
+          href: "https://ollama.com/pricing",
+          cells: [
+            "The pricing page lists Pay as you go at $0, including “Run models locally” and “No subscription,” and says you pay per token for cloud models. The FAQ says running models on your own hardware is always unlimited, and that prompt or response data is never logged or trained on.",
+            "MIT License, in the repository LICENSE file. Copyright Ollama.",
+            "Local runs are included. Pro is $20/month, or $16.67/month when $200 is billed annually. Max is $100/month. Team is $500/month. Enterprise is listed as custom. Those cloud plans are not required to run models locally.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere], ul: [
+        "“Locally and in the cloud” on the llama.cpp README describes where the software can run. The README does not list a llama.cpp subscription.",
+        "Jan's sentence “when you want it to” means the README does not claim that every mode stays on the machine. The jan.ai homepage was not the page opened for this table. The GitHub README was.",
+      ] },
+    ],
+    related: [
+      { href: "/guides/run-an-open-model-locally/", label: "How to run an open model on your own computer" },
+      { href: "/vs/ollama-vs-llama-cpp/", label: "Ollama vs llama.cpp" },
+      { href: "/alternatives/ollama/", label: "Alternatives to Ollama" },
+      { href: "/affiliate-disclosure/", label: "Affiliate disclosure" },
+    ],
+    toolIds: ["llama-cpp", "localai", "jan", "ollama"],
+  },
+  {
+    kind: "alternatives",
+    slug: "claude",
+    title: "Alternatives to Claude | IndexHelm",
+    h1: "Alternatives to Claude",
+    description: "A short verdict, then Claude's own plan prices beside chat software and local runners whose pages were read on 19 December 2026.",
+    verdict: "Stay on Claude's Free plan if the $0 limits on its pricing page are enough. That page does not include Claude Code on Free. Pro is $17 per month when $200 is billed up front, or $20 billed monthly, and it includes Claude Code. If you want software you host instead of a Claude subscription, LibreChat and Open WebUI are chat windows, and Ollama and llama.cpp run models on your computer. Those are different products, not copies of Claude.",
+    lede: "Claude's pricing page was read on 19 December 2026. The other rows are repositories and licence files read the same day, plus Ollama's pricing page. ChatGPT and Grok are other hosted assistants in this directory. Their pricing pages were not re-opened for this table, so their prices are not repeated here.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Option", "Use it when", "What the page said on 19 December 2026"],
+      rows: [
+        {
+          name: "Claude",
+          href: "https://claude.com/pricing",
+          cells: [
+            "You want Anthropic's hosted chat and you accept the plan limits.",
+            "Free is $0, described as free for everyone, with limited usage every 5 hours and every week. Pro is $17 per month with annual billing ($200 billed up front) or $20 if billed monthly, and it includes Claude Code. Max is $100 per month. Ultra is $200 per month. The page says prices exclude tax and can change. It does not describe running the service on your own servers.",
+          ],
+        },
+        {
+          name: "LibreChat",
+          href: "https://github.com/danny-avila/LibreChat",
+          cells: [
+            "You want a chat window you host, under the MIT licence.",
+            "The README says LibreChat is a self-hosted AI chat platform that unifies major AI providers in one interface. The LICENSE file is the MIT License, copyright 2026 LibreChat. No seat price was in those two files.",
+          ],
+        },
+        {
+          name: "Open WebUI",
+          href: "https://github.com/open-webui/open-webui",
+          cells: [
+            "You want a self-hosted window the README says can run offline, and you accept the branding condition.",
+            "The README says it is a self-hosted platform built to run entirely offline, and that you can connect local models through Ollama or use OpenAI-compatible APIs. The licence says Open WebUI branding may not be removed, except for listed cases. One case is a deployment of no more than 50 end users in any rolling 30 days. No seat price was in the README or the licence file.",
+          ],
+        },
+        {
+          name: "Ollama",
+          href: "https://ollama.com/pricing",
+          cells: [
+            "You want to run open models on your own computer.",
+            "The repository LICENSE file is the MIT License. The pricing page says running models locally is included, with no subscription, and that cloud models are pay per token.",
+          ],
+        },
+        {
+          name: "llama.cpp",
+          href: "https://github.com/ggml-org/llama.cpp",
+          cells: [
+            "You want the C/C++ inference project rather than a hosted chat plan.",
+            "The README describes inference you install yourself. The LICENSE file is the MIT License. No price was on either file.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere], ul: [
+        "The open-source alternatives to ChatGPT page is a different list. It includes Claude as a commercial hosted assistant, not as the product being replaced.",
+      ] },
+    ],
+    related: [
+      { href: "/alternatives/chatgpt/", label: "Alternatives to ChatGPT" },
+      { href: "/vs/chatgpt-vs-claude/", label: "ChatGPT vs Claude" },
+      { href: "/tools/claude/", label: "Claude in the directory" },
+      { href: "/affiliate-disclosure/", label: "Affiliate disclosure" },
+    ],
+    toolIds: ["claude", "librechat", "open-webui", "ollama", "llama-cpp"],
+  },
+  {
+    kind: "alternatives",
+    slug: "ollama",
+    title: "Alternatives to Ollama | IndexHelm",
+    h1: "Alternatives to Ollama",
+    description: "llama.cpp, LocalAI, and Jan next to Ollama, from pages read on 19 December 2026. A verdict first, then the table.",
+    verdict: "Use llama.cpp when you want MIT-licensed inference and the README does not list a subscription. Use LocalAI when you want an MIT-licensed server on your machines with an OpenAI-compatible API. Use Jan when you want the Apache-2.0 desktop app its README describes. Stay with Ollama when you want its runner and you have read the cloud prices: local runs are included, and Pro is $20 per month or $200 billed annually. None of these was ranked by answer quality.",
+    lede: "Ollama's pricing page and MIT licence, and the READMEs and licence files for llama.cpp, LocalAI, and Jan, were read on 19 December 2026. The Ollama versus OpenAI API page is a different comparison: a local runner next to a hosted token price.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Alternative", "Use it when", "Licence and price the page stated"],
+      rows: [
+        {
+          name: "llama.cpp",
+          href: "https://github.com/ggml-org/llama.cpp",
+          cells: [
+            "You want the C/C++ project and its own install path.",
+            "MIT License, copyright 2023-2026 The ggml authors. The README describes inference on a wide range of hardware and does not list a price.",
+          ],
+        },
+        {
+          name: "LocalAI",
+          href: "https://github.com/mudler/LocalAI",
+          cells: [
+            "You want an API on hardware you control, speaking the OpenAI and Anthropic formats.",
+            "MIT License. The README describes models on your own machines. No price was on that README.",
+          ],
+        },
+        {
+          name: "Jan",
+          href: "https://github.com/menloresearch/jan",
+          cells: [
+            "You want a desktop app the README calls an open-source ChatGPT replacement.",
+            "Apache License, Version 2.0. The README says you download and run LLMs locally when you want to. No price was on that README.",
+          ],
+        },
+        {
+          name: "Ollama",
+          href: "https://ollama.com/pricing",
+          cells: [
+            "You want Ollama's own app, and you have read the cloud plans.",
+            "MIT License. Pay as you go is $0 and includes running models locally, with no subscription. Pro is $20/month or $16.67/month when $200 is billed annually. Max is $100/month.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere] },
+    ],
+    related: [
+      { href: "/vs/ollama-vs-llama-cpp/", label: "Ollama vs llama.cpp" },
+      { href: "/vs/ollama-vs-openai/", label: "Ollama vs the OpenAI API" },
+      { href: "/best/free-local-models/", label: "Best free tools to run a model locally" },
+      { href: "/affiliate-disclosure/", label: "Affiliate disclosure" },
+    ],
+    toolIds: ["llama-cpp", "localai", "jan", "ollama"],
+  },
+  {
+    kind: "versus",
+    slug: "ollama-vs-llama-cpp",
+    pair: ["ollama", "llama-cpp"],
+    title: "Ollama vs llama.cpp | IndexHelm",
+    h1: "Ollama vs llama.cpp",
+    description: "Ollama's pricing page and llama.cpp's README, both read on 19 December 2026. Both licence files are MIT. Not a speed comparison.",
+    verdict: "Choose llama.cpp when you want the C/C++ project and a README that does not list a subscription. Choose Ollama when you want its runner and you accept a separate cloud price list: local runs are included, and Pro is $20 per month or $200 billed annually. Both LICENSE files are the MIT License. This page does not say which is faster.",
+    lede: "The two pages do different jobs. llama.cpp's README describes inference software you install. Ollama's pricing page sells cloud usage and says running models on your own hardware is included. Both were read on 19 December 2026.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Field", "Ollama", "llama.cpp"],
+      rows: [
+        {
+          name: "Licence",
+          cells: [
+            "MIT License. Copyright Ollama. Read from the repository LICENSE file.",
+            "MIT License. Copyright 2023-2026 The ggml authors.",
+          ],
+        },
+        {
+          name: "What the page says it is",
+          cells: [
+            "The pricing page says you pay per token for cloud models. Pay as you go is $0 and includes “Run models locally” and “No subscription.”",
+            "The README says the goal is LLM inference in C/C++ on a wide range of hardware, locally and in the cloud.",
+          ],
+        },
+        {
+          name: "Price on the page",
+          cells: [
+            "Pro is $20/month, or $16.67/month when $200 is billed annually. Max is $100/month. The FAQ says running models on your own hardware is always unlimited. Team is $500/month and Enterprise is custom.",
+            "No price on the README or the LICENSE file.",
+          ],
+        },
+        {
+          name: "Where it runs",
+          cells: [
+            "Local hardware is included. The FAQ says cloud models are hosted primarily in the United States, and that prompt or response data is never logged or trained on.",
+            "You install it, including with the curl command, Docker, pre-built binaries, or a build from the repository. The README does not offer a llama.cpp subscription.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere] },
+    ],
+    related: [
+      { href: "https://ollama.com/pricing", label: "Ollama pricing, read 19 December 2026" },
+      { href: "https://github.com/ggml-org/llama.cpp", label: "llama.cpp README, read 19 December 2026" },
+      { href: "/alternatives/ollama/", label: "Alternatives to Ollama" },
+      { href: "/tools/ollama/", label: "Ollama in the directory" },
+      { href: "/tools/llama-cpp/", label: "llama.cpp in the directory" },
+    ],
+    toolIds: ["ollama", "llama-cpp"],
+  },
+  {
+    kind: "versus",
+    slug: "open-webui-vs-librechat",
+    pair: ["open-webui", "librechat"],
+    title: "Open WebUI vs LibreChat | IndexHelm",
+    h1: "Open WebUI vs LibreChat",
+    description: "Two self-hosted chat windows. READMEs and licence files read on 19 December 2026. LibreChat is MIT. Open WebUI adds a branding condition.",
+    verdict: "Choose LibreChat when you need the MIT licence. Its LICENSE file is the MIT License, and the README describes a self-hosted chat platform for many providers. Choose Open WebUI when you want the offline self-hosted platform its README describes, and you can live with the branding rule, including the exception for 50 end users. Neither file stated a seat price. This is not a feature-completeness test.",
+    lede: "Both are windows you host in front of a model. The model is separate. The README and the licence file for each project were read on 19 December 2026. Their marketing homepages were not the pages used for this table.",
+    checkedLabel: citeCheckedLabel,
+    citeTable: {
+      columns: ["Field", "Open WebUI", "LibreChat"],
+      rows: [
+        {
+          name: "What the README says",
+          cells: [
+            "A self-hosted platform built to run entirely offline. It says you can connect local models through Ollama or use OpenAI-compatible APIs.",
+            "A self-hosted AI chat platform that unifies major AI providers in one interface. The feature list says the UI is inspired by ChatGPT.",
+          ],
+        },
+        {
+          name: "Licence",
+          cells: [
+            "The file is titled Open WebUI License. It says branding may not be removed, except for listed cases. One case is no more than 50 end users in any rolling 30 days. The others are written permission or an enterprise licence.",
+            "The MIT License. Copyright 2026 LibreChat.",
+          ],
+        },
+        {
+          name: "Price in the files opened",
+          cells: [
+            "No seat price in the README or the licence file.",
+            "No seat price in the README or the licence file.",
+          ],
+        },
+      ],
+    },
+    sections: [
+      { h: "How to read this", p: [noAffiliateHere], ul: [
+        "A chat UI still needs a model. Ollama and llama.cpp are separate rows.",
+      ] },
+    ],
+    related: [
+      { href: "https://github.com/open-webui/open-webui", label: "Open WebUI repository, read 19 December 2026" },
+      { href: "https://github.com/danny-avila/LibreChat", label: "LibreChat repository, read 19 December 2026" },
+      { href: "/guides/open-source-chat-uis/", label: "Open-source chat UIs you can run yourself" },
+      { href: "/tools/open-webui/", label: "Open WebUI in the directory" },
+      { href: "/tools/librechat/", label: "LibreChat in the directory" },
+    ],
+    toolIds: ["open-webui", "librechat"],
+  },
 ];
 
 const slugs = new Set<string>();
@@ -457,6 +832,15 @@ for (const page of discoverPages) {
   if (page.kind === "versus") {
     if (!page.pair) throw new Error(`${page.slug} versus page needs a pair`);
     for (const id of page.pair) if (!page.toolIds.includes(id)) throw new Error(`${page.slug} pair ${id} missing from toolIds`);
+  }
+  if (page.citeTable) {
+    if (page.checkedLabel !== citeCheckedLabel) throw new Error(`${page.slug} cite table needs the December 2026 caption`);
+    if (!page.verdict) throw new Error(`${page.slug} cite page needs a verdict`);
+    for (const row of page.citeTable.rows) {
+      if (row.cells.length !== page.citeTable.columns.length - 1) {
+        throw new Error(`${page.slug} row ${row.name} has ${row.cells.length} cells`);
+      }
+    }
   }
 }
 

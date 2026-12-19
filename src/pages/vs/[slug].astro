@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import CiteTable from "../../components/CiteTable.astro";
 import FactColumns from "../../components/FactColumns.astro";
 import ToolTable from "../../components/ToolTable.astro";
 import { versusPages } from "../../lib/discover";
@@ -12,14 +13,16 @@ export function getStaticPaths() {
 const { g } = Astro.props;
 const pair = (g.pair ?? []).map((id) => requireTool(id));
 const list = g.toolIds.map((id) => requireTool(id));
+const external = (href: string) => href.startsWith("http");
 ---
 <Base title={g.title} description={g.description}>
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/vs/">Comparisons</a> / <span>{g.h1}</span></nav>
   <article class="guide">
     <h1>{g.h1}</h1>
+    {g.verdict && <p class="verdict"><strong>Verdict.</strong> {g.verdict}</p>}
     <p class="lede">{g.lede}</p>
     {anyAffiliate(list) && <p class="aff-note">{affiliateDisclosure}</p>}
-    <FactColumns list={pair} />
+    {g.citeTable && g.checkedLabel ? <CiteTable table={g.citeTable} caption={g.checkedLabel} /> : <FactColumns list={pair} />}
     {g.sections.map((s, i) => (
       <section id={`s${i}`}>
         <h2>{s.h}</h2>
@@ -27,10 +30,16 @@ const list = g.toolIds.map((id) => requireTool(id));
         {s.ul && <ul>{s.ul.map((x) => <li>{x}</li>)}</ul>}
       </section>
     ))}
-    {list.length > pair.length && (
+    {!g.citeTable && list.length > pair.length && (
       <section>
         <h2>Also in this comparison</h2>
         <ToolTable list={list.filter((t) => !pair.some((p) => p.id === t.id))} showCategory />
+      </section>
+    )}
+    {g.related && (
+      <section>
+        <h2>Related</h2>
+        <ul class="links">{g.related.map((item) => <li><a href={item.href} rel={external(item.href) ? "noopener" : undefined} target={external(item.href) ? "_blank" : undefined}>{item.label}</a></li>)}</ul>
       </section>
     )}
     <p class="small"><a href={`/compare/?a=${pair[0].id}&b=${pair[1].id}`}>Open these two in the compare tool →</a></p>

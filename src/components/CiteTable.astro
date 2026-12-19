@@ -1,0 +1,26 @@
+---
+import type { CiteTable } from "../lib/discover";
+interface Props { table: CiteTable; caption: string }
+const { table, caption } = Astro.props;
+const external = (href: string) => href.startsWith("http");
+---
+<div class="table-scroll">
+  <table class="tools">
+    <caption>{caption}</caption>
+    <thead>
+      <tr>{table.columns.map((column) => <th scope="col">{column}</th>)}</tr>
+    </thead>
+    <tbody>
+      {table.rows.map((row) => (
+        <tr>
+          <th scope="row">
+            {row.href
+              ? <a href={row.href} rel={external(row.href) ? "noopener" : undefined} target={external(row.href) ? "_blank" : undefined}>{row.name}</a>
+              : row.name}
+          </th>
+          {row.cells.map((cell) => <td>{cell}</td>)}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
