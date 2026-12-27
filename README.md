@@ -4,7 +4,7 @@ IndexHelm is a static directory of open-source and commercial AI software, group
 
 The facts live in one file: `src/data/tools.json`. The pages are generated from that file. If a fact was not found, the file says `unknown` and the site says unknown. It does not guess.
 
-The public address is set to [https://indexhelm.pages.dev](https://indexhelm.pages.dev). The site is not live until Ivan approves a publish. Nothing in this repository deploys it.
+The site is live at [https://index.helmhubtools.com](https://index.helmhubtools.com). Requests to `https://indexhelm.pages.dev` redirect there. Nothing in this repository deploys it.
 
 ## Update a tool
 
@@ -76,7 +76,7 @@ Leave `affiliateLinks` empty if you have no tracking URL yet. The example above 
 - `src/lib` — the lists and rules behind the pages: category names, the guide text, how a value is labelled, and which address a visit link uses.
 - `src/data` — the facts. `tools.json` is the only file here.
 - `src/config.ts` — settings you edit by hand: the site name, the public address, the contact link, and `affiliateLinks`.
-- `public` — files copied into the finished site unchanged: the icon, the image used when a page is shared, `robots.txt`, and the extra response headers.
+- `public` — files copied into the finished site unchanged: the icon, the image used when a page is shared, `robots.txt`, the extra response headers, `_redirects` (301s from `indexhelm.pages.dev` to the live domain), and the IndexNow key file.
 
 Two more folders sit next to those. `src/layouts` is the frame around every page (the title, and the header and footer). `src/styles` is how the site looks.
 
@@ -99,9 +99,7 @@ npm run preview
 
 ## Cloudflare Pages
 
-The public address in the config is [https://indexhelm.pages.dev](https://indexhelm.pages.dev). The site is not live until Ivan approves a publish.
-
-Publishing, when that happens, matches RecordHelm: Cloudflare Pages by **Direct Upload** of the `dist` folder. The project is not Git-connected. Cloudflare does not build this site from GitHub. You build on your computer and upload the result.
+The site is live at [https://index.helmhubtools.com](https://index.helmhubtools.com). Publishing matches RecordHelm: Cloudflare Pages by **Direct Upload** of the `dist` folder. The project is not Git-connected. Cloudflare does not build this site from GitHub. You build on your computer and upload the result.
 
 1. Install Node.js 22.
 2. In this folder, run `npm install`, then `npm run build`.

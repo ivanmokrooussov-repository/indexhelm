@@ -10,9 +10,9 @@ import { tools } from "./tools";
  */
 export const brandSameAs = [xProfileUrl] as const;
 
-export const brandAlternateName = ["indexhelm.pages.dev", "IndexHelm AI software directory"] as const;
+export const brandAlternateName = ["index.helmhubtools.com", "IndexHelm AI software directory"] as const;
 
-export const helmHubUrl = "https://helmhub.pages.dev/";
+export const helmHubUrl = "https://helmhubtools.com/";
 
 export function siteCounts() {
   return { tools: tools.length, categories: categories.length };
