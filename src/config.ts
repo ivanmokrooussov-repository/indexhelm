@@ -17,37 +17,37 @@ export const tagline = "AI software, open-source and commercial, checked against
  */
 export const sisterSites: { href: string; name: string; blurb: string }[] = [
   {
-    href: "https://helmhub.pages.dev/",
+    href: "https://helmhubtools.com/",
     name: "HelmHub",
     blurb: "Free tools, directories, and guides, in one place.",
   },
   {
-    href: "https://utilityhelm.pages.dev/",
+    href: "https://utility.helmhubtools.com/",
     name: "UtilityHelm",
     blurb: "Free browser tools.",
   },
   {
-    href: "https://privateasync.pages.dev/",
+    href: "https://async.helmhubtools.com/",
     name: "PrivateAsync",
     blurb: "Privacy-first software for teams.",
   },
   {
-    href: "https://ai-model-review-hub.pages.dev/",
+    href: "https://ai.helmhubtools.com/",
     name: "AI Model & Tool Review Hub",
     blurb: "Practical AI model comparisons.",
   },
   {
-    href: "https://recordhelm.pages.dev/",
+    href: "https://record.helmhubtools.com/",
     name: "RecordHelm",
     blurb: "Email and DNS tools, checked against vendor pages.",
   },
   {
-    href: "https://datahelm.pages.dev/",
+    href: "https://data.helmhubtools.com/",
     name: "DataHelm",
     blurb: "Free browser data tools, plus scraping and pipeline guides.",
   },
   {
-    href: "https://statushelm.pages.dev/",
+    href: "https://status.helmhubtools.com/",
     name: "StatusHelm",
     blurb: "Free website checks, plus hosting and monitoring guides.",
   },
@@ -63,7 +63,7 @@ export const xProfileUrl = "https://x.com/Mokroousso49370";
 export const xHandle = "@Mokroousso49370";
 
 /** Keep this in sync with `site` in astro.config.mjs. No trailing slash. */
-export const siteUrl = "https://indexhelm.pages.dev";
+export const siteUrl = "https://index.helmhubtools.com";
 
 export const contactUrl = "https://mokrooussov.gumroad.com";
 
